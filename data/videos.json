@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-11-28T21:27:40.985Z",
+  "updatedAt": "2026-11-29T02:35:18.032Z",
   "videos": [
+    {
+      "team": "AFC Bournemouth",
+      "title": "🔴 LIVE: U18 Premier League South: Arsenal v AFC Bournemouth",
+      "link": "https://www.youtube.com/watch?v=Q_D7gi9N2vQ",
+      "pubDate": "2026-11-29T02:02:37Z",
+      "thumb": "https://i.ytimg.com/vi/Q_D7gi9N2vQ/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Nottingham Forest 3-2 Chelsea | Premier League | Extended Highlights 📺",
+      "link": "https://www.youtube.com/watch?v=cPUBveTIYZI",
+      "pubDate": "2026-11-29T00:00:39Z",
+      "thumb": "https://i.ytimg.com/vi/cPUBveTIYZI/hqdefault.jpg"
+    },
+    {
+      "team": "Chelsea",
+      "title": "Nottingham Forest 3-2 Chelsea | HIGHLIGHTS - Extended | Premier League 2026/27",
+      "link": "https://www.youtube.com/watch?v=jKmUSSkYVYk",
+      "pubDate": "2026-11-29T00:00:19Z",
+      "thumb": "https://i.ytimg.com/vi/jKmUSSkYVYk/hqdefault.jpg"
+    },
+    {
+      "team": "Brentford",
+      "title": "Manchester United 0-4 Brentford | History rewritten at Old Trafford 🤩 | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=q20Sfx_X3dw",
+      "pubDate": "2026-11-28T22:17:56Z",
+      "thumb": "https://i.ytimg.com/vi/q20Sfx_X3dw/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "Alysson & Gomes on the score sheet 🇧🇷 | Ipswich Town 2-2 Aston Villa | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=ftHGdZaoano",
+      "pubDate": "2026-11-28T22:05:37Z",
+      "thumb": "https://i.ytimg.com/vi/ftHGdZaoano/hqdefault.jpg"
+    },
+    {
+      "team": "Coventry City",
+      "title": "Leeds United 3-0 Coventry City | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=LWgz1WdBtVg",
+      "pubDate": "2026-11-28T22:00:18Z",
+      "thumb": "https://i.ytimg.com/vi/LWgz1WdBtVg/hqdefault.jpg"
+    },
     {
       "team": "Ipswich Town",
       "title": "GARY O'NEIL ON DRAW WITH VILLA",
@@ -105,13 +147,6 @@
       "link": "https://www.youtube.com/watch?v=OAtxfXZ4joI",
       "pubDate": "2026-11-28T14:42:05Z",
       "thumb": "https://i.ytimg.com/vi/OAtxfXZ4joI/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "🔴 LIVE: U18 Premier League South: Arsenal v AFC Bournemouth",
-      "link": "https://www.youtube.com/watch?v=Q_D7gi9N2vQ",
-      "pubDate": "2026-11-28T13:57:34Z",
-      "thumb": "https://i.ytimg.com/vi/Q_D7gi9N2vQ/hqdefault.jpg?v=6afdbb47"
     },
     {
       "team": "Arsenal",
@@ -331,13 +366,6 @@
       "thumb": "https://i.ytimg.com/vi/Ig8TieIiVfs/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "FOREST SMASH SEVEN PAST CHELSEA 😱 | Nottingham Forest 7-0 Chelsea | Classic Highlights 🎬",
-      "link": "https://www.youtube.com/watch?v=DXuyizjlUYU",
-      "pubDate": "2026-11-26T18:00:30Z",
-      "thumb": "https://i.ytimg.com/vi/DXuyizjlUYU/hqdefault.jpg"
-    },
-    {
       "team": "Arsenal",
       "title": "\"Mate, you're having one! 😅\"⁣ | Declan Rice takes on Ezri Konsa | What Do You Know?",
       "link": "https://www.youtube.com/watch?v=h3OPbqWzjX8",
@@ -350,13 +378,6 @@
       "link": "https://www.youtube.com/watch?v=hTqUtApbTp4",
       "pubDate": "2026-11-26T15:22:43Z",
       "thumb": "https://i.ytimg.com/vi/hTqUtApbTp4/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "Alonso Press Conference | 26/11/26 | Nottingham Forest vs Chelsea | CFC 26/27",
-      "link": "https://www.youtube.com/watch?v=uyVfLRjVUu8",
-      "pubDate": "2026-11-26T14:56:23Z",
-      "thumb": "https://i.ytimg.com/vi/uyVfLRjVUu8/hqdefault.jpg"
     },
     {
       "team": "Tottenham Hotspur",
@@ -464,13 +485,6 @@
       "thumb": "https://i.ytimg.com/vi/WwNAJPYc2tg/hqdefault.jpg"
     },
     {
-      "team": "Coventry City",
-      "title": "Coventry City 3-2 Crystal Palace | Premier League Extended Highlights",
-      "link": "https://www.youtube.com/watch?v=BjRRRrrTGkc",
-      "pubDate": "2026-11-23T00:01:26Z",
-      "thumb": "https://i.ytimg.com/vi/BjRRRrrTGkc/hqdefault.jpg"
-    },
-    {
       "team": "Newcastle United",
       "title": "Newcastle United 2 Arsenal 2 | EXTENDED Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=WJ-6lcvdG4Q",
@@ -497,13 +511,6 @@
       "link": "https://www.youtube.com/watch?v=oHg7rTSQo2k",
       "pubDate": "2026-11-21T22:00:04Z",
       "thumb": "https://i.ytimg.com/vi/oHg7rTSQo2k/hqdefault.jpg"
-    },
-    {
-      "team": "Aston Villa",
-      "title": "\"I know it's not enough the result\" | Unai Emery on Sunderland draw 🗣️",
-      "link": "https://www.youtube.com/watch?v=g6GPidTTTXI",
-      "pubDate": "2026-11-21T17:45:44Z",
-      "thumb": "https://i.ytimg.com/vi/g6GPidTTTXI/hqdefault.jpg"
     }
   ]
 }
