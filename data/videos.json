@@ -1,6 +1,90 @@
 {
-  "updatedAt": "2026-11-29T18:57:32.504Z",
+  "updatedAt": "2026-11-30T01:03:02.069Z",
   "videos": [
+    {
+      "team": "Brentford",
+      "title": "Manchester United 0-4 Brentford | Wilson, Ajer & Schade score 🎯 | Extended Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=OltyVJ7AmR8",
+      "pubDate": "2026-11-30T00:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/OltyVJ7AmR8/hqdefault.jpg"
+    },
+    {
+      "team": "Hull City",
+      "title": "Back to Back Tigers! Crystal Palace 2-3 Hull City | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=Gk4bumI_m0c",
+      "pubDate": "2026-11-29T22:39:27Z",
+      "thumb": "https://i.ytimg.com/vi/Gk4bumI_m0c/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Highlights: Everton 1-1 Liverpool 🔵🔴",
+      "link": "https://www.youtube.com/watch?v=_-D10_K4-AA",
+      "pubDate": "2026-11-29T22:05:01Z",
+      "thumb": "https://i.ytimg.com/vi/_-D10_K4-AA/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "Maddison OLIMPICO! 🚨 | Sunderland 0-2 Tottenham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=-maE2V49pIU",
+      "pubDate": "2026-11-29T22:00:20Z",
+      "thumb": "https://i.ytimg.com/vi/-maE2V49pIU/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HIGHLIGHTS | Arsenal 2-2 Man City | Controversial game ends all square!",
+      "link": "https://www.youtube.com/watch?v=MbXVuIurTWw",
+      "pubDate": "2026-11-29T22:00:15Z",
+      "thumb": "https://i.ytimg.com/vi/MbXVuIurTWw/hqdefault.jpg"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "Match Highlights | Crystal Palace 2-3 Hull City | Premier League",
+      "link": "https://www.youtube.com/watch?v=uYREYdM1grI",
+      "pubDate": "2026-11-29T22:00:12Z",
+      "thumb": "https://i.ytimg.com/vi/uYREYdM1grI/hqdefault.jpg"
+    },
+    {
+      "team": "Newcastle United",
+      "title": "Brighton & Hove Albion 0 Newcastle United 1 | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=oBdLuqbnzqs",
+      "pubDate": "2026-11-29T22:00:08Z",
+      "thumb": "https://i.ytimg.com/vi/oBdLuqbnzqs/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "HAVERTZ & TIMBER SCORE IN ENTERTAINING DRAW | HIGHLIGHTS | Arsenal vs Manchester City (2-2) | PL",
+      "link": "https://www.youtube.com/watch?v=XDmHFmGl5zI",
+      "pubDate": "2026-11-29T22:00:06Z",
+      "thumb": "https://i.ytimg.com/vi/XDmHFmGl5zI/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Sunderland AFC 0-2 Tottenham Hotspur | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=YMK5co0siMU",
+      "pubDate": "2026-11-29T22:00:04Z",
+      "thumb": "https://i.ytimg.com/vi/YMK5co0siMU/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Highlights: Everton 1-1 Liverpool | Szoboszlai Scores In Merseyside Derby | Premier League",
+      "link": "https://www.youtube.com/watch?v=9ER5bjZ4UO0",
+      "pubDate": "2026-11-29T22:00:02Z",
+      "thumb": "https://i.ytimg.com/vi/9ER5bjZ4UO0/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "Bruno Wants OUT!? Fans PROTEST at Carrington! Goldbridge Man Utd News",
+      "link": "https://www.youtube.com/watch?v=9IeuSDI6w7M",
+      "pubDate": "2026-11-29T21:13:24Z",
+      "thumb": "https://i.ytimg.com/vi/9IeuSDI6w7M/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "MATCHDAY LIVE! HAALAND AND FERNANDEZ SCORE IN FOUR GOAL DRAW | Arsenal 2-2 Man City | Premier League",
+      "link": "https://www.youtube.com/watch?v=rzdYUnR1pko",
+      "pubDate": "2026-11-29T19:29:48Z",
+      "thumb": "https://i.ytimg.com/vi/rzdYUnR1pko/hqdefault.jpg"
+    },
     {
       "team": "Arsenal",
       "title": "LATE COMEBACK EARNS SHARE OF THE POINTS | Live From N5 | Arsenal 2-2 Manchester City | PL",
@@ -14,13 +98,6 @@
       "link": "https://www.youtube.com/watch?v=wLomcrG56fI",
       "pubDate": "2026-11-29T18:47:10Z",
       "thumb": "https://i.ytimg.com/vi/wLomcrG56fI/hqdefault.jpg?v=6b0c732e"
-    },
-    {
-      "team": "Manchester City",
-      "title": "MATCHDAY LIVE! HAALAND AND FERNANDEZ SCORE IN FOUR GOAL DRAW | Arsenal 2-2 Man City | Premier League",
-      "link": "https://www.youtube.com/watch?v=rzdYUnR1pko",
-      "pubDate": "2026-11-29T18:28:41Z",
-      "thumb": "https://i.ytimg.com/vi/rzdYUnR1pko/hqdefault.jpg?v=6b0c6e83"
     },
     {
       "team": "Ipswich Town",
@@ -212,13 +289,6 @@
       "thumb": "https://i.ytimg.com/vi/2j0ot0eFLuA/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "Poch Got it WRONG! Man Utd 0-4 Brentford Goldbridge Match Reaction",
-      "link": "https://www.youtube.com/watch?v=MffG0X5epwE",
-      "pubDate": "2026-11-28T17:58:26Z",
-      "thumb": "https://i.ytimg.com/vi/MffG0X5epwE/hqdefault.jpg"
-    },
-    {
       "team": "Leeds United",
       "title": "“We keep going and stay humble” | Gabi Gudmundsson | Leeds United 3-0 Coventry City",
       "link": "https://www.youtube.com/watch?v=P-9O5YHZK2M",
@@ -261,25 +331,11 @@
       "thumb": "https://i.ytimg.com/vi/OAtxfXZ4joI/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "GOALS, NUTMEGS & IN THE GYM | Inside Training | Arsenal v Manchester City | Premier League",
-      "link": "https://www.youtube.com/watch?v=v2k_E6SWhKw",
-      "pubDate": "2026-11-28T12:36:59Z",
-      "thumb": "https://i.ytimg.com/vi/v2k_E6SWhKw/hqdefault.jpg"
-    },
-    {
       "team": "Hull City",
       "title": "Mohamed Belloumi's first Club Interview in English! Exclusive",
       "link": "https://www.youtube.com/watch?v=gN8mke4eQfM",
       "pubDate": "2026-11-28T12:00:04Z",
       "thumb": "https://i.ytimg.com/vi/gN8mke4eQfM/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "From Palmeiras 🇧🇷 to Man City 🏴󠁧󠁢󠁥󠁮󠁧󠁿 | Allan Elias & Vitor Reis at Three Rivers",
-      "link": "https://www.youtube.com/watch?v=8uJ_9upRHzM",
-      "pubDate": "2026-11-28T10:59:12Z",
-      "thumb": "https://i.ytimg.com/vi/8uJ_9upRHzM/hqdefault.jpg"
     },
     {
       "team": "Sunderland",
@@ -338,25 +394,11 @@
       "thumb": "https://i.ytimg.com/vi/Pq7lL2wnmVo/hqdefault.jpg"
     },
     {
-      "team": "Sunderland",
-      "title": "A Battle Under the Lights | Sunderland AFC 1-1 Jagiellonia Białystok | Europa League Highlights",
-      "link": "https://www.youtube.com/watch?v=aIaGn1AlI4M",
-      "pubDate": "2026-11-27T22:00:36Z",
-      "thumb": "https://i.ytimg.com/vi/aIaGn1AlI4M/hqdefault.jpg"
-    },
-    {
       "team": "Brentford",
       "title": "Vitaly Janelt, Kris Ajer & Antoni Milambo build their dream room in the HOMCOM Auction!",
       "link": "https://www.youtube.com/watch?v=zL1HvJ6KXLM",
       "pubDate": "2026-11-27T18:00:24Z",
       "thumb": "https://i.ytimg.com/vi/zL1HvJ6KXLM/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "700 Premier League wins!",
-      "link": "https://www.youtube.com/watch?v=zy1BxuraQyM",
-      "pubDate": "2026-11-27T17:46:49Z",
-      "thumb": "https://i.ytimg.com/vi/zy1BxuraQyM/hqdefault.jpg"
     },
     {
       "team": "Aston Villa",
@@ -371,13 +413,6 @@
       "link": "https://www.youtube.com/watch?v=PiS1NxoRzSU",
       "pubDate": "2026-11-27T15:42:43Z",
       "thumb": "https://i.ytimg.com/vi/PiS1NxoRzSU/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Press Conference: Everton vs Liverpool | Andoni Iraola's first Merseyside derby",
-      "link": "https://www.youtube.com/watch?v=1h7W2x7Ga2o",
-      "pubDate": "2026-11-27T14:50:52Z",
-      "thumb": "https://i.ytimg.com/vi/1h7W2x7Ga2o/hqdefault.jpg"
     },
     {
       "team": "Hull City",
@@ -401,13 +436,6 @@
       "thumb": "https://i.ytimg.com/vi/tcEJVQTVJMc/hqdefault.jpg"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "title": "POST-MATCH | Hurzeler & Osman | Brighton v Universitatea Craiova | UEFA Conference League",
-      "link": "https://www.youtube.com/watch?v=aRRft3kDF1Q",
-      "pubDate": "2026-11-26T20:44:16Z",
-      "thumb": "https://i.ytimg.com/vi/aRRft3kDF1Q/hqdefault.jpg"
-    },
-    {
       "team": "Brentford",
       "title": "Vitaly Janelt SCREAMER + return to winning ways! 🤩 | Inside Brentford | Brentford 4-0 Everton",
       "link": "https://www.youtube.com/watch?v=Ig8TieIiVfs",
@@ -422,13 +450,6 @@
       "thumb": "https://i.ytimg.com/vi/hTqUtApbTp4/hqdefault.jpg"
     },
     {
-      "team": "Tottenham Hotspur",
-      "title": "Behind the scenes at Tottenham training ahead of Sunderland in the Premier League!",
-      "link": "https://www.youtube.com/watch?v=UPD9MoZDfhg",
-      "pubDate": "2026-11-26T12:00:11Z",
-      "thumb": "https://i.ytimg.com/vi/UPD9MoZDfhg/hqdefault.jpg"
-    },
-    {
       "team": "Aston Villa",
       "title": "Galatasaray 1-0 Aston Villa | UEFA Champions League Highlights",
       "link": "https://www.youtube.com/watch?v=03q4mhgwBts",
@@ -441,27 +462,6 @@
       "link": "https://www.youtube.com/watch?v=Wc6INCmF-Ho",
       "pubDate": "2026-11-25T18:34:10Z",
       "thumb": "https://i.ytimg.com/vi/Wc6INCmF-Ho/hqdefault.jpg"
-    },
-    {
-      "team": "Brentford",
-      "title": "\"I couldn't be happier\" | Keane Lewis-Potter SIGNS New Contract!",
-      "link": "https://www.youtube.com/watch?v=6XfqyDWlUT8",
-      "pubDate": "2026-11-25T18:20:28Z",
-      "thumb": "https://i.ytimg.com/vi/6XfqyDWlUT8/hqdefault.jpg"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "title": "Micky van de Ven GRILLED by young fans in world's HARDEST Tottenham press conference!",
-      "link": "https://www.youtube.com/watch?v=8glf9sN-f0c",
-      "pubDate": "2026-11-25T15:30:17Z",
-      "thumb": "https://i.ytimg.com/vi/8glf9sN-f0c/hqdefault.jpg"
-    },
-    {
-      "team": "Hull City",
-      "title": "OUTRAGEOUS Saves From Tzolakis 😱 Last Gasp Winner From McBurnie 🤩 Behind the Tigers Brighton (h)",
-      "link": "https://www.youtube.com/watch?v=q4TF0GIW9K4",
-      "pubDate": "2026-11-24T19:30:36Z",
-      "thumb": "https://i.ytimg.com/vi/q4TF0GIW9K4/hqdefault.jpg"
     },
     {
       "team": "Fulham",
@@ -492,25 +492,11 @@
       "thumb": "https://i.ytimg.com/vi/WwNAJPYc2tg/hqdefault.jpg"
     },
     {
-      "team": "Newcastle United",
-      "title": "Newcastle United 2 Arsenal 2 | EXTENDED Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=WJ-6lcvdG4Q",
-      "pubDate": "2026-11-23T00:00:13Z",
-      "thumb": "https://i.ytimg.com/vi/WJ-6lcvdG4Q/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "WSL Highlights | London City Lionesses 6-2 Palace",
       "link": "https://www.youtube.com/watch?v=9MFB-EAPAyw",
       "pubDate": "2026-11-22T09:56:09Z",
       "thumb": "https://i.ytimg.com/vi/9MFB-EAPAyw/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "Match Highlights | Coventry City 3-2 Crystal Palace | Premier League",
-      "link": "https://www.youtube.com/watch?v=oHg7rTSQo2k",
-      "pubDate": "2026-11-21T22:00:04Z",
-      "thumb": "https://i.ytimg.com/vi/oHg7rTSQo2k/hqdefault.jpg"
     }
   ]
 }
