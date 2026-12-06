@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-06T02:43:37.924Z",
+  "updatedAt": "2026-12-06T11:09:19.268Z",
   "videos": [
+    {
+      "team": "Sunderland",
+      "title": "140+ Years of Football Rivalry: Sunderland vs Newcastle",
+      "link": "https://www.youtube.com/watch?v=yD1Fsg9Vnjk",
+      "pubDate": "2026-12-06T09:31:55Z",
+      "thumb": "https://i.ytimg.com/vi/yD1Fsg9Vnjk/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "Taylor Harwood-Bellis reacts to Villa's three goal comeback || Post-Match",
+      "link": "https://www.youtube.com/watch?v=Ch17unPtMZo",
+      "pubDate": "2026-12-06T08:00:03Z",
+      "thumb": "https://i.ytimg.com/vi/Ch17unPtMZo/hqdefault.jpg"
+    },
     {
       "team": "Manchester City",
       "title": "HIGHLIGHTS | Brentford 1-1 Man City | City held by a late equaliser at Brentford",
@@ -247,13 +261,6 @@
       "thumb": "https://i.ytimg.com/vi/CIv2AxODtSQ/hqdefault.jpg?v=6b1426b1"
     },
     {
-      "team": "Aston Villa",
-      "title": "PRE-MATCH LIVE | With Alan McInally and Garry Thompson | Vs Crystal Palace",
-      "link": "https://www.youtube.com/watch?v=MJVOWO1T1lY",
-      "pubDate": "2026-12-05T14:50:08Z",
-      "thumb": "https://i.ytimg.com/vi/MJVOWO1T1lY/hqdefault.jpg"
-    },
-    {
       "team": "Arsenal",
       "title": "INSIDE TRAINING | North London derby preparations 👊 | Premier League",
       "link": "https://www.youtube.com/watch?v=4qYVKmeox64",
@@ -352,13 +359,6 @@
       "thumb": "https://i.ytimg.com/vi/ff7si1leoUg/hqdefault.jpg"
     },
     {
-      "team": "Chelsea",
-      "title": "Chelsea 2-1 Crystal Palace | HIGHLIGHTS - Extended | Premier League 2026/27",
-      "link": "https://www.youtube.com/watch?v=KiKsF7pZyp0",
-      "pubDate": "2026-12-04T00:01:35Z",
-      "thumb": "https://i.ytimg.com/vi/KiKsF7pZyp0/hqdefault.jpg"
-    },
-    {
       "team": "Sunderland",
       "title": "Extended Premier League Highlights | Liverpool 2-1 Sunderland AFC",
       "link": "https://www.youtube.com/watch?v=r-Es2X-xtOo",
@@ -385,20 +385,6 @@
       "link": "https://www.youtube.com/watch?v=ct3d3Xqmm8E",
       "pubDate": "2026-12-03T23:50:57Z",
       "thumb": "https://i.ytimg.com/vi/ct3d3Xqmm8E/hqdefault.jpg"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "title": "Spurs v Fulham | THE WARM-UP LIVE",
-      "link": "https://www.youtube.com/watch?v=v-4CAtP7uto",
-      "pubDate": "2026-12-03T20:02:58Z",
-      "thumb": "https://i.ytimg.com/vi/v-4CAtP7uto/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "LIVE 🔴 140+ Years of Football Rivalry: Sunderland vs Newcastle",
-      "link": "https://www.youtube.com/watch?v=grzFbFT-yN8",
-      "pubDate": "2026-12-03T19:17:47Z",
-      "thumb": "https://i.ytimg.com/vi/grzFbFT-yN8/hqdefault.jpg?v=6b119991"
     },
     {
       "team": "Hull City",
@@ -462,13 +448,6 @@
       "link": "https://www.youtube.com/watch?v=yYERt3V96YI",
       "pubDate": "2026-12-03T12:58:02Z",
       "thumb": "https://i.ytimg.com/vi/yYERt3V96YI/hqdefault.jpg"
-    },
-    {
-      "team": "Newcastle United",
-      "title": "Newcastle United 2 Manchester United 1 | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=_9duuMzxpaU",
-      "pubDate": "2026-12-03T00:22:20Z",
-      "thumb": "https://i.ytimg.com/vi/_9duuMzxpaU/hqdefault.jpg"
     },
     {
       "team": "Sunderland",
