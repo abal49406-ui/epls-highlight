@@ -1,9 +1,51 @@
 {
-  "updatedAt": "2026-12-06T11:09:19.268Z",
+  "updatedAt": "2026-12-06T19:17:26.612Z",
   "videos": [
     {
       "team": "Sunderland",
-      "title": "140+ Years of Football Rivalry: Sunderland vs Newcastle",
+      "title": "Regis Le Bris And Trai Hume React To Derby Day Victory On Tyneside | Newcastle 0-1 Sunderland",
+      "link": "https://www.youtube.com/watch?v=bM8R_34RUrU",
+      "pubDate": "2026-12-06T17:16:06Z",
+      "thumb": "https://i.ytimg.com/vi/bM8R_34RUrU/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "DERBY DAY DELIGHT! 🔥 | Newcastle United 0-1 Sunderland AFC | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=2GB_zbDeDew",
+      "pubDate": "2026-12-06T16:54:20Z",
+      "thumb": "https://i.ytimg.com/vi/2GB_zbDeDew/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "Tottenham Hotspur v Arsenal | THE WARM-UP LIVE",
+      "link": "https://www.youtube.com/watch?v=LmhLOgxIhKo",
+      "pubDate": "2026-12-06T16:31:06Z",
+      "thumb": "https://i.ytimg.com/vi/LmhLOgxIhKo/hqdefault.jpg"
+    },
+    {
+      "team": "AFC Bournemouth",
+      "title": "🔴 LIVE: Hashtag United v AFC Bournemouth Women",
+      "link": "https://www.youtube.com/watch?v=1v-0w3xSyqI",
+      "pubDate": "2026-12-06T14:49:29Z",
+      "thumb": "https://i.ytimg.com/vi/1v-0w3xSyqI/hqdefault.jpg?v=6b119764"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "The Best of Darío Osorio 🇨🇱💨 | Aston Villa (A)",
+      "link": "https://www.youtube.com/watch?v=ukoJt08KeVw",
+      "pubDate": "2026-12-06T14:00:16Z",
+      "thumb": "https://i.ytimg.com/vi/ukoJt08KeVw/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "A NEW Beginning? Poch WANTS Signings! Goldbridge Man Utd News",
+      "link": "https://www.youtube.com/watch?v=HoCY4qN1mJw",
+      "pubDate": "2026-12-06T13:24:46Z",
+      "thumb": "https://i.ytimg.com/vi/HoCY4qN1mJw/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Why the Wear-Tyne Derby is English Football's Most Intense Fixture",
       "link": "https://www.youtube.com/watch?v=yD1Fsg9Vnjk",
       "pubDate": "2026-12-06T09:31:55Z",
       "thumb": "https://i.ytimg.com/vi/yD1Fsg9Vnjk/hqdefault.jpg"
@@ -163,13 +205,6 @@
       "thumb": "https://i.ytimg.com/vi/XGQau-cEQSU/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "MAN UNITED vs COVENTRY LIVE Premier League Watchalong",
-      "link": "https://www.youtube.com/watch?v=E4aCfLZIcAY",
-      "pubDate": "2026-12-05T18:40:54Z",
-      "thumb": "https://i.ytimg.com/vi/E4aCfLZIcAY/hqdefault.jpg"
-    },
-    {
       "team": "Ipswich Town",
       "title": "O'NEIL ON 2-1 DEFEAT TO LEEDS",
       "link": "https://www.youtube.com/watch?v=HtZ9tVoqL-8",
@@ -282,13 +317,6 @@
       "thumb": "https://i.ytimg.com/vi/sRcDbPGTW6E/hqdefault.jpg"
     },
     {
-      "team": "Chelsea",
-      "title": "Alonso Press Conference | 04/12/26 | Chelsea vs Liverpool | CFC 26/27",
-      "link": "https://www.youtube.com/watch?v=_rofwPZmp_A",
-      "pubDate": "2026-12-04T14:47:55Z",
-      "thumb": "https://i.ytimg.com/vi/_rofwPZmp_A/hqdefault.jpg"
-    },
-    {
       "team": "Nottingham Forest",
       "title": "Oliver Glasner Press Conference 🎙️ | Nottingham Forest vs Brighton & Hove Albion | Premier League",
       "link": "https://www.youtube.com/watch?v=AlXp2pgxUiE",
@@ -308,13 +336,6 @@
       "link": "https://www.youtube.com/watch?v=B-6VwjsGW7o",
       "pubDate": "2026-12-04T14:12:56Z",
       "thumb": "https://i.ytimg.com/vi/B-6VwjsGW7o/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "Early team news and north London derby preview | Mikel Arteta's Tottenham Hotspur Press Conference",
-      "link": "https://www.youtube.com/watch?v=4tv7uYx4gRA",
-      "pubDate": "2026-12-04T14:11:09Z",
-      "thumb": "https://i.ytimg.com/vi/4tv7uYx4gRA/hqdefault.jpg?v=6b12c9fd"
     },
     {
       "team": "Nottingham Forest",
@@ -366,6 +387,13 @@
       "thumb": "https://i.ytimg.com/vi/r-Es2X-xtOo/hqdefault.jpg"
     },
     {
+      "team": "Arsenal",
+      "title": "EXTENDED HIGHLIGHTS | Hard-fought draw in west London | Brentford vs Arsenal (2-2) | PL",
+      "link": "https://www.youtube.com/watch?v=MAJ59VKHJ9A",
+      "pubDate": "2026-12-04T00:01:14Z",
+      "thumb": "https://i.ytimg.com/vi/MAJ59VKHJ9A/hqdefault.jpg"
+    },
+    {
       "team": "Newcastle United",
       "title": "Newcastle United 2 Manchester United 1 | EXTENDED Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=R2kX4AU0msU",
@@ -378,13 +406,6 @@
       "link": "https://www.youtube.com/watch?v=OCzxxniQ1Zw",
       "pubDate": "2026-12-03T23:51:34Z",
       "thumb": "https://i.ytimg.com/vi/OCzxxniQ1Zw/hqdefault.jpg"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "title": "Highlights: Spurs 1-1 Fulham 📺",
-      "link": "https://www.youtube.com/watch?v=ct3d3Xqmm8E",
-      "pubDate": "2026-12-03T23:50:57Z",
-      "thumb": "https://i.ytimg.com/vi/ct3d3Xqmm8E/hqdefault.jpg"
     },
     {
       "team": "Hull City",
@@ -429,32 +450,11 @@
       "thumb": "https://i.ytimg.com/vi/VQdgQwrZox0/hqdefault.jpg"
     },
     {
-      "team": "AFC Bournemouth",
-      "title": "Marco Rose on Thomas Tuchel, defensive solidity and Hull's season | Press Conference",
-      "link": "https://www.youtube.com/watch?v=pqyB_sqt_94",
-      "pubDate": "2026-12-03T14:31:27Z",
-      "thumb": "https://i.ytimg.com/vi/pqyB_sqt_94/hqdefault.jpg"
-    },
-    {
       "team": "Coventry City",
       "title": "Coventry City make it THREE wins in a row at home with Ipswich win | City Unseen EP177",
       "link": "https://www.youtube.com/watch?v=ryYDPe6ziYQ",
       "pubDate": "2026-12-03T13:15:39Z",
       "thumb": "https://i.ytimg.com/vi/ryYDPe6ziYQ/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Newcastle United vs Sunderland AFC | Régis Le Bris' Premier League Press Conference",
-      "link": "https://www.youtube.com/watch?v=yYERt3V96YI",
-      "pubDate": "2026-12-03T12:58:02Z",
-      "thumb": "https://i.ytimg.com/vi/yYERt3V96YI/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Liverpool 2-1 Sunderland AFC | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=gE41D9YN3iw",
-      "pubDate": "2026-12-03T00:00:33Z",
-      "thumb": "https://i.ytimg.com/vi/gE41D9YN3iw/hqdefault.jpg"
     },
     {
       "team": "Brentford",
@@ -469,13 +469,6 @@
       "link": "https://www.youtube.com/watch?v=8_146MR_CCA",
       "pubDate": "2026-12-02T23:45:54Z",
       "thumb": "https://i.ytimg.com/vi/8_146MR_CCA/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "WARDY'S LATE WINNER ⏱️🤯 | Classic Highlights: Chelsea 1-2 Crystal Palace",
-      "link": "https://www.youtube.com/watch?v=-7H0WRTDie0",
-      "pubDate": "2026-12-02T12:05:34Z",
-      "thumb": "https://i.ytimg.com/vi/-7H0WRTDie0/hqdefault.jpg"
     },
     {
       "team": "Brentford",
