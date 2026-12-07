@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-07T01:15:25.117Z",
+  "updatedAt": "2026-12-07T09:51:56.920Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "Glazers Want OUT? Man United Are Back?! Man United News!",
+      "link": "https://www.youtube.com/watch?v=IvY1ZtXO1_8",
+      "pubDate": "2026-12-07T09:44:37Z",
+      "thumb": "https://i.ytimg.com/vi/IvY1ZtXO1_8/hqdefault.jpg?v=6b168007"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "EXTENDED HIGHLIGHTS | Aston Villa 3-3 Crystal Palace | Premier League",
+      "link": "https://www.youtube.com/watch?v=fnPpx1Mszeg",
+      "pubDate": "2026-12-07T08:00:22Z",
+      "thumb": "https://i.ytimg.com/vi/fnPpx1Mszeg/hqdefault.jpg"
+    },
     {
       "team": "Brighton & Hove Albion",
       "title": "EXTENDED HIGHLIGHTS | Nottingham Forest v Brighton | Premier League",
@@ -31,7 +45,7 @@
     },
     {
       "team": "Liverpool",
-      "title": "Extended Highlights: Chelsea 3-0 Liverpool | Reds lose at Stamford Bridge",
+      "title": "Extended Highlights: Chelsea 3-0 Liverpool | Reds beaten at Stamford Bridge",
       "link": "https://www.youtube.com/watch?v=bWDOWYJUMkw",
       "pubDate": "2026-12-07T00:00:11Z",
       "thumb": "https://i.ytimg.com/vi/bWDOWYJUMkw/hqdefault.jpg"
@@ -98,13 +112,6 @@
       "link": "https://www.youtube.com/watch?v=HoCY4qN1mJw",
       "pubDate": "2026-12-06T13:24:46Z",
       "thumb": "https://i.ytimg.com/vi/HoCY4qN1mJw/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Why the Wear-Tyne Derby is English Football's Most Intense Fixture",
-      "link": "https://www.youtube.com/watch?v=yD1Fsg9Vnjk",
-      "pubDate": "2026-12-06T09:31:55Z",
-      "thumb": "https://i.ytimg.com/vi/yD1Fsg9Vnjk/hqdefault.jpg"
     },
     {
       "team": "Aston Villa",
@@ -231,13 +238,6 @@
       "link": "https://www.youtube.com/watch?v=MK78wseEBso",
       "pubDate": "2026-12-05T20:05:40Z",
       "thumb": "https://i.ytimg.com/vi/MK78wseEBso/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Man of the Match = PROTESTORS? 💀 Man United 3-1 Coventry Player Ratings",
-      "link": "https://www.youtube.com/watch?v=HoeibxW2ynI",
-      "pubDate": "2026-12-05T20:03:23Z",
-      "thumb": "https://i.ytimg.com/vi/HoeibxW2ynI/hqdefault.jpg"
     },
     {
       "team": "Coventry City",
@@ -413,13 +413,6 @@
       "link": "https://www.youtube.com/watch?v=Mvo3lw7hHe0",
       "pubDate": "2026-12-03T17:08:53Z",
       "thumb": "https://i.ytimg.com/vi/Mvo3lw7hHe0/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "Pre-match Press Conference | Aston Villa (A)",
-      "link": "https://www.youtube.com/watch?v=9BN9rgDFGNg",
-      "pubDate": "2026-12-03T17:01:04Z",
-      "thumb": "https://i.ytimg.com/vi/9BN9rgDFGNg/hqdefault.jpg"
     },
     {
       "team": "AFC Bournemouth",
