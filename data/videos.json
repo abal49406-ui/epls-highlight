@@ -1,12 +1,103 @@
 {
-  "updatedAt": "2026-12-07T09:51:56.920Z",
+  "updatedAt": "2026-12-07T23:27:39.758Z",
   "videos": [
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "PL CUP LIVE! Sheffield United v Brighton",
+      "link": "https://www.youtube.com/watch?v=_nxHylEpFbo",
+      "pubDate": "2026-12-07T21:02:22Z",
+      "thumb": "https://i.ytimg.com/vi/_nxHylEpFbo/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "What a JOKE! Nusa to United? Man United vs RB Leipzig Goldbridge Preview",
+      "link": "https://www.youtube.com/watch?v=DxTcyiNBatg",
+      "pubDate": "2026-12-07T20:45:54Z",
+      "thumb": "https://i.ytimg.com/vi/DxTcyiNBatg/hqdefault.jpg"
+    },
+    {
+      "team": "AFC Bournemouth",
+      "title": "Premier League Cup Live: Plymouth Argyle v AFC Bournemouth",
+      "link": "https://www.youtube.com/watch?v=9_OXF2s0czc",
+      "pubDate": "2026-12-07T18:46:03Z",
+      "thumb": "https://i.ytimg.com/vi/9_OXF2s0czc/hqdefault.jpg?v=6b119612"
+    },
+    {
+      "team": "Manchester City",
+      "title": "LIVE TRAINING | FC Barcelona v Man City | Uefa Champions League",
+      "link": "https://www.youtube.com/watch?v=dAfVsbsOQMM",
+      "pubDate": "2026-12-07T17:00:40Z",
+      "thumb": "https://i.ytimg.com/vi/dAfVsbsOQMM/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "Every angle of Mohammed Kudus' acrobatic STUNNING goal! | Tottenham 1-1 Arsenal",
+      "link": "https://www.youtube.com/watch?v=eTKkH5YXatQ",
+      "pubDate": "2026-12-07T17:00:32Z",
+      "thumb": "https://i.ytimg.com/vi/eTKkH5YXatQ/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "91st-minute winner LIMBS!  | Uncut exclusive footage | Leeds United 2-1 Ipswich Town",
+      "link": "https://www.youtube.com/watch?v=zay8JDhBRDw",
+      "pubDate": "2026-12-07T17:00:12Z",
+      "thumb": "https://i.ytimg.com/vi/zay8JDhBRDw/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "NEW Takeover BID imminent? Protester JOINS LIVE! Daily United",
+      "link": "https://www.youtube.com/watch?v=p0XvqKVs-Y8",
+      "pubDate": "2026-12-07T15:03:11Z",
+      "thumb": "https://i.ytimg.com/vi/p0XvqKVs-Y8/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Glazers Want OUT? Man United Are Back?! Man United News!",
       "link": "https://www.youtube.com/watch?v=IvY1ZtXO1_8",
-      "pubDate": "2026-12-07T09:44:37Z",
-      "thumb": "https://i.ytimg.com/vi/IvY1ZtXO1_8/hqdefault.jpg?v=6b168007"
+      "pubDate": "2026-12-07T11:03:12Z",
+      "thumb": "https://i.ytimg.com/vi/IvY1ZtXO1_8/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "ARSENAL’S GABRIEL SCORES HUGE GOALS! | Spurs, Man City, Liverpool & More!",
+      "link": "https://www.youtube.com/watch?v=O8dFeptjKlM",
+      "pubDate": "2026-12-07T11:03:07Z",
+      "thumb": "https://i.ytimg.com/vi/O8dFeptjKlM/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "\"Overall I think we were in full control\" | Kathryn Smith | Thornaby Women 0-4 Leeds United Women",
+      "link": "https://www.youtube.com/watch?v=rIYYSoDvTw0",
+      "pubDate": "2026-12-07T10:50:13Z",
+      "thumb": "https://i.ytimg.com/vi/rIYYSoDvTw0/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "\"We wanted to put our footprint on the game\" | Simon Wood | Thornaby Women 0-4 Leeds United Women",
+      "link": "https://www.youtube.com/watch?v=i3dtQjXxByQ",
+      "pubDate": "2026-12-07T10:50:06Z",
+      "thumb": "https://i.ytimg.com/vi/i3dtQjXxByQ/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "FA Youth Cup progress! | Uncut exclusive footage | Lincoln City U18 1-2 Leeds United U18",
+      "link": "https://www.youtube.com/watch?v=4clYH3FQFlA",
+      "pubDate": "2026-12-07T10:44:24Z",
+      "thumb": "https://i.ytimg.com/vi/4clYH3FQFlA/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "Tottenham Hotspur 1-1 Arsenal | Premier League",
+      "link": "https://www.youtube.com/watch?v=15EVGqfmdN0",
+      "pubDate": "2026-12-07T10:20:16Z",
+      "thumb": "https://i.ytimg.com/vi/15EVGqfmdN0/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Matchday: Liverpool vs Porto | Champions League build-up from Anfield",
+      "link": "https://www.youtube.com/watch?v=JgkFTnIcsmw",
+      "pubDate": "2026-12-07T10:03:36Z",
+      "thumb": "https://i.ytimg.com/vi/JgkFTnIcsmw/hqdefault.jpg?v=6b16847a"
     },
     {
       "team": "Crystal Palace",
@@ -107,13 +198,6 @@
       "thumb": "https://i.ytimg.com/vi/ukoJt08KeVw/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "A NEW Beginning? Poch WANTS Signings! Goldbridge Man Utd News",
-      "link": "https://www.youtube.com/watch?v=HoCY4qN1mJw",
-      "pubDate": "2026-12-06T13:24:46Z",
-      "thumb": "https://i.ytimg.com/vi/HoCY4qN1mJw/hqdefault.jpg"
-    },
-    {
       "team": "Aston Villa",
       "title": "Taylor Harwood-Bellis reacts to Villa's three goal comeback || Post-Match",
       "link": "https://www.youtube.com/watch?v=Ch17unPtMZo",
@@ -163,13 +247,6 @@
       "thumb": "https://i.ytimg.com/vi/-fgymc3Egkw/hqdefault.jpg"
     },
     {
-      "team": "Leeds United",
-      "title": "Leeds United 2-1 Ipswich Town | Premier League highlights | Calvert-Lewin 91st-minute winner!",
-      "link": "https://www.youtube.com/watch?v=lhodVnPYiNM",
-      "pubDate": "2026-12-05T22:00:35Z",
-      "thumb": "https://i.ytimg.com/vi/lhodVnPYiNM/hqdefault.jpg"
-    },
-    {
       "team": "AFC Bournemouth",
       "title": "Cherries beaten for the first time since October in Tigers defeat  | AFC Bournemouth 0-2 Hull City",
       "link": "https://www.youtube.com/watch?v=AxuvzuP3k_E",
@@ -191,13 +268,6 @@
       "thumb": "https://i.ytimg.com/vi/Sn91RxO7iC0/hqdefault.jpg"
     },
     {
-      "team": "Leeds United",
-      "title": "“A top result\" | Dominic Calvert-Lewin reacts to goals | Leeds United 2-1 Ipswich Town",
-      "link": "https://www.youtube.com/watch?v=b1nG-vL2Go0",
-      "pubDate": "2026-12-05T22:00:06Z",
-      "thumb": "https://i.ytimg.com/vi/b1nG-vL2Go0/hqdefault.jpg"
-    },
-    {
       "team": "Aston Villa",
       "title": "MBAYE COMPLETES THE COME BACK!! | Aston Villa 3-3 Crystal Palace | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=TcUFYtRaqjU",
@@ -212,13 +282,6 @@
       "thumb": "https://i.ytimg.com/vi/t3x2GHvJPc4/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "MATCHDAY LIVE! HAALAND FIRES CITY AHEAD | Brentford 0-1 Man City | Premier League",
-      "link": "https://www.youtube.com/watch?v=BmqQmd7lgBY",
-      "pubDate": "2026-12-05T21:04:50Z",
-      "thumb": "https://i.ytimg.com/vi/BmqQmd7lgBY/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "POST-MATCH | Hurzeler & Vuskovic | Nottingham Forest v Brighton | Premier League",
       "link": "https://www.youtube.com/watch?v=Vd0EvgE0yYA",
@@ -231,13 +294,6 @@
       "link": "https://www.youtube.com/watch?v=KRUMjNUo3yw",
       "pubDate": "2026-12-05T20:58:14Z",
       "thumb": "https://i.ytimg.com/vi/KRUMjNUo3yw/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Poch's FIRST Win! Bruno on FIRE! Man United 3 - 1 Coventry! Fan's Forum!",
-      "link": "https://www.youtube.com/watch?v=MK78wseEBso",
-      "pubDate": "2026-12-05T20:05:40Z",
-      "thumb": "https://i.ytimg.com/vi/MK78wseEBso/hqdefault.jpg"
     },
     {
       "team": "Coventry City",
@@ -268,32 +324,11 @@
       "thumb": "https://i.ytimg.com/vi/Y5pdQUy1P7k/hqdefault.jpg"
     },
     {
-      "team": "Tottenham Hotspur",
-      "title": "The most remote Tottenham Supporters Club on earth | Clam Gulch, Alaska 🇺🇸",
-      "link": "https://www.youtube.com/watch?v=qyu23TwIhDc",
-      "pubDate": "2026-12-05T18:00:24Z",
-      "thumb": "https://i.ytimg.com/vi/qyu23TwIhDc/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "“Often these are the best type of wins” | Daniel Farke reaction | Leeds United 2-1 Ipswich Town",
-      "link": "https://www.youtube.com/watch?v=ORnqtQ2Jgm0",
-      "pubDate": "2026-12-05T18:00:22Z",
-      "thumb": "https://i.ytimg.com/vi/ORnqtQ2Jgm0/hqdefault.jpg"
-    },
-    {
       "team": "Aston Villa",
       "title": "\"We played a fantastic second half\" | Unai Emery on 3-3 draw with Palace",
       "link": "https://www.youtube.com/watch?v=5KTumfDWlp8",
       "pubDate": "2026-12-05T17:45:28Z",
       "thumb": "https://i.ytimg.com/vi/5KTumfDWlp8/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "Matchday Live: The Verdict | Leeds United v Ipswich Town",
-      "link": "https://www.youtube.com/watch?v=sbbXuiqgR4o",
-      "pubDate": "2026-12-05T17:39:57Z",
-      "thumb": "https://i.ytimg.com/vi/sbbXuiqgR4o/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
@@ -315,13 +350,6 @@
       "link": "https://www.youtube.com/watch?v=QdEgTfYlpk8",
       "pubDate": "2026-12-05T15:48:47Z",
       "thumb": "https://i.ytimg.com/vi/QdEgTfYlpk8/hqdefault.jpg?v=6b14327e"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Andoni on performance, red card & reaction | Chelsea vs Liverpol",
-      "link": "https://www.youtube.com/watch?v=xudcEauBSO4",
-      "pubDate": "2026-12-05T15:30:47Z",
-      "thumb": "https://i.ytimg.com/vi/xudcEauBSO4/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -366,25 +394,11 @@
       "thumb": "https://i.ytimg.com/vi/gVzlXwLV2Zg/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "Early team news and north London derby preview | Mikel Arteta's Tottenham Hotspur Press Conference",
-      "link": "https://www.youtube.com/watch?v=B-6VwjsGW7o",
-      "pubDate": "2026-12-04T14:12:56Z",
-      "thumb": "https://i.ytimg.com/vi/B-6VwjsGW7o/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "Nottingham Forest v Albion | Hurzeler pre-match press conference 🎙️",
       "link": "https://www.youtube.com/watch?v=vY3uT3E5aZw",
       "pubDate": "2026-12-04T10:49:34Z",
       "thumb": "https://i.ytimg.com/vi/vY3uT3E5aZw/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "HIGHLIGHTS | Brighton U21 v PSV U21 | Premier League International Cup",
-      "link": "https://www.youtube.com/watch?v=HN6KwkqGD7g",
-      "pubDate": "2026-12-04T10:02:41Z",
-      "thumb": "https://i.ytimg.com/vi/HN6KwkqGD7g/hqdefault.jpg"
     },
     {
       "team": "Fulham",
@@ -420,13 +434,6 @@
       "link": "https://www.youtube.com/watch?v=7SKYgNWB4_o",
       "pubDate": "2026-12-03T16:29:09Z",
       "thumb": "https://i.ytimg.com/vi/7SKYgNWB4_o/hqdefault.jpg?v=6b1198d5"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "Premier League Cup Live: Plymouth Argyle v AFC Bournemouth",
-      "link": "https://www.youtube.com/watch?v=9_OXF2s0czc",
-      "pubDate": "2026-12-03T16:17:22Z",
-      "thumb": "https://i.ytimg.com/vi/9_OXF2s0czc/hqdefault.jpg?v=6b119612"
     },
     {
       "team": "Coventry City",
