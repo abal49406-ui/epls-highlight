@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-06T19:17:26.612Z",
+  "updatedAt": "2026-12-07T01:15:25.117Z",
   "videos": [
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "EXTENDED HIGHLIGHTS | Nottingham Forest v Brighton | Premier League",
+      "link": "https://www.youtube.com/watch?v=-46bD_-3Sk8",
+      "pubDate": "2026-12-07T00:15:34Z",
+      "thumb": "https://i.ytimg.com/vi/-46bD_-3Sk8/hqdefault.jpg"
+    },
+    {
+      "team": "Chelsea",
+      "title": "Chelsea 3-0 Liverpool | HIGHLIGHTS - Extended | Premier League 2026/27",
+      "link": "https://www.youtube.com/watch?v=UA3rj-xqeVg",
+      "pubDate": "2026-12-07T00:01:22Z",
+      "thumb": "https://i.ytimg.com/vi/UA3rj-xqeVg/hqdefault.jpg"
+    },
+    {
+      "team": "Coventry City",
+      "title": "Manchester United 3-1 Coventry City | Extended Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=DtyXcRp19Y8",
+      "pubDate": "2026-12-07T00:01:15Z",
+      "thumb": "https://i.ytimg.com/vi/DtyXcRp19Y8/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Nottingham Forest 0-0 Brighton & Hove Albion | Premier League | Extended Highlights 🎬",
+      "link": "https://www.youtube.com/watch?v=QmpnwaXovC4",
+      "pubDate": "2026-12-07T00:00:36Z",
+      "thumb": "https://i.ytimg.com/vi/QmpnwaXovC4/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Extended Highlights: Chelsea 3-0 Liverpool | Reds lose at Stamford Bridge",
+      "link": "https://www.youtube.com/watch?v=bWDOWYJUMkw",
+      "pubDate": "2026-12-07T00:00:11Z",
+      "thumb": "https://i.ytimg.com/vi/bWDOWYJUMkw/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "EXTENDED HIGHLIGHTS | Brentford 1-1 Man City | Haaland on target as City draw at Brentford",
+      "link": "https://www.youtube.com/watch?v=n9Q2G1GPM2Q",
+      "pubDate": "2026-12-07T00:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/n9Q2G1GPM2Q/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "GABRIEL SCORES EQUALISER IN NORTH LONDON DERBY | HIGHLIGHTS | Tottenham vs Arsenal (1-1) | PL",
+      "link": "https://www.youtube.com/watch?v=GS6lpBFoaK0",
+      "pubDate": "2026-12-06T22:00:33Z",
+      "thumb": "https://i.ytimg.com/vi/GS6lpBFoaK0/hqdefault.jpg"
+    },
+    {
+      "team": "Fulham",
+      "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
+      "pubDate": "2026-12-06T22:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/7YsiJuINmYc/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "DERBY DAY DELIGHT! 🔥 | Newcastle United 0-1 Sunderland AFC | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=2GB_zbDeDew",
+      "pubDate": "2026-12-06T22:00:11Z",
+      "thumb": "https://i.ytimg.com/vi/2GB_zbDeDew/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "This is HUGE! Goldbridge Man Utd News",
+      "link": "https://www.youtube.com/watch?v=Rl6ersmSueA",
+      "pubDate": "2026-12-06T20:42:01Z",
+      "thumb": "https://i.ytimg.com/vi/Rl6ersmSueA/hqdefault.jpg"
+    },
     {
       "team": "Sunderland",
       "title": "Regis Le Bris And Trai Hume React To Derby Day Victory On Tyneside | Newcastle 0-1 Sunderland",
@@ -9,25 +79,11 @@
       "thumb": "https://i.ytimg.com/vi/bM8R_34RUrU/hqdefault.jpg"
     },
     {
-      "team": "Sunderland",
-      "title": "DERBY DAY DELIGHT! 🔥 | Newcastle United 0-1 Sunderland AFC | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=2GB_zbDeDew",
-      "pubDate": "2026-12-06T16:54:20Z",
-      "thumb": "https://i.ytimg.com/vi/2GB_zbDeDew/hqdefault.jpg"
-    },
-    {
       "team": "Tottenham Hotspur",
       "title": "Tottenham Hotspur v Arsenal | THE WARM-UP LIVE",
       "link": "https://www.youtube.com/watch?v=LmhLOgxIhKo",
       "pubDate": "2026-12-06T16:31:06Z",
       "thumb": "https://i.ytimg.com/vi/LmhLOgxIhKo/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "🔴 LIVE: Hashtag United v AFC Bournemouth Women",
-      "link": "https://www.youtube.com/watch?v=1v-0w3xSyqI",
-      "pubDate": "2026-12-06T14:49:29Z",
-      "thumb": "https://i.ytimg.com/vi/1v-0w3xSyqI/hqdefault.jpg?v=6b119764"
     },
     {
       "team": "Crystal Palace",
@@ -184,25 +240,11 @@
       "thumb": "https://i.ytimg.com/vi/HoeibxW2ynI/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "MATCHDAY LIVE! Brentford v Man City | Premier League",
-      "link": "https://www.youtube.com/watch?v=JQfjBY8kpvM",
-      "pubDate": "2026-12-05T19:59:04Z",
-      "thumb": "https://i.ytimg.com/vi/JQfjBY8kpvM/hqdefault.jpg"
-    },
-    {
       "team": "Coventry City",
       "title": "Frank Lampard and Jack Rudoni Reaction | Manchester United vs Coventry City | Premier League",
       "link": "https://www.youtube.com/watch?v=oHrziGGwtvc",
       "pubDate": "2026-12-05T19:40:02Z",
       "thumb": "https://i.ytimg.com/vi/oHrziGGwtvc/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Santos SUPERB! Man United 3-1 Coventry! Goldbridge Match Reaction",
-      "link": "https://www.youtube.com/watch?v=XGQau-cEQSU",
-      "pubDate": "2026-12-05T19:08:16Z",
-      "thumb": "https://i.ytimg.com/vi/XGQau-cEQSU/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -289,13 +331,6 @@
       "thumb": "https://i.ytimg.com/vi/xnEM2gpHaeg/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Champions League Training: Liverpool vs Porto | Live warm-ups",
-      "link": "https://www.youtube.com/watch?v=CIv2AxODtSQ",
-      "pubDate": "2026-12-05T14:58:54Z",
-      "thumb": "https://i.ytimg.com/vi/CIv2AxODtSQ/hqdefault.jpg?v=6b1426b1"
-    },
-    {
       "team": "Arsenal",
       "title": "INSIDE TRAINING | North London derby preparations 👊 | Premier League",
       "link": "https://www.youtube.com/watch?v=4qYVKmeox64",
@@ -338,13 +373,6 @@
       "thumb": "https://i.ytimg.com/vi/B-6VwjsGW7o/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "BRADSHAW BRACE SECURES WIN! ✌️ | Everton U18s 0-2 Nottingham Forest U18s | FA Youth Cup Highlights 🎬",
-      "link": "https://www.youtube.com/watch?v=0L7_hloW9mY",
-      "pubDate": "2026-12-04T12:23:10Z",
-      "thumb": "https://i.ytimg.com/vi/0L7_hloW9mY/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "Nottingham Forest v Albion | Hurzeler pre-match press conference 🎙️",
       "link": "https://www.youtube.com/watch?v=vY3uT3E5aZw",
@@ -359,13 +387,6 @@
       "thumb": "https://i.ytimg.com/vi/HN6KwkqGD7g/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "Cesc Fabregas: The Complete Midfielder! Every Arsenal Goal & Assist | Premier League Hall Of Fame",
-      "link": "https://www.youtube.com/watch?v=NQWEs-e8FPc",
-      "pubDate": "2026-12-04T08:01:44Z",
-      "thumb": "https://i.ytimg.com/vi/NQWEs-e8FPc/hqdefault.jpg"
-    },
-    {
       "team": "Fulham",
       "title": "Rodrigo Strike Earns The Point 🇧🇷 | Tottenham Hotspur 1-1 Fulham | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=n5ScniZlmJM",
@@ -373,39 +394,11 @@
       "thumb": "https://i.ytimg.com/vi/n5ScniZlmJM/hqdefault.jpg"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "title": "EXTENDED HIGHLIGHTS | AFC Bournemouth v Brighton | Premier League",
-      "link": "https://www.youtube.com/watch?v=ff7si1leoUg",
-      "pubDate": "2026-12-04T00:15:03Z",
-      "thumb": "https://i.ytimg.com/vi/ff7si1leoUg/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Extended Premier League Highlights | Liverpool 2-1 Sunderland AFC",
-      "link": "https://www.youtube.com/watch?v=r-Es2X-xtOo",
-      "pubDate": "2026-12-04T00:01:19Z",
-      "thumb": "https://i.ytimg.com/vi/r-Es2X-xtOo/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "EXTENDED HIGHLIGHTS | Hard-fought draw in west London | Brentford vs Arsenal (2-2) | PL",
-      "link": "https://www.youtube.com/watch?v=MAJ59VKHJ9A",
-      "pubDate": "2026-12-04T00:01:14Z",
-      "thumb": "https://i.ytimg.com/vi/MAJ59VKHJ9A/hqdefault.jpg"
-    },
-    {
       "team": "Newcastle United",
       "title": "Newcastle United 2 Manchester United 1 | EXTENDED Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=R2kX4AU0msU",
       "pubDate": "2026-12-04T00:00:34Z",
       "thumb": "https://i.ytimg.com/vi/R2kX4AU0msU/hqdefault.jpg"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "title": "Tottenham 1-1 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=OCzxxniQ1Zw",
-      "pubDate": "2026-12-03T23:51:34Z",
-      "thumb": "https://i.ytimg.com/vi/OCzxxniQ1Zw/hqdefault.jpg"
     },
     {
       "team": "Hull City",
@@ -450,11 +443,11 @@
       "thumb": "https://i.ytimg.com/vi/VQdgQwrZox0/hqdefault.jpg"
     },
     {
-      "team": "Coventry City",
-      "title": "Coventry City make it THREE wins in a row at home with Ipswich win | City Unseen EP177",
-      "link": "https://www.youtube.com/watch?v=ryYDPe6ziYQ",
-      "pubDate": "2026-12-03T13:15:39Z",
-      "thumb": "https://i.ytimg.com/vi/ryYDPe6ziYQ/hqdefault.jpg"
+      "team": "AFC Bournemouth",
+      "title": "Marco Rose on Thomas Tuchel, defensive solidity and Hull's season | Press Conference",
+      "link": "https://www.youtube.com/watch?v=pqyB_sqt_94",
+      "pubDate": "2026-12-03T14:31:27Z",
+      "thumb": "https://i.ytimg.com/vi/pqyB_sqt_94/hqdefault.jpg"
     },
     {
       "team": "Brentford",
@@ -497,13 +490,6 @@
       "link": "https://www.youtube.com/watch?v=P30NpPBENmc",
       "pubDate": "2026-11-27T12:15:35Z",
       "thumb": "https://i.ytimg.com/vi/P30NpPBENmc/hqdefault.jpg"
-    },
-    {
-      "team": "Fulham",
-      "title": "Muniz scores, extending unbeaten streak 🇧🇷 | Behind the scenes at Manchester City | FUL ACCESS",
-      "link": "https://www.youtube.com/watch?v=cWZorTQYWX8",
-      "pubDate": "2026-11-24T13:57:47Z",
-      "thumb": "https://i.ytimg.com/vi/cWZorTQYWX8/hqdefault.jpg"
     }
   ]
 }
