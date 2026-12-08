@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-07T23:27:39.758Z",
+  "updatedAt": "2026-12-08T08:31:45.870Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "United's Recruitment Is MILES Off! Kane & Rice Debate with Teddy Sheringham | Stick to United EP 17",
+      "link": "https://www.youtube.com/watch?v=Qen2shXcYx8",
+      "pubDate": "2026-12-08T08:00:36Z",
+      "thumb": "https://i.ytimg.com/vi/Qen2shXcYx8/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Stockport County U21 1-3 Leeds United U21 | Premier League Cup highlights",
+      "link": "https://www.youtube.com/watch?v=lX_NVKRfynY",
+      "pubDate": "2026-12-08T07:32:33Z",
+      "thumb": "https://i.ytimg.com/vi/lX_NVKRfynY/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Ilia Gruev | The Official Leeds United Podcast",
+      "link": "https://www.youtube.com/watch?v=c-B9UsKbZHA",
+      "pubDate": "2026-12-08T07:30:05Z",
+      "thumb": "https://i.ytimg.com/vi/c-B9UsKbZHA/hqdefault.jpg"
+    },
+    {
+      "team": "Fulham",
+      "title": "Fulham Fix | Epsiode 58 | Ray Lewington (Part 1)",
+      "link": "https://www.youtube.com/watch?v=dsl1c6VMp6I",
+      "pubDate": "2026-12-08T07:00:06Z",
+      "thumb": "https://i.ytimg.com/vi/dsl1c6VMp6I/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "EXTENDED HIGHLIGHTS | Unbeaten at Spurs in five seasons | Tottenham Hotspur vs Arsenal (1-1) | PL",
+      "link": "https://www.youtube.com/watch?v=8B_ivV8GEVU",
+      "pubDate": "2026-12-08T00:01:11Z",
+      "thumb": "https://i.ytimg.com/vi/8B_ivV8GEVU/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Extended Premier League Highlights | Newcastle United 0-1 Sunderland AFC",
+      "link": "https://www.youtube.com/watch?v=ZqGbQwtpbtk",
+      "pubDate": "2026-12-08T00:00:37Z",
+      "thumb": "https://i.ytimg.com/vi/ZqGbQwtpbtk/hqdefault.jpg"
+    },
     {
       "team": "Brighton & Hove Albion",
       "title": "PL CUP LIVE! Sheffield United v Brighton",
@@ -9,18 +51,18 @@
       "thumb": "https://i.ytimg.com/vi/_nxHylEpFbo/hqdefault.jpg"
     },
     {
+      "team": "AFC Bournemouth",
+      "title": "Premier League Cup Live: Plymouth Argyle v AFC Bournemouth",
+      "link": "https://www.youtube.com/watch?v=9_OXF2s0czc",
+      "pubDate": "2026-12-07T21:00:45Z",
+      "thumb": "https://i.ytimg.com/vi/9_OXF2s0czc/hqdefault.jpg?v=6b119612"
+    },
+    {
       "team": "Manchester United",
       "title": "What a JOKE! Nusa to United? Man United vs RB Leipzig Goldbridge Preview",
       "link": "https://www.youtube.com/watch?v=DxTcyiNBatg",
       "pubDate": "2026-12-07T20:45:54Z",
       "thumb": "https://i.ytimg.com/vi/DxTcyiNBatg/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "Premier League Cup Live: Plymouth Argyle v AFC Bournemouth",
-      "link": "https://www.youtube.com/watch?v=9_OXF2s0czc",
-      "pubDate": "2026-12-07T18:46:03Z",
-      "thumb": "https://i.ytimg.com/vi/9_OXF2s0czc/hqdefault.jpg?v=6b119612"
     },
     {
       "team": "Manchester City",
@@ -70,20 +112,6 @@
       "link": "https://www.youtube.com/watch?v=rIYYSoDvTw0",
       "pubDate": "2026-12-07T10:50:13Z",
       "thumb": "https://i.ytimg.com/vi/rIYYSoDvTw0/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "\"We wanted to put our footprint on the game\" | Simon Wood | Thornaby Women 0-4 Leeds United Women",
-      "link": "https://www.youtube.com/watch?v=i3dtQjXxByQ",
-      "pubDate": "2026-12-07T10:50:06Z",
-      "thumb": "https://i.ytimg.com/vi/i3dtQjXxByQ/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "FA Youth Cup progress! | Uncut exclusive footage | Lincoln City U18 1-2 Leeds United U18",
-      "link": "https://www.youtube.com/watch?v=4clYH3FQFlA",
-      "pubDate": "2026-12-07T10:44:24Z",
-      "thumb": "https://i.ytimg.com/vi/4clYH3FQFlA/hqdefault.jpg"
     },
     {
       "team": "Tottenham Hotspur",
@@ -168,13 +196,6 @@
       "link": "https://www.youtube.com/watch?v=2GB_zbDeDew",
       "pubDate": "2026-12-06T22:00:11Z",
       "thumb": "https://i.ytimg.com/vi/2GB_zbDeDew/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "This is HUGE! Goldbridge Man Utd News",
-      "link": "https://www.youtube.com/watch?v=Rl6ersmSueA",
-      "pubDate": "2026-12-06T20:42:01Z",
-      "thumb": "https://i.ytimg.com/vi/Rl6ersmSueA/hqdefault.jpg"
     },
     {
       "team": "Sunderland",
@@ -359,13 +380,6 @@
       "thumb": "https://i.ytimg.com/vi/xnEM2gpHaeg/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "INSIDE TRAINING | North London derby preparations 👊 | Premier League",
-      "link": "https://www.youtube.com/watch?v=4qYVKmeox64",
-      "pubDate": "2026-12-05T14:00:32Z",
-      "thumb": "https://i.ytimg.com/vi/4qYVKmeox64/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "THRILLING COMEBACK BY PALACE | Crystal Palace (4) 2-2 (3) Millwall | FA Youth Cup Highlights",
       "link": "https://www.youtube.com/watch?v=poz872PNiS8",
@@ -483,13 +497,6 @@
       "link": "https://www.youtube.com/watch?v=P1nxwhpKYfc",
       "pubDate": "2026-11-30T14:39:21Z",
       "thumb": "https://i.ytimg.com/vi/P1nxwhpKYfc/hqdefault.jpg"
-    },
-    {
-      "team": "Fulham",
-      "title": "Back Home, Bournemouth, Injury News 🗣️ | Álvaro Arbeloa Press Conference | Fulham v Bournemouth",
-      "link": "https://www.youtube.com/watch?v=P30NpPBENmc",
-      "pubDate": "2026-11-27T12:15:35Z",
-      "thumb": "https://i.ytimg.com/vi/P30NpPBENmc/hqdefault.jpg"
     }
   ]
 }
