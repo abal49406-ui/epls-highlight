@@ -1,12 +1,68 @@
 {
-  "updatedAt": "2026-12-09T18:59:17.576Z",
+  "updatedAt": "2026-12-10T08:04:58.434Z",
   "videos": [
+    {
+      "team": "Arsenal",
+      "title": "Highlights l Arsenal vs Real Madrid (2-4) l Champions League",
+      "link": "https://www.youtube.com/watch?v=qH465jazen0",
+      "pubDate": "2026-12-10T00:01:00Z",
+      "thumb": "https://i.ytimg.com/vi/qH465jazen0/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HIGHLIGHTS | Barcelona 2-1 Man City | Haaland scores in spirited defeat",
+      "link": "https://www.youtube.com/watch?v=3SaPwy_SGjw",
+      "pubDate": "2026-12-10T00:00:35Z",
+      "thumb": "https://i.ytimg.com/vi/3SaPwy_SGjw/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Post-Match Press Conference: Andoni Iraola's reaction to Liverpool vs Porto | Champions League",
+      "link": "https://www.youtube.com/watch?v=6Gd3RfzSkJc",
+      "pubDate": "2026-12-09T23:09:13Z",
+      "thumb": "https://i.ytimg.com/vi/6Gd3RfzSkJc/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "Villa 1-1 PSG | UEFA Champions League Highlights",
+      "link": "https://www.youtube.com/watch?v=vOAYgGUT9m0",
+      "pubDate": "2026-12-09T23:00:17Z",
+      "thumb": "https://i.ytimg.com/vi/vOAYgGUT9m0/hqdefault.jpg"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "Pre-match Press Conference | Jagiellonia Białystok",
+      "link": "https://www.youtube.com/watch?v=7VG5jkajNwg",
+      "pubDate": "2026-12-09T22:15:11Z",
+      "thumb": "https://i.ytimg.com/vi/7VG5jkajNwg/hqdefault.jpg"
+    },
     {
       "team": "Arsenal",
       "title": "THE BIGGEST OF CHAMPIONS LEAGUE FIXTURES 💫 | Live From N5 | Arsenal vs Real Madrid | UCL",
       "link": "https://www.youtube.com/watch?v=zyz6jNIK0b8",
-      "pubDate": "2026-12-09T18:49:10Z",
-      "thumb": "https://i.ytimg.com/vi/zyz6jNIK0b8/hqdefault.jpg?v=6b19a270"
+      "pubDate": "2026-12-09T20:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/zyz6jNIK0b8/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "Christian Eriksen's greatest ever Tottenham goals!",
+      "link": "https://www.youtube.com/watch?v=vXgs66ZVwvo",
+      "pubDate": "2026-12-09T20:00:07Z",
+      "thumb": "https://i.ytimg.com/vi/vXgs66ZVwvo/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "This WON'T Work! Poch TRANSFER Decision! Goldbridge Man Utd News",
+      "link": "https://www.youtube.com/watch?v=yyBHnyFN8VU",
+      "pubDate": "2026-12-09T19:55:04Z",
+      "thumb": "https://i.ytimg.com/vi/yyBHnyFN8VU/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Matchday: Liverpool vs Porto | Champions League build-up from Anfield",
+      "link": "https://www.youtube.com/watch?v=JgkFTnIcsmw",
+      "pubDate": "2026-12-09T19:19:54Z",
+      "thumb": "https://i.ytimg.com/vi/JgkFTnIcsmw/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
@@ -14,20 +70,6 @@
       "link": "https://www.youtube.com/watch?v=1eYS198NT-Y",
       "pubDate": "2026-12-09T18:35:51Z",
       "thumb": "https://i.ytimg.com/vi/1eYS198NT-Y/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "This WON'T Work! Poch TRANSFER Decision! Goldbridge Man Utd News",
-      "link": "https://www.youtube.com/watch?v=yyBHnyFN8VU",
-      "pubDate": "2026-12-09T18:34:44Z",
-      "thumb": "https://i.ytimg.com/vi/yyBHnyFN8VU/hqdefault.jpg?v=6b199f47"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Matchday: Liverpool vs Porto | Champions League build-up from Anfield",
-      "link": "https://www.youtube.com/watch?v=JgkFTnIcsmw",
-      "pubDate": "2026-12-09T18:32:54Z",
-      "thumb": "https://i.ytimg.com/vi/JgkFTnIcsmw/hqdefault.jpg?v=6b16847a"
     },
     {
       "team": "Sunderland",
@@ -49,13 +91,6 @@
       "link": "https://www.youtube.com/watch?v=CZIGIRuQ5is",
       "pubDate": "2026-12-09T17:38:11Z",
       "thumb": "https://i.ytimg.com/vi/CZIGIRuQ5is/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "AC Milan vs Sunderland AFC | Le Bris & Roefs | Europa League Press Conference",
-      "link": "https://www.youtube.com/watch?v=Mx6kzhz2Dzs",
-      "pubDate": "2026-12-09T17:36:12Z",
-      "thumb": "https://i.ytimg.com/vi/Mx6kzhz2Dzs/hqdefault.jpg"
     },
     {
       "team": "Brighton & Hove Albion",
@@ -191,13 +226,6 @@
       "thumb": "https://i.ytimg.com/vi/yRXMVshD3bg/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "Show del partido: Barça v City",
-      "link": "https://www.youtube.com/watch?v=2fytYfWEp6I",
-      "pubDate": "2026-12-08T18:20:50Z",
-      "thumb": "https://i.ytimg.com/vi/2fytYfWEp6I/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "Strand Larsen’s Fight Against Prostate Cancer | Roundtable Talk 🗣️",
       "link": "https://www.youtube.com/watch?v=1tWxMfJtxDk",
@@ -224,13 +252,6 @@
       "link": "https://www.youtube.com/watch?v=Cks_1UJu5vE",
       "pubDate": "2026-12-08T15:28:20Z",
       "thumb": "https://i.ytimg.com/vi/Cks_1UJu5vE/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "Press Conference: Arsenal vs Real Madrid | Champions League | UCL",
-      "link": "https://www.youtube.com/watch?v=SOA0uPI-12w",
-      "pubDate": "2026-12-08T14:26:44Z",
-      "thumb": "https://i.ytimg.com/vi/SOA0uPI-12w/hqdefault.jpg"
     },
     {
       "team": "Liverpool",
@@ -282,6 +303,13 @@
       "thumb": "https://i.ytimg.com/vi/dsl1c6VMp6I/hqdefault.jpg"
     },
     {
+      "team": "Sunderland",
+      "title": "Extended Premier League Highlights | Newcastle United 0-1 Sunderland AFC",
+      "link": "https://www.youtube.com/watch?v=ZqGbQwtpbtk",
+      "pubDate": "2026-12-08T00:00:37Z",
+      "thumb": "https://i.ytimg.com/vi/ZqGbQwtpbtk/hqdefault.jpg"
+    },
+    {
       "team": "Brighton & Hove Albion",
       "title": "PL CUP LIVE! Sheffield United v Brighton",
       "link": "https://www.youtube.com/watch?v=_nxHylEpFbo",
@@ -331,13 +359,6 @@
       "thumb": "https://i.ytimg.com/vi/QmpnwaXovC4/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Extended Highlights: Chelsea 3-0 Liverpool | Reds beaten at Stamford Bridge",
-      "link": "https://www.youtube.com/watch?v=bWDOWYJUMkw",
-      "pubDate": "2026-12-07T00:00:11Z",
-      "thumb": "https://i.ytimg.com/vi/bWDOWYJUMkw/hqdefault.jpg"
-    },
-    {
       "team": "Fulham",
       "title": "King Kenny Levels Late 👑 | Everton 2-2 Fulham | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=7YsiJuINmYc",
@@ -350,13 +371,6 @@
       "link": "https://www.youtube.com/watch?v=ukoJt08KeVw",
       "pubDate": "2026-12-06T14:00:16Z",
       "thumb": "https://i.ytimg.com/vi/ukoJt08KeVw/hqdefault.jpg"
-    },
-    {
-      "team": "Aston Villa",
-      "title": "Taylor Harwood-Bellis reacts to Villa's three goal comeback || Post-Match",
-      "link": "https://www.youtube.com/watch?v=Ch17unPtMZo",
-      "pubDate": "2026-12-06T08:00:03Z",
-      "thumb": "https://i.ytimg.com/vi/Ch17unPtMZo/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
@@ -392,13 +406,6 @@
       "link": "https://www.youtube.com/watch?v=Sn91RxO7iC0",
       "pubDate": "2026-12-05T22:00:20Z",
       "thumb": "https://i.ytimg.com/vi/Sn91RxO7iC0/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "Aston Villa 3-3 Crystal Palace | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=t3x2GHvJPc4",
-      "pubDate": "2026-12-05T21:45:16Z",
-      "thumb": "https://i.ytimg.com/vi/t3x2GHvJPc4/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
