@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-13T00:43:39.481Z",
+  "updatedAt": "2026-12-13T13:59:17.932Z",
   "videos": [
+    {
+      "team": "Arsenal",
+      "title": "BACK IN PREMIER LEAGUE ACTION 👊 | Live From N5 | Arsenal v Bournemouth | PL",
+      "link": "https://www.youtube.com/watch?v=n6N8YKYhwTg",
+      "pubDate": "2026-12-13T13:56:43Z",
+      "thumb": "https://i.ytimg.com/vi/n6N8YKYhwTg/hqdefault.jpg?v=6b1e8452"
+    },
+    {
+      "team": "Manchester City",
+      "title": "Etisalat Replay Reimagined | Highlights Compilation",
+      "link": "https://www.youtube.com/watch?v=xLGJuTBSR_w",
+      "pubDate": "2026-12-13T12:00:18Z",
+      "thumb": "https://i.ytimg.com/vi/xLGJuTBSR_w/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "New DOF Blow! Poch TRANSFER Dilemma! Man Utd News",
+      "link": "https://www.youtube.com/watch?v=DhppV2-s-58",
+      "pubDate": "2026-12-13T09:53:50Z",
+      "thumb": "https://i.ytimg.com/vi/DhppV2-s-58/hqdefault.jpg"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "OLISE MASTERCLASS 🪄🔥  | Crystal Palace 4-0 Manchester United | Classic Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=GAKTmvUgCbo",
+      "pubDate": "2026-12-13T09:27:15Z",
+      "thumb": "https://i.ytimg.com/vi/GAKTmvUgCbo/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "Rashford BACK in the Squad! Crystal Palace vs Man United Road Trip",
+      "link": "https://www.youtube.com/watch?v=ISjfRX8TcfE",
+      "pubDate": "2026-12-13T02:00:32Z",
+      "thumb": "https://i.ytimg.com/vi/ISjfRX8TcfE/hqdefault.jpg"
+    },
     {
       "team": "Chelsea",
       "title": "Manchester City 3-3 Chelsea | HIGHLIGHTS | Premier League 26/27",
@@ -126,13 +161,6 @@
       "link": "https://www.youtube.com/watch?v=KkMEhzbxXVY",
       "pubDate": "2026-12-12T17:39:08Z",
       "thumb": "https://i.ytimg.com/vi/KkMEhzbxXVY/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "MATCHDAY LIVE! Man City v Chelsea | Premier League",
-      "link": "https://www.youtube.com/watch?v=xgfHOomOuxQ",
-      "pubDate": "2026-12-12T17:29:03Z",
-      "thumb": "https://i.ytimg.com/vi/xgfHOomOuxQ/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -282,13 +310,6 @@
       "thumb": "https://i.ytimg.com/vi/KlwZKj3fiVo/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "Rashford BACK For Palace? Poch Presser Reaction! Daily United!",
-      "link": "https://www.youtube.com/watch?v=ENq0uu3MBVk",
-      "pubDate": "2026-12-11T14:51:03Z",
-      "thumb": "https://i.ytimg.com/vi/ENq0uu3MBVk/hqdefault.jpg"
-    },
-    {
       "team": "Chelsea",
       "title": "Alonso Press Conference | 11/12/26 | Manchester City vs Chelsea | CFC 26/27",
       "link": "https://www.youtube.com/watch?v=lggNLArZyNA",
@@ -329,13 +350,6 @@
       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
       "pubDate": "2026-12-11T11:22:48Z",
       "thumb": "https://i.ytimg.com/vi/j4ghlohR4Mg/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Como WANT Zirkzee! Martinez UNHAPPY? Man United Transfer News",
-      "link": "https://www.youtube.com/watch?v=lIkk3cI07OM",
-      "pubDate": "2026-12-11T10:52:12Z",
-      "thumb": "https://i.ytimg.com/vi/lIkk3cI07OM/hqdefault.jpg"
     },
     {
       "team": "Arsenal",
@@ -420,20 +434,6 @@
       "link": "https://www.youtube.com/watch?v=Oat3EwiN3No",
       "pubDate": "2026-12-10T08:59:07Z",
       "thumb": "https://i.ytimg.com/vi/Oat3EwiN3No/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "Highlights l Arsenal vs Real Madrid (2-4) l Champions League",
-      "link": "https://www.youtube.com/watch?v=qH465jazen0",
-      "pubDate": "2026-12-10T00:01:00Z",
-      "thumb": "https://i.ytimg.com/vi/qH465jazen0/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "Pre-match Press Conference | Jagiellonia Białystok",
-      "link": "https://www.youtube.com/watch?v=7VG5jkajNwg",
-      "pubDate": "2026-12-09T22:15:11Z",
-      "thumb": "https://i.ytimg.com/vi/7VG5jkajNwg/hqdefault.jpg"
     },
     {
       "team": "Tottenham Hotspur",
