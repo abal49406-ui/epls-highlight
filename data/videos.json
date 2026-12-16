@@ -1,9 +1,79 @@
 {
-  "updatedAt": "2026-12-15T15:51:22.942Z",
+  "updatedAt": "2026-12-16T07:34:01.491Z",
   "videos": [
     {
+      "team": "Leeds United",
+      "title": "⁠“It’s something so special here” | Jaka Bijol | The Official Leeds United Podcast",
+      "link": "https://www.youtube.com/watch?v=ZhRxQDWKwSs",
+      "pubDate": "2026-12-16T07:07:59Z",
+      "thumb": "https://i.ytimg.com/vi/ZhRxQDWKwSs/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HIGHLIGHTS | Man City 5-0 Bradford | A goal & three assists for Cherki | Carabao Cup Quarter Final",
+      "link": "https://www.youtube.com/watch?v=JLbfD7dJYXQ",
+      "pubDate": "2026-12-16T01:04:04Z",
+      "thumb": "https://i.ytimg.com/vi/JLbfD7dJYXQ/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "CITY HIT 5 TO REACH SEMI-FINALS | Man City 5-0 Bradford City | Carabao Cup | MATCHDAY LIVE!",
+      "link": "https://www.youtube.com/watch?v=f5FaEXDkNTk",
+      "pubDate": "2026-12-15T22:59:50Z",
+      "thumb": "https://i.ytimg.com/vi/f5FaEXDkNTk/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "Amad AND Bruno Gone in January?! Goldbridge Man Utd News",
+      "link": "https://www.youtube.com/watch?v=hpwwjVkQ-5s",
+      "pubDate": "2026-12-15T21:20:58Z",
+      "thumb": "https://i.ytimg.com/vi/hpwwjVkQ-5s/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HALF TIME! O'REILLY & LEWIS PUT CITY AHEAD | City 2-0 Bradford City | Carabao Cup | MATCHDAY LIVE!",
+      "link": "https://www.youtube.com/watch?v=Qdi-KRajAiU",
+      "pubDate": "2026-12-15T21:18:31Z",
+      "thumb": "https://i.ytimg.com/vi/Qdi-KRajAiU/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "MATCHDAY LIVE! Man City v Bradford City | Carabao Cup",
+      "link": "https://www.youtube.com/watch?v=TloqO_T2NtU",
+      "pubDate": "2026-12-15T20:13:04Z",
+      "thumb": "https://i.ytimg.com/vi/TloqO_T2NtU/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Andoni Iraola Press Conference | Liverpool vs Bournemouth | Carabao Cup",
+      "link": "https://www.youtube.com/watch?v=NnYtKL8ZWN0",
+      "pubDate": "2026-12-15T18:39:56Z",
+      "thumb": "https://i.ytimg.com/vi/NnYtKL8ZWN0/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "HAT-TRICK HERO JACKSON! 😍🇸🇳 | Coventry City vs Aston Villa | PITCHSIDE",
+      "link": "https://www.youtube.com/watch?v=AauDES0NhiI",
+      "pubDate": "2026-12-15T17:00:24Z",
+      "thumb": "https://i.ytimg.com/vi/AauDES0NhiI/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Big point at Anfield! | Uncut exclusive footage | Liverpool 0-0 Leeds United",
+      "link": "https://www.youtube.com/watch?v=HhArga0YSQ0",
+      "pubDate": "2026-12-15T17:00:05Z",
+      "thumb": "https://i.ytimg.com/vi/HhArga0YSQ0/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "ASK ME ANYTHING! Hugo Ekitike, Bradley Barcola & Jeremy Jacquet",
+      "link": "https://www.youtube.com/watch?v=MsVVxhGnrv0",
+      "pubDate": "2026-12-15T16:00:10Z",
+      "thumb": "https://i.ytimg.com/vi/MsVVxhGnrv0/hqdefault.jpg"
+    },
+    {
       "team": "Fulham",
-      "title": "10 Years Later: Giacomo Reunites with TC",
+      "title": "Tom Cairney reunites with viral fan after TEN years! 😮",
       "link": "https://www.youtube.com/watch?v=fMkJHHb3JnQ",
       "pubDate": "2026-12-15T15:00:05Z",
       "thumb": "https://i.ytimg.com/vi/fMkJHHb3JnQ/hqdefault.jpg"
@@ -14,20 +84,6 @@
       "link": "https://www.youtube.com/watch?v=ds1zsDuulWU",
       "pubDate": "2026-12-15T15:00:04Z",
       "thumb": "https://i.ytimg.com/vi/ds1zsDuulWU/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Andoni Iraola Press Conference | Liverpool vs Bournemouth | Carabao Cup",
-      "link": "https://www.youtube.com/watch?v=NnYtKL8ZWN0",
-      "pubDate": "2026-12-15T13:42:06Z",
-      "thumb": "https://i.ytimg.com/vi/NnYtKL8ZWN0/hqdefault.jpg?v=6b1d9684"
-    },
-    {
-      "team": "Manchester City",
-      "title": "Trying out RETRO 90s goalkeeper gear | Donnarumma & Rulli",
-      "link": "https://www.youtube.com/watch?v=F-A6u8xxJwI",
-      "pubDate": "2026-12-15T12:30:30Z",
-      "thumb": "https://i.ytimg.com/vi/F-A6u8xxJwI/hqdefault.jpg"
     },
     {
       "team": "Arsenal",
@@ -49,13 +105,6 @@
       "link": "https://www.youtube.com/watch?v=SZBB_5WcDvU",
       "pubDate": "2026-12-15T10:30:41Z",
       "thumb": "https://i.ytimg.com/vi/SZBB_5WcDvU/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "ASK ME ANYTHING! Hugo Ekitike, Bradley Barcola & Jeremy Jacquet",
-      "link": "https://www.youtube.com/watch?v=MsVVxhGnrv0",
-      "pubDate": "2026-12-15T10:29:04Z",
-      "thumb": "https://i.ytimg.com/vi/MsVVxhGnrv0/hqdefault.jpg"
     },
     {
       "team": "Crystal Palace",
@@ -212,32 +261,11 @@
       "thumb": "https://i.ytimg.com/vi/gcdkjvhOSDU/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "Cherki, Fernandez or Dias? 🤔 Can McAidoo Pick the Right Teammate For The Job?",
-      "link": "https://www.youtube.com/watch?v=V3Ar-nGZBO8",
-      "pubDate": "2026-12-14T12:00:10Z",
-      "thumb": "https://i.ytimg.com/vi/V3Ar-nGZBO8/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "FOUR GOAL THRILLER 🔥 | Women's Highlights | Palace 2-2 Manchester City",
       "link": "https://www.youtube.com/watch?v=fALXYL_nBXU",
       "pubDate": "2026-12-14T10:57:37Z",
       "thumb": "https://i.ytimg.com/vi/fALXYL_nBXU/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Big January NEEDED! Back In For Osimhen? Man United Transfer News!",
-      "link": "https://www.youtube.com/watch?v=bUW2FIencvc",
-      "pubDate": "2026-12-14T10:53:38Z",
-      "thumb": "https://i.ytimg.com/vi/bUW2FIencvc/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "MANAGER'S PREVIEW: Enzo Maresca | Man City v Bradford City | EFL Cup",
-      "link": "https://www.youtube.com/watch?v=nXaGyuV-TCA",
-      "pubDate": "2026-12-14T09:49:30Z",
-      "thumb": "https://i.ytimg.com/vi/nXaGyuV-TCA/hqdefault.jpg"
     },
     {
       "team": "Newcastle United",
@@ -252,13 +280,6 @@
       "link": "https://www.youtube.com/watch?v=r7AGRJ-p82c",
       "pubDate": "2026-12-14T00:01:07Z",
       "thumb": "https://i.ytimg.com/vi/r7AGRJ-p82c/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "Extended Highlights | Man City 3-3 Chelsea | Whirlwind of a game ends in a point!",
-      "link": "https://www.youtube.com/watch?v=Zip_KpDYcbY",
-      "pubDate": "2026-12-14T00:00:17Z",
-      "thumb": "https://i.ytimg.com/vi/Zip_KpDYcbY/hqdefault.jpg"
     },
     {
       "team": "Crystal Palace",
@@ -408,25 +429,11 @@
       "thumb": "https://i.ytimg.com/vi/JjU6Jb0v26o/hqdefault.jpg"
     },
     {
-      "team": "Leeds United",
-      "title": "Matchday Live: The Verdict | Liverpool v Leeds United",
-      "link": "https://www.youtube.com/watch?v=KkMEhzbxXVY",
-      "pubDate": "2026-12-12T17:39:08Z",
-      "thumb": "https://i.ytimg.com/vi/KkMEhzbxXVY/hqdefault.jpg"
-    },
-    {
       "team": "Ipswich Town",
       "title": "MATCHDAY LIVE | TOWN V NEWCASTLE UNITED",
       "link": "https://www.youtube.com/watch?v=YS-0EGKQQBY",
       "pubDate": "2026-12-12T17:28:15Z",
       "thumb": "https://i.ytimg.com/vi/YS-0EGKQQBY/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "Matchday Live | Liverpool v Leeds United",
-      "link": "https://www.youtube.com/watch?v=JlvoLq1yoQw",
-      "pubDate": "2026-12-12T14:58:48Z",
-      "thumb": "https://i.ytimg.com/vi/JlvoLq1yoQw/hqdefault.jpg"
     },
     {
       "team": "Tottenham Hotspur",
@@ -457,13 +464,6 @@
       "thumb": "https://i.ytimg.com/vi/oqYMJ-uQkUY/hqdefault.jpg"
     },
     {
-      "team": "Aston Villa",
-      "title": "🇫🇷 A point on the board against PSG 🏆 | Aston Villa v PSG | PITCHSIDE",
-      "link": "https://www.youtube.com/watch?v=NeZSanJXxmc",
-      "pubDate": "2026-12-11T16:09:11Z",
-      "thumb": "https://i.ytimg.com/vi/NeZSanJXxmc/hqdefault.jpg"
-    },
-    {
       "team": "Coventry City",
       "title": "Frank Lampard Pre-Match Press Conference | Coventry City vs Aston Villa | Premier League",
       "link": "https://www.youtube.com/watch?v=KlwZKj3fiVo",
@@ -476,13 +476,6 @@
       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
       "pubDate": "2026-12-11T11:22:48Z",
       "thumb": "https://i.ytimg.com/vi/j4ghlohR4Mg/hqdefault.jpg"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "title": "Behind the scenes at Tottenham training ahead of Hull in the Premier League!",
-      "link": "https://www.youtube.com/watch?v=EcK6MtNqJ3A",
-      "pubDate": "2026-12-10T13:30:03Z",
-      "thumb": "https://i.ytimg.com/vi/EcK6MtNqJ3A/hqdefault.jpg"
     },
     {
       "team": "Hull City",
