@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-17T00:19:44.094Z",
+  "updatedAt": "2026-12-17T06:06:58.071Z",
   "videos": [
+    {
+      "team": "Crystal Palace",
+      "title": "ROCKET FROM TIMBER 🚀🇳🇱 | Crystal Palace 1-0 Sunderland | Carabao Cup Highlights",
+      "link": "https://www.youtube.com/watch?v=0vf_YDjUxME",
+      "pubDate": "2026-12-17T01:06:28Z",
+      "thumb": "https://i.ytimg.com/vi/0vf_YDjUxME/hqdefault.jpg"
+    },
     {
       "team": "Liverpool",
       "title": "Extended Highlights: Liverpool 4-2 Bournemouth | Nyoni Brilliance, Munoz double & McConnell strike!",
@@ -315,13 +322,6 @@
       "link": "https://www.youtube.com/watch?v=Qwidtu-tjxQ",
       "pubDate": "2026-12-14T16:03:08Z",
       "thumb": "https://i.ytimg.com/vi/Qwidtu-tjxQ/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "FOUR GOAL THRILLER 🔥 | Women's Highlights | Palace 2-2 Manchester City",
-      "link": "https://www.youtube.com/watch?v=fALXYL_nBXU",
-      "pubDate": "2026-12-14T10:57:37Z",
-      "thumb": "https://i.ytimg.com/vi/fALXYL_nBXU/hqdefault.jpg"
     },
     {
       "team": "Newcastle United",
