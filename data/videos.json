@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-17T06:06:58.071Z",
+  "updatedAt": "2026-12-17T13:09:43.446Z",
   "videos": [
+    {
+      "team": "Sunderland",
+      "title": "Sunderland AFC vs Crystal Palace | Régis Le Bris' Premier League Press Conference 🎙️",
+      "link": "https://www.youtube.com/watch?v=ajDzj1QOZ6Q",
+      "pubDate": "2026-12-17T12:58:34Z",
+      "thumb": "https://i.ytimg.com/vi/ajDzj1QOZ6Q/hqdefault.jpg"
+    },
+    {
+      "team": "Hull City",
+      "title": "Manchester City (A) | Sergej Jakirović's Live Pre-Match Press Conference",
+      "link": "https://www.youtube.com/watch?v=u9cfO74lsdw",
+      "pubDate": "2026-12-17T12:54:38Z",
+      "thumb": "https://i.ytimg.com/vi/u9cfO74lsdw/hqdefault.jpg?v=6b23d1e9"
+    },
+    {
+      "team": "Manchester United",
+      "title": "Shock TRANSFER!? Rangnick UNITED Warning! Man Utd Transfer News",
+      "link": "https://www.youtube.com/watch?v=R8-ML_sdLzw",
+      "pubDate": "2026-12-17T11:08:13Z",
+      "thumb": "https://i.ytimg.com/vi/R8-ML_sdLzw/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "LONG RANGE ROCKETS! 🚀 | Amazing Arsenal Goals Ft. Bukayo Saka vs Manchester United | Premier League",
+      "link": "https://www.youtube.com/watch?v=Gwj5Z3Xe8Hc",
+      "pubDate": "2026-12-17T10:01:32Z",
+      "thumb": "https://i.ytimg.com/vi/Gwj5Z3Xe8Hc/hqdefault.jpg"
+    },
+    {
+      "team": "AFC Bournemouth",
+      "title": "Cherries defeated at Anfield as Carabao Cup run ends in Merseyside | Liverpool 4-2 AFC Bournemouth",
+      "link": "https://www.youtube.com/watch?v=RjxpRVKsWgM",
+      "pubDate": "2026-12-17T09:13:44Z",
+      "thumb": "https://i.ytimg.com/vi/RjxpRVKsWgM/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "United's January TRANSFER shortlist! Saudi Takeover LATEST! Ben Jacobs Man United News",
+      "link": "https://www.youtube.com/watch?v=JUIgggaKPUk",
+      "pubDate": "2026-12-17T07:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/JUIgggaKPUk/hqdefault.jpg"
+    },
     {
       "team": "Crystal Palace",
       "title": "ROCKET FROM TIMBER 🚀🇳🇱 | Crystal Palace 1-0 Sunderland | Carabao Cup Highlights",
@@ -135,13 +177,6 @@
       "thumb": "https://i.ytimg.com/vi/ecYyOH0oB1s/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "CLUELESS! Glazers WON'T Sell! No TRANSFER Funds! Goldbridge Man Utd News",
-      "link": "https://www.youtube.com/watch?v=ZjJiquCnBiA",
-      "pubDate": "2026-12-16T11:15:24Z",
-      "thumb": "https://i.ytimg.com/vi/ZjJiquCnBiA/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "OSORIO BRILLIANCE 🇨🇱 | ACCESS ALL OVER - Manchester United",
       "link": "https://www.youtube.com/watch?v=lHCN7P4Yfqs",
@@ -168,13 +203,6 @@
       "link": "https://www.youtube.com/watch?v=f5FaEXDkNTk",
       "pubDate": "2026-12-15T22:59:50Z",
       "thumb": "https://i.ytimg.com/vi/f5FaEXDkNTk/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Amad AND Bruno Gone in January?! Goldbridge Man Utd News",
-      "link": "https://www.youtube.com/watch?v=hpwwjVkQ-5s",
-      "pubDate": "2026-12-15T21:20:58Z",
-      "thumb": "https://i.ytimg.com/vi/hpwwjVkQ-5s/hqdefault.jpg"
     },
     {
       "team": "Manchester City",
@@ -217,20 +245,6 @@
       "link": "https://www.youtube.com/watch?v=ds1zsDuulWU",
       "pubDate": "2026-12-15T15:00:04Z",
       "thumb": "https://i.ytimg.com/vi/ds1zsDuulWU/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "ARTETA REACTS TO BOURNEMOUTH WIN | Bench Cam | Havertz, Odegaard and Guimaraes on target",
-      "link": "https://www.youtube.com/watch?v=YA23ABE5n44",
-      "pubDate": "2026-12-15T12:00:02Z",
-      "thumb": "https://i.ytimg.com/vi/YA23ABE5n44/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "90 Minutes of Drama! 🤯 | Sunderland AFC vs Nottingham Forest | Access All Areas",
-      "link": "https://www.youtube.com/watch?v=KmwgB2_9L8s",
-      "pubDate": "2026-12-15T11:45:02Z",
-      "thumb": "https://i.ytimg.com/vi/KmwgB2_9L8s/hqdefault.jpg"
     },
     {
       "team": "AFC Bournemouth",
@@ -401,13 +415,6 @@
       "thumb": "https://i.ytimg.com/vi/oitp70hNr-Y/hqdefault.jpg"
     },
     {
-      "team": "Newcastle United",
-      "title": "Ipswich Town 0 Newcastle United 3 | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=fkllJpTk5Gk",
-      "pubDate": "2026-12-12T22:00:12Z",
-      "thumb": "https://i.ytimg.com/vi/fkllJpTk5Gk/hqdefault.jpg"
-    },
-    {
       "team": "Fulham",
       "title": "Derby Day Defeat | Fulham 0-2 Brentford | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
@@ -436,13 +443,6 @@
       "thumb": "https://i.ytimg.com/vi/KRKAQlwgF-k/hqdefault.jpg"
     },
     {
-      "team": "Hull City",
-      "title": "McVitie's The Ones That Bring Us Together | Pride Of Britain Winner Surprise!",
-      "link": "https://www.youtube.com/watch?v=nmajinKShPo",
-      "pubDate": "2026-12-12T18:00:32Z",
-      "thumb": "https://i.ytimg.com/vi/nmajinKShPo/hqdefault.jpg"
-    },
-    {
       "team": "Ipswich Town",
       "title": "MATCHDAY LIVE | TOWN V NEWCASTLE UNITED",
       "link": "https://www.youtube.com/watch?v=YS-0EGKQQBY",
@@ -455,13 +455,6 @@
       "link": "https://www.youtube.com/watch?v=slaqiWKCeK8",
       "pubDate": "2026-12-12T11:12:03Z",
       "thumb": "https://i.ytimg.com/vi/slaqiWKCeK8/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "Kroupi and Adli score but Europe unbeaten run comes to an end | AFC Bournemouth 2-3 Viktoria Plzeň",
-      "link": "https://www.youtube.com/watch?v=o4CeygLGm7k",
-      "pubDate": "2026-12-12T00:00:35Z",
-      "thumb": "https://i.ytimg.com/vi/o4CeygLGm7k/hqdefault.jpg"
     },
     {
       "team": "Tottenham Hotspur",
