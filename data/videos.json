@@ -1,6 +1,76 @@
 {
-  "updatedAt": "2026-12-16T18:19:15.870Z",
+  "updatedAt": "2026-12-17T00:19:44.094Z",
   "videos": [
+    {
+      "team": "Liverpool",
+      "title": "Extended Highlights: Liverpool 4-2 Bournemouth | Nyoni Brilliance, Munoz double & McConnell strike!",
+      "link": "https://www.youtube.com/watch?v=vTmSe5Q-Qy0",
+      "pubDate": "2026-12-17T00:00:20Z",
+      "thumb": "https://i.ytimg.com/vi/vTmSe5Q-Qy0/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Extended Carabao Cup Highlights | Crystal Palace 1-0 Sunderland AFC",
+      "link": "https://www.youtube.com/watch?v=csfJoLWhYxQ",
+      "pubDate": "2026-12-17T00:00:15Z",
+      "thumb": "https://i.ytimg.com/vi/csfJoLWhYxQ/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Andoni Iraola's press conference | Liverpool 4-2 Bournemouth | Munoz as striker & Nyoni form",
+      "link": "https://www.youtube.com/watch?v=JF7bXZ3qPNw",
+      "pubDate": "2026-12-16T23:42:44Z",
+      "thumb": "https://i.ytimg.com/vi/JF7bXZ3qPNw/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Highlights: Liverpool 4-2 Bournemouth | Munoz double, McConnell & Nyoni send Reds into semi-final",
+      "link": "https://www.youtube.com/watch?v=SfWftUSoXCc",
+      "pubDate": "2026-12-16T23:19:12Z",
+      "thumb": "https://i.ytimg.com/vi/SfWftUSoXCc/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Crystal Palace 1-0 Sunderland AFC | Carabao Cup Highlights",
+      "link": "https://www.youtube.com/watch?v=QrKeQGt3XGM",
+      "pubDate": "2026-12-16T23:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/QrKeQGt3XGM/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Regis Le Bris and Luke O'Nien | Post-Match Reaction",
+      "link": "https://www.youtube.com/watch?v=b94gau8OB_s",
+      "pubDate": "2026-12-16T22:29:49Z",
+      "thumb": "https://i.ytimg.com/vi/b94gau8OB_s/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "Panathinaikos FC v Albion | Hurzeler & Hinshelwood pre-match press conference 🎙️",
+      "link": "https://www.youtube.com/watch?v=Yj-lJMhyvuI",
+      "pubDate": "2026-12-16T22:27:29Z",
+      "thumb": "https://i.ytimg.com/vi/Yj-lJMhyvuI/hqdefault.jpg"
+    },
+    {
+      "team": "Hull City",
+      "title": "Gooooooood Win Under The Lights 😏 Behind The Tigers Spurs (h)",
+      "link": "https://www.youtube.com/watch?v=2SQYglbPAjM",
+      "pubDate": "2026-12-16T20:00:06Z",
+      "thumb": "https://i.ytimg.com/vi/2SQYglbPAjM/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "HUGE Moves! Hall AND Schlotterbeck Bid?! Goldbridge Man Utd News",
+      "link": "https://www.youtube.com/watch?v=rjNuDZOpHEQ",
+      "pubDate": "2026-12-16T19:51:15Z",
+      "thumb": "https://i.ytimg.com/vi/rjNuDZOpHEQ/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Matchday Live: Liverpool vs Bournemouth | Carabao Cup build-up from Anfield",
+      "link": "https://www.youtube.com/watch?v=b8YKH6Dy96k",
+      "pubDate": "2026-12-16T19:24:49Z",
+      "thumb": "https://i.ytimg.com/vi/b8YKH6Dy96k/hqdefault.jpg"
+    },
     {
       "team": "Arsenal",
       "title": "SIGNING DAY AND NATIONAL GALLERY | Behind the scenes | Jurrien Timber signs new contract",
@@ -114,13 +184,6 @@
       "thumb": "https://i.ytimg.com/vi/TloqO_T2NtU/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Andoni Iraola Press Conference | Liverpool vs Bournemouth | Carabao Cup",
-      "link": "https://www.youtube.com/watch?v=NnYtKL8ZWN0",
-      "pubDate": "2026-12-15T18:39:56Z",
-      "thumb": "https://i.ytimg.com/vi/NnYtKL8ZWN0/hqdefault.jpg"
-    },
-    {
       "team": "Aston Villa",
       "title": "HAT-TRICK HERO JACKSON! 😍🇸🇳 | Coventry City vs Aston Villa | PITCHSIDE",
       "link": "https://www.youtube.com/watch?v=AauDES0NhiI",
@@ -133,13 +196,6 @@
       "link": "https://www.youtube.com/watch?v=HhArga0YSQ0",
       "pubDate": "2026-12-15T17:00:05Z",
       "thumb": "https://i.ytimg.com/vi/HhArga0YSQ0/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "ASK ME ANYTHING! Hugo Ekitike, Bradley Barcola & Jeremy Jacquet",
-      "link": "https://www.youtube.com/watch?v=MsVVxhGnrv0",
-      "pubDate": "2026-12-15T16:00:10Z",
-      "thumb": "https://i.ytimg.com/vi/MsVVxhGnrv0/hqdefault.jpg"
     },
     {
       "team": "Fulham",
@@ -184,13 +240,6 @@
       "thumb": "https://i.ytimg.com/vi/mGJKlDdIks8/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "Rooney Returns From the Jungle to Man United CHAOS! | Stick to United EP 18",
-      "link": "https://www.youtube.com/watch?v=f_HN2B7SyfY",
-      "pubDate": "2026-12-15T08:00:08Z",
-      "thumb": "https://i.ytimg.com/vi/f_HN2B7SyfY/hqdefault.jpg"
-    },
-    {
       "team": "Tottenham Hotspur",
       "title": "Hull City 2-0 Tottenham | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=-H0R6mmfA80",
@@ -224,13 +273,6 @@
       "link": "https://www.youtube.com/watch?v=ir666wwSXcY",
       "pubDate": "2026-12-15T00:00:36Z",
       "thumb": "https://i.ytimg.com/vi/ir666wwSXcY/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Sunderland AFC 2-2 Nottingham Forest | Extended Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=S5YThjAXWDg",
-      "pubDate": "2026-12-15T00:00:10Z",
-      "thumb": "https://i.ytimg.com/vi/S5YThjAXWDg/hqdefault.jpg"
     },
     {
       "team": "Hull City",
@@ -268,39 +310,11 @@
       "thumb": "https://i.ytimg.com/vi/8ra_xlT3r2o/hqdefault.jpg"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "title": "HIGHLIGHTS | Grimsby Town v Brighton | FA Youth Cup",
-      "link": "https://www.youtube.com/watch?v=LqQ-3iG2yFM",
-      "pubDate": "2026-12-14T16:21:27Z",
-      "thumb": "https://i.ytimg.com/vi/LqQ-3iG2yFM/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Sunderland AFC vs Crystal Palace | Régis Le Bris' Premier League Press Conference 🎙️",
-      "link": "https://www.youtube.com/watch?v=ajDzj1QOZ6Q",
-      "pubDate": "2026-12-14T16:09:27Z",
-      "thumb": "https://i.ytimg.com/vi/ajDzj1QOZ6Q/hqdefault.jpg?v=6b2014b9"
-    },
-    {
       "team": "Nottingham Forest",
       "title": "Nottingham Forest Women 3-2 Sunderland Women | FA Cup Highlights 📺",
       "link": "https://www.youtube.com/watch?v=Qwidtu-tjxQ",
       "pubDate": "2026-12-14T16:03:08Z",
       "thumb": "https://i.ytimg.com/vi/Qwidtu-tjxQ/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Highlights: Birmingham City 2-4 Liverpool | FOUR Beata Olsson goals in 16 MINUTES! 😳",
-      "link": "https://www.youtube.com/watch?v=pjRZdBpZm8s",
-      "pubDate": "2026-12-14T15:11:50Z",
-      "thumb": "https://i.ytimg.com/vi/pjRZdBpZm8s/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Coming soon: 'The Kop' | The story of the world's most iconic stand",
-      "link": "https://www.youtube.com/watch?v=gcdkjvhOSDU",
-      "pubDate": "2026-12-14T12:00:24Z",
-      "thumb": "https://i.ytimg.com/vi/gcdkjvhOSDU/hqdefault.jpg"
     },
     {
       "team": "Crystal Palace",
@@ -336,13 +350,6 @@
       "link": "https://www.youtube.com/watch?v=OlB5Hk6-J2U",
       "pubDate": "2026-12-13T22:00:35Z",
       "thumb": "https://i.ytimg.com/vi/OlB5Hk6-J2U/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Isidor & O'Nien On Target | Sunderland AFC 2-2 Nottingham Forest | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=P_h-9-l0O-A",
-      "pubDate": "2026-12-13T22:00:34Z",
-      "thumb": "https://i.ytimg.com/vi/P_h-9-l0O-A/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -483,13 +490,6 @@
       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
       "pubDate": "2026-12-11T11:22:48Z",
       "thumb": "https://i.ytimg.com/vi/j4ghlohR4Mg/hqdefault.jpg"
-    },
-    {
-      "team": "Hull City",
-      "title": "Tottenham Hotspur (H) | Sergej Jakirović's Live Pre-Match Press Conference",
-      "link": "https://www.youtube.com/watch?v=elp6V_68nto",
-      "pubDate": "2026-12-10T13:23:43Z",
-      "thumb": "https://i.ytimg.com/vi/elp6V_68nto/hqdefault.jpg"
     },
     {
       "team": "Fulham",
