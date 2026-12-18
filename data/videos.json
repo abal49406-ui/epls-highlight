@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-17T22:25:51.597Z",
+  "updatedAt": "2026-12-18T01:42:57.164Z",
   "videos": [
+    {
+      "team": "Hull City",
+      "title": "Manchester City (A) | Sergej Jakirović's Live Pre-Match Press Conference",
+      "link": "https://www.youtube.com/watch?v=u9cfO74lsdw",
+      "pubDate": "2026-12-18T01:14:31Z",
+      "thumb": "https://i.ytimg.com/vi/u9cfO74lsdw/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "POST-MATCH | Hurzeler, Gross & Ayari | Panathinaikos v Brighton | UEFA Conference League",
+      "link": "https://www.youtube.com/watch?v=0VfNt5sLyZU",
+      "pubDate": "2026-12-17T22:36:46Z",
+      "thumb": "https://i.ytimg.com/vi/0VfNt5sLyZU/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Simakin TRANSFER Blow? Mainoo TRANSER Meltdown! Man Utd Transfer News",
@@ -98,13 +112,6 @@
       "link": "https://www.youtube.com/watch?v=debEJwFGMoE",
       "pubDate": "2026-12-17T13:48:40Z",
       "thumb": "https://i.ytimg.com/vi/debEJwFGMoE/hqdefault.jpg"
-    },
-    {
-      "team": "Hull City",
-      "title": "Manchester City (A) | Sergej Jakirović's Live Pre-Match Press Conference",
-      "link": "https://www.youtube.com/watch?v=u9cfO74lsdw",
-      "pubDate": "2026-12-17T13:13:01Z",
-      "thumb": "https://i.ytimg.com/vi/u9cfO74lsdw/hqdefault.jpg?v=6b23d1e9"
     },
     {
       "team": "Sunderland",
@@ -357,13 +364,6 @@
       "link": "https://www.youtube.com/watch?v=hVe8HWOsKUY",
       "pubDate": "2026-12-14T21:04:55Z",
       "thumb": "https://i.ytimg.com/vi/hVe8HWOsKUY/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "PL2 LIVE! West Brom v Brighton",
-      "link": "https://www.youtube.com/watch?v=_9eJMCvI_NQ",
-      "pubDate": "2026-12-14T21:01:28Z",
-      "thumb": "https://i.ytimg.com/vi/_9eJMCvI_NQ/hqdefault.jpg"
     },
     {
       "team": "Newcastle United",
