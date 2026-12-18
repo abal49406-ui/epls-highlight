@@ -1,19 +1,61 @@
 {
-  "updatedAt": "2026-12-18T14:19:47.463Z",
+  "updatedAt": "2026-12-18T19:01:15.116Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "Poch ALARMING Message! Arsenal vs Man United Goldbridge Preview",
+      "link": "https://www.youtube.com/watch?v=wFqIztYsb9w",
+      "pubDate": "2026-12-18T18:51:17Z",
+      "thumb": "https://i.ytimg.com/vi/wFqIztYsb9w/hqdefault.jpg?v=6b257b9d"
+    },
+    {
+      "team": "Manchester City",
+      "title": "ANTOINE SEMENYO: STEP BY STEP",
+      "link": "https://www.youtube.com/watch?v=vbxNzAOZypE",
+      "pubDate": "2026-12-18T18:00:11Z",
+      "thumb": "https://i.ytimg.com/vi/vbxNzAOZypE/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "HIGHLIGHTS | Panathinaikos v Brighton | UEFA Conference League",
+      "link": "https://www.youtube.com/watch?v=eOb5GKXTofo",
+      "pubDate": "2026-12-18T18:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/eOb5GKXTofo/hqdefault.jpg"
+    },
+    {
+      "team": "Ipswich Town",
+      "title": "GARY O'NEIL'S PRE-BRIGHTON PRESS CONFERENCE",
+      "link": "https://www.youtube.com/watch?v=BpGMF-JBfgk",
+      "pubDate": "2026-12-18T17:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/BpGMF-JBfgk/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Oliver Glasner Press Conference 🎙️ | Nottingham Forest vs Everton | Premier League",
+      "link": "https://www.youtube.com/watch?v=kynOY3a1dts",
+      "pubDate": "2026-12-18T15:35:46Z",
+      "thumb": "https://i.ytimg.com/vi/kynOY3a1dts/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "Poch's BIG Transfer Decision! Arsenal Tactical Preview! | Daily United",
+      "link": "https://www.youtube.com/watch?v=QWjBcrDH-9s",
+      "pubDate": "2026-12-18T15:06:32Z",
+      "thumb": "https://i.ytimg.com/vi/QWjBcrDH-9s/hqdefault.jpg"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "\"It's a disaster\" 🚨🗣️ | Premier League Press Conference: Sunderland",
+      "link": "https://www.youtube.com/watch?v=3RebprTIckc",
+      "pubDate": "2026-12-18T15:01:44Z",
+      "thumb": "https://i.ytimg.com/vi/3RebprTIckc/hqdefault.jpg"
+    },
     {
       "team": "Arsenal",
       "title": "LIVE PRESS CONFERENCE | Mikel Arteta previews Manchester United | Premier League",
       "link": "https://www.youtube.com/watch?v=3eiIR97pU4Y",
       "pubDate": "2026-12-18T14:16:42Z",
       "thumb": "https://i.ytimg.com/vi/3eiIR97pU4Y/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Poch's BIG Transfer Decision! Arsenal Tactical Preview! | Daily United",
-      "link": "https://www.youtube.com/watch?v=QWjBcrDH-9s",
-      "pubDate": "2026-12-18T14:00:16Z",
-      "thumb": "https://i.ytimg.com/vi/QWjBcrDH-9s/hqdefault.jpg?v=6b252a35"
     },
     {
       "team": "Liverpool",
@@ -119,13 +161,6 @@
       "link": "https://www.youtube.com/watch?v=vn1kQ0I_oBc",
       "pubDate": "2026-12-17T15:07:38Z",
       "thumb": "https://i.ytimg.com/vi/vn1kQ0I_oBc/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "HUGE EXITS Planned? Vivell TRANSFER Plea! Daily United",
-      "link": "https://www.youtube.com/watch?v=jVX9KG54PTA",
-      "pubDate": "2026-12-17T15:05:12Z",
-      "thumb": "https://i.ytimg.com/vi/jVX9KG54PTA/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
@@ -254,13 +289,6 @@
       "thumb": "https://i.ytimg.com/vi/lHCN7P4Yfqs/hqdefault.jpg"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "title": "HIGHLIGHTS | West Brom U21 v Albion U21 | PL2",
-      "link": "https://www.youtube.com/watch?v=JIP5eSOqUSU",
-      "pubDate": "2026-12-16T10:03:10Z",
-      "thumb": "https://i.ytimg.com/vi/JIP5eSOqUSU/hqdefault.jpg"
-    },
-    {
       "team": "Manchester City",
       "title": "HIGHLIGHTS | Man City 5-0 Bradford | A goal & three assists for Cherki | Carabao Cup Quarter Final",
       "link": "https://www.youtube.com/watch?v=JLbfD7dJYXQ",
@@ -273,13 +301,6 @@
       "link": "https://www.youtube.com/watch?v=f5FaEXDkNTk",
       "pubDate": "2026-12-15T22:59:50Z",
       "thumb": "https://i.ytimg.com/vi/f5FaEXDkNTk/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "HALF TIME! O'REILLY & LEWIS PUT CITY AHEAD | City 2-0 Bradford City | Carabao Cup | MATCHDAY LIVE!",
-      "link": "https://www.youtube.com/watch?v=Qdi-KRajAiU",
-      "pubDate": "2026-12-15T21:18:31Z",
-      "thumb": "https://i.ytimg.com/vi/Qdi-KRajAiU/hqdefault.jpg"
     },
     {
       "team": "Aston Villa",
@@ -317,13 +338,6 @@
       "thumb": "https://i.ytimg.com/vi/SZBB_5WcDvU/hqdefault.jpg"
     },
     {
-      "team": "Crystal Palace",
-      "title": "EXTENDED HIGHLIGHTS | MATETA BRACE ⚽️🇫🇷 | Crystal Palace 2 - 1 Manchester United | Premier League",
-      "link": "https://www.youtube.com/watch?v=mGJKlDdIks8",
-      "pubDate": "2026-12-15T09:00:05Z",
-      "thumb": "https://i.ytimg.com/vi/mGJKlDdIks8/hqdefault.jpg"
-    },
-    {
       "team": "Tottenham Hotspur",
       "title": "Hull City 2-0 Tottenham | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=-H0R6mmfA80",
@@ -343,13 +357,6 @@
       "link": "https://www.youtube.com/watch?v=4xpu-FtLC6o",
       "pubDate": "2026-12-15T00:01:37Z",
       "thumb": "https://i.ytimg.com/vi/4xpu-FtLC6o/hqdefault.jpg"
-    },
-    {
-      "team": "Nottingham Forest",
-      "title": "Sunderland 2-2 Nottingham Forest | Premier League | Extended Highlights 🎬",
-      "link": "https://www.youtube.com/watch?v=ir666wwSXcY",
-      "pubDate": "2026-12-15T00:00:36Z",
-      "thumb": "https://i.ytimg.com/vi/ir666wwSXcY/hqdefault.jpg"
     },
     {
       "team": "Hull City",
@@ -476,13 +483,6 @@
       "link": "https://www.youtube.com/watch?v=q4UHV9m4BGw",
       "pubDate": "2026-12-11T22:00:08Z",
       "thumb": "https://i.ytimg.com/vi/q4UHV9m4BGw/hqdefault.jpg"
-    },
-    {
-      "team": "Ipswich Town",
-      "title": "JACOB GREAVES AHEAD OF NEWCASTLE CLASH",
-      "link": "https://www.youtube.com/watch?v=oqYMJ-uQkUY",
-      "pubDate": "2026-12-11T16:20:53Z",
-      "thumb": "https://i.ytimg.com/vi/oqYMJ-uQkUY/hqdefault.jpg"
     },
     {
       "team": "Fulham",
