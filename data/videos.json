@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-19T13:15:31.863Z",
+  "updatedAt": "2026-12-19T17:39:04.599Z",
   "videos": [
+    {
+      "team": "Leeds United",
+      "title": "Matchday Live: The Verdict | Leeds United v Fulham",
+      "link": "https://www.youtube.com/watch?v=4fx41mHVhHA",
+      "pubDate": "2026-12-19T17:09:27Z",
+      "thumb": "https://i.ytimg.com/vi/4fx41mHVhHA/hqdefault.jpg?v=6b26b656"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HAALAND BRACE GIVES CITY THE WIN! | Man City 2-1 Hull City | Premier League",
+      "link": "https://www.youtube.com/watch?v=z9Iid9OSN-s",
+      "pubDate": "2026-12-19T16:59:06Z",
+      "thumb": "https://i.ytimg.com/vi/z9Iid9OSN-s/hqdefault.jpg?v=6b26b70c"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Matchday Live: Liverpool vs Tottenham | Premier League build-up from Anfield",
+      "link": "https://www.youtube.com/watch?v=BIFh1BBCMAM",
+      "pubDate": "2026-12-19T16:54:24Z",
+      "thumb": "https://i.ytimg.com/vi/BIFh1BBCMAM/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HAALAND PUTS CITY IN THE LEAD! | Man City 1-0 Hull City | Premier League",
+      "link": "https://www.youtube.com/watch?v=V6rtZOyq7v4",
+      "pubDate": "2026-12-19T16:08:58Z",
+      "thumb": "https://i.ytimg.com/vi/V6rtZOyq7v4/hqdefault.jpg?v=6b26a55a"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Sunderland vs Crystal Palace: Archive Highlights",
+      "link": "https://www.youtube.com/watch?v=FdmABkaaCws",
+      "pubDate": "2026-12-19T15:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/FdmABkaaCws/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Matchday Live | Leeds United v Fulham",
+      "link": "https://www.youtube.com/watch?v=iE6SQjTPhOw",
+      "pubDate": "2026-12-19T14:59:13Z",
+      "thumb": "https://i.ytimg.com/vi/iE6SQjTPhOw/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "MatchDay Live! | Man City v Hull City | Premier League",
+      "link": "https://www.youtube.com/watch?v=A43ekxWurXA",
+      "pubDate": "2026-12-19T14:59:10Z",
+      "thumb": "https://i.ytimg.com/vi/A43ekxWurXA/hqdefault.jpg"
+    },
+    {
+      "team": "Chelsea",
+      "title": "Spurs U18 vs Chelsea U18 | HIGHLIGHTS | U18 PL | 2026-27",
+      "link": "https://www.youtube.com/watch?v=Jxx6v1ORr4E",
+      "pubDate": "2026-12-19T14:00:31Z",
+      "thumb": "https://i.ytimg.com/vi/Jxx6v1ORr4E/hqdefault.jpg"
+    },
     {
       "team": "AFC Bournemouth",
       "title": "🔴 LIVE: Reading U18 v AFC Bournemouth U18",
@@ -28,13 +84,6 @@
       "link": "https://www.youtube.com/watch?v=s0ZGQ17ptYo",
       "pubDate": "2026-12-19T11:13:08Z",
       "thumb": "https://i.ytimg.com/vi/s0ZGQ17ptYo/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "MatchDay Live! | Man City v Hull City | Premier League",
-      "link": "https://www.youtube.com/watch?v=A43ekxWurXA",
-      "pubDate": "2026-12-19T10:26:30Z",
-      "thumb": "https://i.ytimg.com/vi/A43ekxWurXA/hqdefault.jpg?v=6b265bd7"
     },
     {
       "team": "Newcastle United",
@@ -156,20 +205,6 @@
       "thumb": "https://i.ytimg.com/vi/sRUXOm62pGQ/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "MANAGER PREVIEW: Maresca provides injury update ahead of Hull: Man City v Hull City | Premier League",
-      "link": "https://www.youtube.com/watch?v=xZbq1OIJLr0",
-      "pubDate": "2026-12-18T09:57:49Z",
-      "thumb": "https://i.ytimg.com/vi/xZbq1OIJLr0/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Liverpool's 10 BEST Anfield wins against Tottenham Hotspur",
-      "link": "https://www.youtube.com/watch?v=TQY_QCU1wck",
-      "pubDate": "2026-12-18T09:00:33Z",
-      "thumb": "https://i.ytimg.com/vi/TQY_QCU1wck/hqdefault.jpg"
-    },
-    {
       "team": "Hull City",
       "title": "Manchester City (A) | Sergej Jakirović's Live Pre-Match Press Conference",
       "link": "https://www.youtube.com/watch?v=u9cfO74lsdw",
@@ -268,13 +303,6 @@
       "thumb": "https://i.ytimg.com/vi/0vf_YDjUxME/hqdefault.jpg"
     },
     {
-      "team": "Sunderland",
-      "title": "Extended Carabao Cup Highlights | Crystal Palace 1-0 Sunderland AFC",
-      "link": "https://www.youtube.com/watch?v=csfJoLWhYxQ",
-      "pubDate": "2026-12-17T00:00:15Z",
-      "thumb": "https://i.ytimg.com/vi/csfJoLWhYxQ/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "Panathinaikos FC v Albion | Hurzeler & Hinshelwood pre-match press conference 🎙️",
       "link": "https://www.youtube.com/watch?v=Yj-lJMhyvuI",
@@ -310,25 +338,11 @@
       "thumb": "https://i.ytimg.com/vi/lHCN7P4Yfqs/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "HIGHLIGHTS | Man City 5-0 Bradford | A goal & three assists for Cherki | Carabao Cup Quarter Final",
-      "link": "https://www.youtube.com/watch?v=JLbfD7dJYXQ",
-      "pubDate": "2026-12-16T01:04:04Z",
-      "thumb": "https://i.ytimg.com/vi/JLbfD7dJYXQ/hqdefault.jpg"
-    },
-    {
       "team": "Aston Villa",
       "title": "HAT-TRICK HERO JACKSON! 😍🇸🇳 | Coventry City vs Aston Villa | PITCHSIDE",
       "link": "https://www.youtube.com/watch?v=AauDES0NhiI",
       "pubDate": "2026-12-15T17:00:24Z",
       "thumb": "https://i.ytimg.com/vi/AauDES0NhiI/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "Big point at Anfield! | Uncut exclusive footage | Liverpool 0-0 Leeds United",
-      "link": "https://www.youtube.com/watch?v=HhArga0YSQ0",
-      "pubDate": "2026-12-15T17:00:05Z",
-      "thumb": "https://i.ytimg.com/vi/HhArga0YSQ0/hqdefault.jpg"
     },
     {
       "team": "Fulham",
@@ -420,20 +434,6 @@
       "link": "https://www.youtube.com/watch?v=A2NQklzkeBo",
       "pubDate": "2026-12-13T19:21:15Z",
       "thumb": "https://i.ytimg.com/vi/A2NQklzkeBo/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "Manchester City 3-3 Chelsea | HIGHLIGHTS | Premier League 26/27",
-      "link": "https://www.youtube.com/watch?v=d3AW4fuFVQU",
-      "pubDate": "2026-12-13T00:01:22Z",
-      "thumb": "https://i.ytimg.com/vi/d3AW4fuFVQU/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "Liverpool 0-0 Leeds United | Premier League highlights | Trafford shines in Anfield draw",
-      "link": "https://www.youtube.com/watch?v=oitp70hNr-Y",
-      "pubDate": "2026-12-12T22:00:31Z",
-      "thumb": "https://i.ytimg.com/vi/oitp70hNr-Y/hqdefault.jpg"
     },
     {
       "team": "Fulham",
