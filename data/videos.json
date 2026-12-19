@@ -1,12 +1,82 @@
 {
-  "updatedAt": "2026-12-19T20:30:16.796Z",
+  "updatedAt": "2026-12-19T23:26:37.266Z",
   "videos": [
+    {
+      "team": "Fulham",
+      "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
+      "pubDate": "2026-12-19T22:58:19Z",
+      "thumb": "https://i.ytimg.com/vi/K-weAYcH-NY/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "“I adore playing for this team” | Daniel James | Leeds United 3-0 Fulham",
+      "link": "https://www.youtube.com/watch?v=jNvRY4uc3QM",
+      "pubDate": "2026-12-19T22:00:32Z",
+      "thumb": "https://i.ytimg.com/vi/jNvRY4uc3QM/hqdefault.jpg"
+    },
+    {
+      "team": "Coventry City",
+      "title": "AFC Bournemouth 1-1 Coventry City | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=bDaKEiU2zO4",
+      "pubDate": "2026-12-19T22:00:32Z",
+      "thumb": "https://i.ytimg.com/vi/bDaKEiU2zO4/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HIGHLIGHTS | Man City 2-1 Hull City | Haaland double earns three points for the Blues!",
+      "link": "https://www.youtube.com/watch?v=UPop31DHwVY",
+      "pubDate": "2026-12-19T22:00:29Z",
+      "thumb": "https://i.ytimg.com/vi/UPop31DHwVY/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Highlights: Liverpool 2-1 Tottenham Hotspur | A Cody Gakpo Christmas Double!",
+      "link": "https://www.youtube.com/watch?v=sIfT_GD4nZ4",
+      "pubDate": "2026-12-19T22:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/sIfT_GD4nZ4/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Leeds United 3-0 Fulham | Premier League highlights | DCL at the double in 4th home win in a row!",
+      "link": "https://www.youtube.com/watch?v=11SEUgriauI",
+      "pubDate": "2026-12-19T22:00:11Z",
+      "thumb": "https://i.ytimg.com/vi/11SEUgriauI/hqdefault.jpg"
+    },
+    {
+      "team": "Newcastle United",
+      "title": "Brentford 1 Newcastle United 4 | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=b1yMLYz7RPk",
+      "pubDate": "2026-12-19T22:00:05Z",
+      "thumb": "https://i.ytimg.com/vi/b1yMLYz7RPk/hqdefault.jpg"
+    },
+    {
+      "team": "Hull City",
+      "title": "Battling Display At The Etihad | Manchester City 2-1 Hull City | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=woaWgq1axhE",
+      "pubDate": "2026-12-19T22:00:04Z",
+      "thumb": "https://i.ytimg.com/vi/woaWgq1axhE/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Highlights: Liverpool 2-1 Tottenham Hotspur",
+      "link": "https://www.youtube.com/watch?v=A4GTbfMFN2w",
+      "pubDate": "2026-12-19T22:00:02Z",
+      "thumb": "https://i.ytimg.com/vi/A4GTbfMFN2w/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Mateta TRANSFER Talks! Man Utd News",
       "link": "https://www.youtube.com/watch?v=RZwVncihqM8",
-      "pubDate": "2026-12-19T20:08:20Z",
-      "thumb": "https://i.ytimg.com/vi/RZwVncihqM8/hqdefault.jpg?v=6b26d6b2"
+      "pubDate": "2026-12-19T20:54:19Z",
+      "thumb": "https://i.ytimg.com/vi/RZwVncihqM8/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Post-Match press conference: Liverpool 2-1 Tottenham Hotspur",
+      "link": "https://www.youtube.com/watch?v=SveVecvdsic",
+      "pubDate": "2026-12-19T20:51:53Z",
+      "thumb": "https://i.ytimg.com/vi/SveVecvdsic/hqdefault.jpg"
     },
     {
       "team": "Coventry City",
@@ -63,13 +133,6 @@
       "link": "https://www.youtube.com/watch?v=FdmABkaaCws",
       "pubDate": "2026-12-19T15:00:00Z",
       "thumb": "https://i.ytimg.com/vi/FdmABkaaCws/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "Matchday Live | Leeds United v Fulham",
-      "link": "https://www.youtube.com/watch?v=iE6SQjTPhOw",
-      "pubDate": "2026-12-19T14:59:13Z",
-      "thumb": "https://i.ytimg.com/vi/iE6SQjTPhOw/hqdefault.jpg"
     },
     {
       "team": "Manchester City",
@@ -135,13 +198,6 @@
       "thumb": "https://i.ytimg.com/vi/wFqIztYsb9w/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "ANTOINE SEMENYO: STEP BY STEP",
-      "link": "https://www.youtube.com/watch?v=vbxNzAOZypE",
-      "pubDate": "2026-12-18T18:00:11Z",
-      "thumb": "https://i.ytimg.com/vi/vbxNzAOZypE/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "HIGHLIGHTS | Panathinaikos v Brighton | UEFA Conference League",
       "link": "https://www.youtube.com/watch?v=eOb5GKXTofo",
@@ -184,20 +240,6 @@
       "thumb": "https://i.ytimg.com/vi/3eiIR97pU4Y/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Andoni Iraola Press Conference | Liverpool vs Tottenham | Premier League",
-      "link": "https://www.youtube.com/watch?v=Z_mjUpCSJ-U",
-      "pubDate": "2026-12-18T13:44:40Z",
-      "thumb": "https://i.ytimg.com/vi/Z_mjUpCSJ-U/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Matchday Live: Team news and build-up to Hull City vs Liverpool",
-      "link": "https://www.youtube.com/watch?v=HhNG0trQ-AI",
-      "pubDate": "2026-12-18T11:33:58Z",
-      "thumb": "https://i.ytimg.com/vi/HhNG0trQ-AI/hqdefault.jpg?v=6b251a28"
-    },
-    {
       "team": "Arsenal",
       "title": "20 BEST ARSENAL MOMENTS UNDER MIKEL ARTETA",
       "link": "https://www.youtube.com/watch?v=HiNF_EYY8JM",
@@ -219,13 +261,6 @@
       "thumb": "https://i.ytimg.com/vi/67vhslWQM8Q/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "🎨 Storyboard My Life with Jeremie Frimpong",
-      "link": "https://www.youtube.com/watch?v=sRUXOm62pGQ",
-      "pubDate": "2026-12-18T10:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/sRUXOm62pGQ/hqdefault.jpg"
-    },
-    {
       "team": "Hull City",
       "title": "Manchester City (A) | Sergej Jakirović's Live Pre-Match Press Conference",
       "link": "https://www.youtube.com/watch?v=u9cfO74lsdw",
@@ -245,13 +280,6 @@
       "link": "https://www.youtube.com/watch?v=tLt7Pbl39Xc",
       "pubDate": "2026-12-17T16:00:34Z",
       "thumb": "https://i.ytimg.com/vi/tLt7Pbl39Xc/hqdefault.jpg"
-    },
-    {
-      "team": "Newcastle United",
-      "title": "PRESS CONFERENCE | Matthias Jaissle pre-Brentford (A)",
-      "link": "https://www.youtube.com/watch?v=6Kx8w8kilug",
-      "pubDate": "2026-12-17T15:33:39Z",
-      "thumb": "https://i.ytimg.com/vi/6Kx8w8kilug/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
@@ -280,13 +308,6 @@
       "link": "https://www.youtube.com/watch?v=ZO4uQ2Z8nxI",
       "pubDate": "2026-12-17T14:00:32Z",
       "thumb": "https://i.ytimg.com/vi/ZO4uQ2Z8nxI/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "Daniel Farke pre-match press conference | Leeds United v Fulham | Premier League",
-      "link": "https://www.youtube.com/watch?v=k3X7HRXa2kY",
-      "pubDate": "2026-12-17T13:58:21Z",
-      "thumb": "https://i.ytimg.com/vi/k3X7HRXa2kY/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
@@ -380,13 +401,6 @@
       "thumb": "https://i.ytimg.com/vi/-H0R6mmfA80/hqdefault.jpg"
     },
     {
-      "team": "Hull City",
-      "title": "UNBEATEN At Home At Christmas! 🔥 Hull City 2-0 Tottenham Hotspur | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=T_Ge1iCc_9M",
-      "pubDate": "2026-12-15T00:10:08Z",
-      "thumb": "https://i.ytimg.com/vi/T_Ge1iCc_9M/hqdefault.jpg"
-    },
-    {
       "team": "Coventry City",
       "title": "Coventry City 0-6 Aston Villa | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=4xpu-FtLC6o",
@@ -406,13 +420,6 @@
       "link": "https://www.youtube.com/watch?v=r7AGRJ-p82c",
       "pubDate": "2026-12-14T00:01:07Z",
       "thumb": "https://i.ytimg.com/vi/r7AGRJ-p82c/hqdefault.jpg"
-    },
-    {
-      "team": "Coventry City",
-      "title": "Coventry City 0-6 Aston Villa | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=iuUZclR2xGM",
-      "pubDate": "2026-12-13T22:01:03Z",
-      "thumb": "https://i.ytimg.com/vi/iuUZclR2xGM/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -471,25 +478,11 @@
       "thumb": "https://i.ytimg.com/vi/slaqiWKCeK8/hqdefault.jpg"
     },
     {
-      "team": "Tottenham Hotspur",
-      "title": "Hugo Lloris' greatest ever saves for Tottenham!",
-      "link": "https://www.youtube.com/watch?v=q4UHV9m4BGw",
-      "pubDate": "2026-12-11T22:00:08Z",
-      "thumb": "https://i.ytimg.com/vi/q4UHV9m4BGw/hqdefault.jpg"
-    },
-    {
       "team": "Fulham",
       "title": "Local Derby, Injury Updates, Sell Out  🗣️ | Álvaro Arbeloa Press Conference | Fulham v Brentford",
       "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
       "pubDate": "2026-12-11T11:22:48Z",
       "thumb": "https://i.ytimg.com/vi/j4ghlohR4Mg/hqdefault.jpg"
-    },
-    {
-      "team": "Fulham",
-      "title": "Fulham Fix | Epsiode 59 | Ray Lewington (Part 2)",
-      "link": "https://www.youtube.com/watch?v=6-msMOkX5Og",
-      "pubDate": "2026-12-09T07:00:29Z",
-      "thumb": "https://i.ytimg.com/vi/6-msMOkX5Og/hqdefault.jpg"
     },
     {
       "team": "Everton",
