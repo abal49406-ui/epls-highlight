@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-19T07:12:17.110Z",
+  "updatedAt": "2026-12-19T13:15:31.863Z",
   "videos": [
+    {
+      "team": "AFC Bournemouth",
+      "title": "🔴 LIVE: Reading U18 v AFC Bournemouth U18",
+      "link": "https://www.youtube.com/watch?v=2Uu_xxao4Ec",
+      "pubDate": "2026-12-19T13:02:51Z",
+      "thumb": "https://i.ytimg.com/vi/2Uu_xxao4Ec/hqdefault.jpg?v=6b265880"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Behind The Scenes as Nottingham Forest Stars Surprise Unsuspecting Fans in their Homes 🎥",
+      "link": "https://www.youtube.com/watch?v=EwWdsVbpfbI",
+      "pubDate": "2026-12-19T13:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/EwWdsVbpfbI/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "ALL SET FOR SHOWDOWN CLASH WITH MANCHESTER UNITED | INSIDE TRAINING | Gunners in full flow",
+      "link": "https://www.youtube.com/watch?v=34-yUdMfEBU",
+      "pubDate": "2026-12-19T12:00:15Z",
+      "thumb": "https://i.ytimg.com/vi/34-yUdMfEBU/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "More TRANSFER Chaos! Poch PICKS Favourites? Man Utd News",
+      "link": "https://www.youtube.com/watch?v=s0ZGQ17ptYo",
+      "pubDate": "2026-12-19T11:13:08Z",
+      "thumb": "https://i.ytimg.com/vi/s0ZGQ17ptYo/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "MatchDay Live! | Man City v Hull City | Premier League",
+      "link": "https://www.youtube.com/watch?v=A43ekxWurXA",
+      "pubDate": "2026-12-19T10:26:30Z",
+      "thumb": "https://i.ytimg.com/vi/A43ekxWurXA/hqdefault.jpg?v=6b265bd7"
+    },
+    {
+      "team": "Newcastle United",
+      "title": "A day in the life of Kaitlyn Torpey 🇦🇺 | Newcastle United Women & Matildas star on life in the Toon!",
+      "link": "https://www.youtube.com/watch?v=-TLM1OEk7Aw",
+      "pubDate": "2026-12-19T10:00:37Z",
+      "thumb": "https://i.ytimg.com/vi/-TLM1OEk7Aw/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Who Has Better Ball Knowledge?! | Wilson Isidor vs Kevin Danso",
+      "link": "https://www.youtube.com/watch?v=Dpew5LIDdnE",
+      "pubDate": "2026-12-19T09:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/Dpew5LIDdnE/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Poch ALARMING Message! Arsenal vs Man United Goldbridge Preview",
@@ -135,13 +184,6 @@
       "thumb": "https://i.ytimg.com/vi/0VfNt5sLyZU/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "Simakin TRANSFER Blow? Mainoo TRANSER Meltdown! Man Utd Transfer News",
-      "link": "https://www.youtube.com/watch?v=bf9xk2_M65M",
-      "pubDate": "2026-12-17T21:07:20Z",
-      "thumb": "https://i.ytimg.com/vi/bf9xk2_M65M/hqdefault.jpg"
-    },
-    {
       "team": "Sunderland",
       "title": "Why Are These England Cricketers Sunderland Football Fans?",
       "link": "https://www.youtube.com/watch?v=tLt7Pbl39Xc",
@@ -233,13 +275,6 @@
       "thumb": "https://i.ytimg.com/vi/csfJoLWhYxQ/hqdefault.jpg"
     },
     {
-      "team": "Sunderland",
-      "title": "Crystal Palace 1-0 Sunderland AFC | Carabao Cup Highlights",
-      "link": "https://www.youtube.com/watch?v=QrKeQGt3XGM",
-      "pubDate": "2026-12-16T23:00:09Z",
-      "thumb": "https://i.ytimg.com/vi/QrKeQGt3XGM/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "Panathinaikos FC v Albion | Hurzeler & Hinshelwood pre-match press conference 🎙️",
       "link": "https://www.youtube.com/watch?v=Yj-lJMhyvuI",
@@ -252,13 +287,6 @@
       "link": "https://www.youtube.com/watch?v=2SQYglbPAjM",
       "pubDate": "2026-12-16T20:00:06Z",
       "thumb": "https://i.ytimg.com/vi/2SQYglbPAjM/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "SIGNING DAY AND NATIONAL GALLERY | Behind the scenes | Jurrien Timber signs new contract",
-      "link": "https://www.youtube.com/watch?v=d5PTte1h-mQ",
-      "pubDate": "2026-12-16T18:00:38Z",
-      "thumb": "https://i.ytimg.com/vi/d5PTte1h-mQ/hqdefault.jpg"
     },
     {
       "team": "Brentford",
@@ -275,13 +303,6 @@
       "thumb": "https://i.ytimg.com/vi/wxanPEx-exw/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "B Team Visit Himmah Hub | Home For Christmas 🎄",
-      "link": "https://www.youtube.com/watch?v=Dp1w9jYHiDw",
-      "pubDate": "2026-12-16T12:00:09Z",
-      "thumb": "https://i.ytimg.com/vi/Dp1w9jYHiDw/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "OSORIO BRILLIANCE 🇨🇱 | ACCESS ALL OVER - Manchester United",
       "link": "https://www.youtube.com/watch?v=lHCN7P4Yfqs",
@@ -294,13 +315,6 @@
       "link": "https://www.youtube.com/watch?v=JLbfD7dJYXQ",
       "pubDate": "2026-12-16T01:04:04Z",
       "thumb": "https://i.ytimg.com/vi/JLbfD7dJYXQ/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "CITY HIT 5 TO REACH SEMI-FINALS | Man City 5-0 Bradford City | Carabao Cup | MATCHDAY LIVE!",
-      "link": "https://www.youtube.com/watch?v=f5FaEXDkNTk",
-      "pubDate": "2026-12-15T22:59:50Z",
-      "thumb": "https://i.ytimg.com/vi/f5FaEXDkNTk/hqdefault.jpg"
     },
     {
       "team": "Aston Villa",
@@ -329,13 +343,6 @@
       "link": "https://www.youtube.com/watch?v=ds1zsDuulWU",
       "pubDate": "2026-12-15T15:00:04Z",
       "thumb": "https://i.ytimg.com/vi/ds1zsDuulWU/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "Marco Rose speaks ahead of Liverpool Carabao Cup quarter-final at Anfield | Press Conference",
-      "link": "https://www.youtube.com/watch?v=SZBB_5WcDvU",
-      "pubDate": "2026-12-15T10:30:41Z",
-      "thumb": "https://i.ytimg.com/vi/SZBB_5WcDvU/hqdefault.jpg"
     },
     {
       "team": "Tottenham Hotspur",
@@ -371,20 +378,6 @@
       "link": "https://www.youtube.com/watch?v=4ec2Bpk1SK0",
       "pubDate": "2026-12-14T22:26:38Z",
       "thumb": "https://i.ytimg.com/vi/4ec2Bpk1SK0/hqdefault.jpg"
-    },
-    {
-      "team": "Newcastle United",
-      "title": "Fernandez-Pardo shines against Ipswich 🇧🇪✨ Match Cam 🎥 Ipswich 0 Newcastle United 3",
-      "link": "https://www.youtube.com/watch?v=8ra_xlT3r2o",
-      "pubDate": "2026-12-14T19:00:31Z",
-      "thumb": "https://i.ytimg.com/vi/8ra_xlT3r2o/hqdefault.jpg"
-    },
-    {
-      "team": "Newcastle United",
-      "title": "Ipswich Town 0 Newcastle United 3 | EXTENDED Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=XS18_d8uk3U",
-      "pubDate": "2026-12-14T01:26:56Z",
-      "thumb": "https://i.ytimg.com/vi/XS18_d8uk3U/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
