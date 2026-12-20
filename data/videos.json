@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-19T23:26:37.266Z",
+  "updatedAt": "2026-12-20T02:18:16.606Z",
   "videos": [
+    {
+      "team": "AFC Bournemouth",
+      "title": "🔴 LIVE: Reading U18 v AFC Bournemouth U18",
+      "link": "https://www.youtube.com/watch?v=2Uu_xxao4Ec",
+      "pubDate": "2026-12-20T01:11:38Z",
+      "thumb": "https://i.ytimg.com/vi/2Uu_xxao4Ec/hqdefault.jpg"
+    },
     {
       "team": "Fulham",
       "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
@@ -147,13 +154,6 @@
       "link": "https://www.youtube.com/watch?v=Jxx6v1ORr4E",
       "pubDate": "2026-12-19T14:00:31Z",
       "thumb": "https://i.ytimg.com/vi/Jxx6v1ORr4E/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "🔴 LIVE: Reading U18 v AFC Bournemouth U18",
-      "link": "https://www.youtube.com/watch?v=2Uu_xxao4Ec",
-      "pubDate": "2026-12-19T13:02:51Z",
-      "thumb": "https://i.ytimg.com/vi/2Uu_xxao4Ec/hqdefault.jpg?v=6b265880"
     },
     {
       "team": "Nottingham Forest",
@@ -469,13 +469,6 @@
       "link": "https://www.youtube.com/watch?v=YS-0EGKQQBY",
       "pubDate": "2026-12-12T17:28:15Z",
       "thumb": "https://i.ytimg.com/vi/YS-0EGKQQBY/hqdefault.jpg"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "title": "The Hotspur Way: Micky van de Ven | An Official Tottenham and Sports Illustrated Production 🎙️",
-      "link": "https://www.youtube.com/watch?v=slaqiWKCeK8",
-      "pubDate": "2026-12-12T11:12:03Z",
-      "thumb": "https://i.ytimg.com/vi/slaqiWKCeK8/hqdefault.jpg"
     },
     {
       "team": "Fulham",
