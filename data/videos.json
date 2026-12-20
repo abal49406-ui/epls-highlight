@@ -1,12 +1,89 @@
 {
-  "updatedAt": "2026-12-20T14:39:30.120Z",
+  "updatedAt": "2026-12-20T18:48:59.758Z",
   "videos": [
     {
+      "team": "Arsenal",
+      "title": "WINNING A FIVE-GOAL THRILLER 😅 | Live From N5 | Arsenal 3-2 Manchester United | PL",
+      "link": "https://www.youtube.com/watch?v=QGmJeYx8gm4",
+      "pubDate": "2026-12-20T18:44:01Z",
+      "thumb": "https://i.ytimg.com/vi/QGmJeYx8gm4/hqdefault.jpg?v=6b281c71"
+    },
+    {
       "team": "Manchester United",
-      "title": "ARSENAL VS MAN UNITED! Countdown to Kickoff",
-      "link": "https://www.youtube.com/watch?v=NRIOsLUuJ70",
-      "pubDate": "2026-12-20T14:32:56Z",
-      "thumb": "https://i.ytimg.com/vi/NRIOsLUuJ70/hqdefault.jpg?v=6b27cc3c"
+      "title": "United FINALLY Show Some Fight! Bottom at Xmas! Arsenal 3 - 2 Man United! Fan Forum",
+      "link": "https://www.youtube.com/watch?v=0-yKLnzjwkA",
+      "pubDate": "2026-12-20T18:36:49Z",
+      "thumb": "https://i.ytimg.com/vi/0-yKLnzjwkA/hqdefault.jpg?v=6b282044"
+    },
+    {
+      "team": "Manchester United",
+      "title": "ARSENAL vs MAN UNITED LIVE Premier League Watchalong",
+      "link": "https://www.youtube.com/watch?v=tVHPPLLYA9Q",
+      "pubDate": "2026-12-20T18:36:16Z",
+      "thumb": "https://i.ytimg.com/vi/tVHPPLLYA9Q/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "Poch COST Us! Arsenal 3-2 Man United Goldbridge Match Reaction",
+      "link": "https://www.youtube.com/watch?v=HIk4w6y2vhY",
+      "pubDate": "2026-12-20T18:31:43Z",
+      "thumb": "https://i.ytimg.com/vi/HIk4w6y2vhY/hqdefault.jpg?v=6b281d60"
+    },
+    {
+      "team": "Manchester United",
+      "title": "BOTTOM OF THE LEAGUE AT CHRISTMAS... 💩",
+      "link": "https://www.youtube.com/watch?v=p8WjwogFPw0",
+      "pubDate": "2026-12-20T18:24:15Z",
+      "thumb": "https://i.ytimg.com/vi/p8WjwogFPw0/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Dan Ndoye's Reaction 🗣️ | Nottingham Forest vs Everton | Premier League",
+      "link": "https://www.youtube.com/watch?v=eNpgoswiA3E",
+      "pubDate": "2026-12-20T17:28:30Z",
+      "thumb": "https://i.ytimg.com/vi/eNpgoswiA3E/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Oliver Glasner's Reaction 🗣️ | Nottingham Forest vs Everton | Premier League",
+      "link": "https://www.youtube.com/watch?v=9Hm9Fga5aVs",
+      "pubDate": "2026-12-20T17:27:21Z",
+      "thumb": "https://i.ytimg.com/vi/9Hm9Fga5aVs/hqdefault.jpg"
+    },
+    {
+      "team": "Ipswich Town",
+      "title": "MATCHDAY LIVE | HALF-TIME: BRIGHTON V TOWN",
+      "link": "https://www.youtube.com/watch?v=LSHVp8qOmlo",
+      "pubDate": "2026-12-20T17:25:36Z",
+      "thumb": "https://i.ytimg.com/vi/LSHVp8qOmlo/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "POST-MATCH | Hurzeler, Gross & Hinshelwood | Brighton v Ipswich Town | Premier League",
+      "link": "https://www.youtube.com/watch?v=CYp04RuEma0",
+      "pubDate": "2026-12-20T16:53:30Z",
+      "thumb": "https://i.ytimg.com/vi/CYp04RuEma0/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Regis Le Bris and Kevin Danso | Post-Match Reaction | Sunderland 2-2 Crystal Palace",
+      "link": "https://www.youtube.com/watch?v=gfV_k0WUDek",
+      "pubDate": "2026-12-20T16:53:27Z",
+      "thumb": "https://i.ytimg.com/vi/gfV_k0WUDek/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "MASSIVE GAME AT HOME 😤 | Live From N5 | Arsenal vs Manchester United | PL",
+      "link": "https://www.youtube.com/watch?v=5zYAjK3fDvI",
+      "pubDate": "2026-12-20T16:29:23Z",
+      "thumb": "https://i.ytimg.com/vi/5zYAjK3fDvI/hqdefault.jpg"
+    },
+    {
+      "team": "AFC Bournemouth",
+      "title": "🔴 LIVE: Cheltenham Town v AFC Bournemouth Women",
+      "link": "https://www.youtube.com/watch?v=az36jN8cdTg",
+      "pubDate": "2026-12-20T16:07:47Z",
+      "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg?v=6b27d13e"
     },
     {
       "team": "Ipswich Town",
@@ -16,39 +93,11 @@
       "thumb": "https://i.ytimg.com/vi/Gt0PWre0fLA/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "MASSIVE GAME AT HOME 😤 | Live From N5 | Arsenal vs Manchester United | PL",
-      "link": "https://www.youtube.com/watch?v=5zYAjK3fDvI",
-      "pubDate": "2026-12-20T14:13:02Z",
-      "thumb": "https://i.ytimg.com/vi/5zYAjK3fDvI/hqdefault.jpg?v=6b27e26f"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "🔴 LIVE: Cheltenham Town v AFC Bournemouth Women",
-      "link": "https://www.youtube.com/watch?v=az36jN8cdTg",
-      "pubDate": "2026-12-20T13:47:11Z",
-      "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg?v=6b27d13e"
-    },
-    {
-      "team": "Manchester United",
-      "title": "ARSENAL vs MAN UNITED LIVE Premier League Watchalong",
-      "link": "https://www.youtube.com/watch?v=tVHPPLLYA9Q",
-      "pubDate": "2026-12-20T12:49:00Z",
-      "thumb": "https://i.ytimg.com/vi/tVHPPLLYA9Q/hqdefault.jpg?v=6b27cebe"
-    },
-    {
       "team": "Brentford",
       "title": "MATCH HIGHLIGHTS | Brentford 1-4 Newcastle United | Premier League",
       "link": "https://www.youtube.com/watch?v=qIMtUIACNE4",
       "pubDate": "2026-12-20T10:25:15Z",
       "thumb": "https://i.ytimg.com/vi/qIMtUIACNE4/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "START Rashford! HUGE Poch decision! Man United vs Arsenal Road Trip",
-      "link": "https://www.youtube.com/watch?v=cBmF5lqZzQQ",
-      "pubDate": "2026-12-20T10:00:29Z",
-      "thumb": "https://i.ytimg.com/vi/cBmF5lqZzQQ/hqdefault.jpg"
     },
     {
       "team": "AFC Bournemouth",
@@ -119,13 +168,6 @@
       "link": "https://www.youtube.com/watch?v=A4GTbfMFN2w",
       "pubDate": "2026-12-19T22:00:02Z",
       "thumb": "https://i.ytimg.com/vi/A4GTbfMFN2w/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Mateta TRANSFER Talks! Man Utd News",
-      "link": "https://www.youtube.com/watch?v=RZwVncihqM8",
-      "pubDate": "2026-12-19T20:54:19Z",
-      "thumb": "https://i.ytimg.com/vi/RZwVncihqM8/hqdefault.jpg"
     },
     {
       "team": "Liverpool",
@@ -261,13 +303,6 @@
       "thumb": "https://i.ytimg.com/vi/3eiIR97pU4Y/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "20 BEST ARSENAL MOMENTS UNDER MIKEL ARTETA",
-      "link": "https://www.youtube.com/watch?v=HiNF_EYY8JM",
-      "pubDate": "2026-12-18T11:01:37Z",
-      "thumb": "https://i.ytimg.com/vi/HiNF_EYY8JM/hqdefault.jpg"
-    },
-    {
       "team": "AFC Bournemouth",
       "title": "FLETCHMAS 🎄 The most wonderful (and ridiculous) time of the year! 😂",
       "link": "https://www.youtube.com/watch?v=bkerVYfNrnk",
@@ -310,13 +345,6 @@
       "thumb": "https://i.ytimg.com/vi/vn1kQ0I_oBc/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "Forest Forces Pack Boxes With First Team For Overseas Military Personnel 🎁 | Home For Christmas 🎄",
-      "link": "https://www.youtube.com/watch?v=ISUOeL2mF7k",
-      "pubDate": "2026-12-17T15:00:28Z",
-      "thumb": "https://i.ytimg.com/vi/ISUOeL2mF7k/hqdefault.jpg"
-    },
-    {
       "team": "Coventry City",
       "title": "Frank Lampard Pre-Match Press Conference | AFC Bournemouth vs Coventry City | Premier League",
       "link": "https://www.youtube.com/watch?v=0JpKF1G6ovQ",
@@ -331,32 +359,11 @@
       "thumb": "https://i.ytimg.com/vi/ZO4uQ2Z8nxI/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "NOLAN'S LATE BRACE! 🫨 | Nottingham Forest 2-1 Real Sociedad | Premier League International Cup 🎬",
-      "link": "https://www.youtube.com/watch?v=debEJwFGMoE",
-      "pubDate": "2026-12-17T13:48:40Z",
-      "thumb": "https://i.ytimg.com/vi/debEJwFGMoE/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Sunderland AFC vs Crystal Palace | Régis Le Bris' Premier League Press Conference 🎙️",
-      "link": "https://www.youtube.com/watch?v=ajDzj1QOZ6Q",
-      "pubDate": "2026-12-17T12:58:34Z",
-      "thumb": "https://i.ytimg.com/vi/ajDzj1QOZ6Q/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "ROCKET FROM TIMBER 🚀🇳🇱 | Crystal Palace 1-0 Sunderland | Carabao Cup Highlights",
       "link": "https://www.youtube.com/watch?v=0vf_YDjUxME",
       "pubDate": "2026-12-17T01:06:28Z",
       "thumb": "https://i.ytimg.com/vi/0vf_YDjUxME/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "Panathinaikos FC v Albion | Hurzeler & Hinshelwood pre-match press conference 🎙️",
-      "link": "https://www.youtube.com/watch?v=Yj-lJMhyvuI",
-      "pubDate": "2026-12-16T22:27:29Z",
-      "thumb": "https://i.ytimg.com/vi/Yj-lJMhyvuI/hqdefault.jpg"
     },
     {
       "team": "Hull City",
@@ -462,13 +469,6 @@
       "link": "https://www.youtube.com/watch?v=1yfRcfpZQaY",
       "pubDate": "2026-12-12T21:00:29Z",
       "thumb": "https://i.ytimg.com/vi/1yfRcfpZQaY/hqdefault.jpg"
-    },
-    {
-      "team": "Ipswich Town",
-      "title": "MATCHDAY LIVE | HALF-TIME TOWN V NEWCASTLE UNITED",
-      "link": "https://www.youtube.com/watch?v=KRKAQlwgF-k",
-      "pubDate": "2026-12-12T18:29:05Z",
-      "thumb": "https://i.ytimg.com/vi/KRKAQlwgF-k/hqdefault.jpg"
     },
     {
       "team": "Fulham",
