@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-21T01:17:52.085Z",
+  "updatedAt": "2026-12-21T07:20:43.216Z",
   "videos": [
+    {
+      "team": "AFC Bournemouth",
+      "title": "🔴 LIVE: Cheltenham Town v AFC Bournemouth Women",
+      "link": "https://www.youtube.com/watch?v=az36jN8cdTg",
+      "pubDate": "2026-12-21T04:31:43Z",
+      "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg"
+    },
     {
       "team": "Liverpool",
       "title": "Extended Highlights: Liverpool 2-1 Tottenham Hotspur",
@@ -140,13 +147,6 @@
       "link": "https://www.youtube.com/watch?v=5zYAjK3fDvI",
       "pubDate": "2026-12-20T16:29:23Z",
       "thumb": "https://i.ytimg.com/vi/5zYAjK3fDvI/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "🔴 LIVE: Cheltenham Town v AFC Bournemouth Women",
-      "link": "https://www.youtube.com/watch?v=az36jN8cdTg",
-      "pubDate": "2026-12-20T16:07:47Z",
-      "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg?v=6b27d13e"
     },
     {
       "team": "Ipswich Town",
