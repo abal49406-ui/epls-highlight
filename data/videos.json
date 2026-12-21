@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-20T22:00:50.098Z",
+  "updatedAt": "2026-12-21T01:17:52.085Z",
   "videos": [
+    {
+      "team": "Liverpool",
+      "title": "Extended Highlights: Liverpool 2-1 Tottenham Hotspur",
+      "link": "https://www.youtube.com/watch?v=hTmFH5x741k",
+      "pubDate": "2026-12-21T00:00:16Z",
+      "thumb": "https://i.ytimg.com/vi/hTmFH5x741k/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "Extended Highlights | Man City 2-1 Hull City | City make it six unbeaten!",
+      "link": "https://www.youtube.com/watch?v=RqdVziWzrUA",
+      "pubDate": "2026-12-21T00:00:04Z",
+      "thumb": "https://i.ytimg.com/vi/RqdVziWzrUA/hqdefault.jpg"
+    },
+    {
+      "team": "Ipswich Town",
+      "title": "HIGHLIGHTS | BRIGHTON 4 IPSWICH 0",
+      "link": "https://www.youtube.com/watch?v=Tp4xTWFcYgs",
+      "pubDate": "2026-12-21T00:00:04Z",
+      "thumb": "https://i.ytimg.com/vi/Tp4xTWFcYgs/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "TOP OF THE LEAGUE AT CHRISTMAS | Arsenal vs Manchester United (3-2) | Tzolis, Hincapie, Havertz | PL",
+      "link": "https://www.youtube.com/watch?v=Fj83CVU-wnY",
+      "pubDate": "2026-12-20T22:00:24Z",
+      "thumb": "https://i.ytimg.com/vi/Fj83CVU-wnY/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "HIGHLIGHTS | Brighton v Ipswich Town | Premier League",
+      "link": "https://www.youtube.com/watch?v=egZvZl2DN3A",
+      "pubDate": "2026-12-20T22:00:23Z",
+      "thumb": "https://i.ytimg.com/vi/egZvZl2DN3A/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Danso Scores Stoppage-Time Equaliser | Sunderland AFC 2-2 Crystal Palace | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=xXnedSH0xzE",
+      "pubDate": "2026-12-20T22:00:16Z",
+      "thumb": "https://i.ytimg.com/vi/xXnedSH0xzE/hqdefault.jpg"
+    },
     {
       "team": "Nottingham Forest",
       "title": "NDOYE AND DELAP ON TARGET AGAIN! 🎯 | Nottingham Forest 2-1 Everton | Premier League | Highlights 📺",
@@ -240,25 +282,11 @@
       "thumb": "https://i.ytimg.com/vi/4fx41mHVhHA/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Matchday Live: Liverpool vs Tottenham | Premier League build-up from Anfield",
-      "link": "https://www.youtube.com/watch?v=BIFh1BBCMAM",
-      "pubDate": "2026-12-19T16:54:24Z",
-      "thumb": "https://i.ytimg.com/vi/BIFh1BBCMAM/hqdefault.jpg"
-    },
-    {
       "team": "Sunderland",
       "title": "Sunderland vs Crystal Palace: Archive Highlights",
       "link": "https://www.youtube.com/watch?v=FdmABkaaCws",
       "pubDate": "2026-12-19T15:00:00Z",
       "thumb": "https://i.ytimg.com/vi/FdmABkaaCws/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "MatchDay Live! | Man City v Hull City | Premier League",
-      "link": "https://www.youtube.com/watch?v=A43ekxWurXA",
-      "pubDate": "2026-12-19T14:59:10Z",
-      "thumb": "https://i.ytimg.com/vi/A43ekxWurXA/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
@@ -310,13 +338,6 @@
       "thumb": "https://i.ytimg.com/vi/3RebprTIckc/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "LIVE PRESS CONFERENCE | Mikel Arteta previews Manchester United | Premier League",
-      "link": "https://www.youtube.com/watch?v=3eiIR97pU4Y",
-      "pubDate": "2026-12-18T14:16:42Z",
-      "thumb": "https://i.ytimg.com/vi/3eiIR97pU4Y/hqdefault.jpg"
-    },
-    {
       "team": "AFC Bournemouth",
       "title": "FLETCHMAS 🎄 The most wonderful (and ridiculous) time of the year! 😂",
       "link": "https://www.youtube.com/watch?v=bkerVYfNrnk",
@@ -336,20 +357,6 @@
       "link": "https://www.youtube.com/watch?v=u9cfO74lsdw",
       "pubDate": "2026-12-18T01:14:31Z",
       "thumb": "https://i.ytimg.com/vi/u9cfO74lsdw/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "POST-MATCH | Hurzeler, Gross & Ayari | Panathinaikos v Brighton | UEFA Conference League",
-      "link": "https://www.youtube.com/watch?v=0VfNt5sLyZU",
-      "pubDate": "2026-12-17T22:36:46Z",
-      "thumb": "https://i.ytimg.com/vi/0VfNt5sLyZU/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Why Are These England Cricketers Sunderland Football Fans?",
-      "link": "https://www.youtube.com/watch?v=tLt7Pbl39Xc",
-      "pubDate": "2026-12-17T16:00:34Z",
-      "thumb": "https://i.ytimg.com/vi/tLt7Pbl39Xc/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
@@ -434,13 +441,6 @@
       "link": "https://www.youtube.com/watch?v=r7AGRJ-p82c",
       "pubDate": "2026-12-14T00:01:07Z",
       "thumb": "https://i.ytimg.com/vi/r7AGRJ-p82c/hqdefault.jpg"
-    },
-    {
-      "team": "Ipswich Town",
-      "title": "HIGHLIGHTS | TOWN 0 NEWCASTLE 3",
-      "link": "https://www.youtube.com/watch?v=bAELT4KrgaU",
-      "pubDate": "2026-12-13T22:00:32Z",
-      "thumb": "https://i.ytimg.com/vi/bAELT4KrgaU/hqdefault.jpg"
     },
     {
       "team": "Aston Villa",
