@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-21T23:35:30.240Z",
+  "updatedAt": "2026-12-22T04:07:40.937Z",
   "videos": [
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "EXTENDED HIGHLIGHTS | Brighton v Ipswich Town | Premier League",
+      "link": "https://www.youtube.com/watch?v=PVMg-zO45rc",
+      "pubDate": "2026-12-22T00:15:37Z",
+      "thumb": "https://i.ytimg.com/vi/PVMg-zO45rc/hqdefault.jpg"
+    },
+    {
+      "team": "Chelsea",
+      "title": "Chelsea 0-2 Aston Villa | HIGHLIGHTS | Premier League 2026/27",
+      "link": "https://www.youtube.com/watch?v=Bok8A8zRau0",
+      "pubDate": "2026-12-22T00:01:02Z",
+      "thumb": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Sunderland AFC 2-2 Crystal Palace | Extended Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=UfFcUiTqWy4",
+      "pubDate": "2026-12-22T00:00:35Z",
+      "thumb": "https://i.ytimg.com/vi/UfFcUiTqWy4/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "TZOLIS, HINCAPIE AND HAVERTZ SCORE! | EXTENDED HIGHLIGHTS | Arsenal vs Manchester United (3-2) | PL",
+      "link": "https://www.youtube.com/watch?v=RLaeXE1EaGE",
+      "pubDate": "2026-12-22T00:00:32Z",
+      "thumb": "https://i.ytimg.com/vi/RLaeXE1EaGE/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "UNBEATEN IN FIVE! ✋ | Nottingham Forest 2-1 Everton | Premier League Extended Highlights 🎬",
+      "link": "https://www.youtube.com/watch?v=cUhHOD31Odw",
+      "pubDate": "2026-12-22T00:00:25Z",
+      "thumb": "https://i.ytimg.com/vi/cUhHOD31Odw/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "A GOOOOD NIGHT AT THE BRIDGE | Chelsea 0-2 Villa",
+      "link": "https://www.youtube.com/watch?v=9pAWYR5ZCxk",
+      "pubDate": "2026-12-22T00:00:16Z",
+      "thumb": "https://i.ytimg.com/vi/9pAWYR5ZCxk/hqdefault.jpg"
+    },
     {
       "team": "Chelsea",
       "title": "Leicester City U21 vs Cobham Next Gen | HIGHLIGHTS | Premier League 2 | 2026/27",
@@ -191,13 +233,6 @@
       "thumb": "https://i.ytimg.com/vi/0-yKLnzjwkA/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "WINNING A FIVE-GOAL THRILLER 😅 | Live From N5 | Arsenal 3-2 Manchester United | PL",
-      "link": "https://www.youtube.com/watch?v=QGmJeYx8gm4",
-      "pubDate": "2026-12-20T19:01:09Z",
-      "thumb": "https://i.ytimg.com/vi/QGmJeYx8gm4/hqdefault.jpg"
-    },
-    {
       "team": "Nottingham Forest",
       "title": "Dan Ndoye's Reaction 🗣️ | Nottingham Forest vs Everton | Premier League",
       "link": "https://www.youtube.com/watch?v=eNpgoswiA3E",
@@ -331,32 +366,11 @@
       "thumb": "https://i.ytimg.com/vi/pC19JpkotUc/hqdefault.jpg"
     },
     {
-      "team": "Sunderland",
-      "title": "Sunderland vs Crystal Palace: Archive Highlights",
-      "link": "https://www.youtube.com/watch?v=FdmABkaaCws",
-      "pubDate": "2026-12-19T15:00:00Z",
-      "thumb": "https://i.ytimg.com/vi/FdmABkaaCws/hqdefault.jpg"
-    },
-    {
       "team": "Chelsea",
       "title": "Spurs U18 vs Chelsea U18 | HIGHLIGHTS | U18 PL | 2026-27",
       "link": "https://www.youtube.com/watch?v=Jxx6v1ORr4E",
       "pubDate": "2026-12-19T14:00:31Z",
       "thumb": "https://i.ytimg.com/vi/Jxx6v1ORr4E/hqdefault.jpg"
-    },
-    {
-      "team": "Nottingham Forest",
-      "title": "Behind The Scenes as Nottingham Forest Stars Surprise Unsuspecting Fans in their Homes 🎥",
-      "link": "https://www.youtube.com/watch?v=EwWdsVbpfbI",
-      "pubDate": "2026-12-19T13:00:09Z",
-      "thumb": "https://i.ytimg.com/vi/EwWdsVbpfbI/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "HIGHLIGHTS | Panathinaikos v Brighton | UEFA Conference League",
-      "link": "https://www.youtube.com/watch?v=eOb5GKXTofo",
-      "pubDate": "2026-12-18T18:00:09Z",
-      "thumb": "https://i.ytimg.com/vi/eOb5GKXTofo/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -378,13 +392,6 @@
       "link": "https://www.youtube.com/watch?v=bkerVYfNrnk",
       "pubDate": "2026-12-18T10:50:10Z",
       "thumb": "https://i.ytimg.com/vi/bkerVYfNrnk/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "HIGHLIGHTS | Brighton U21 v FC Porto U21 | PL International Cup",
-      "link": "https://www.youtube.com/watch?v=67vhslWQM8Q",
-      "pubDate": "2026-12-18T10:47:32Z",
-      "thumb": "https://i.ytimg.com/vi/67vhslWQM8Q/hqdefault.jpg"
     },
     {
       "team": "Hull City",
@@ -448,27 +455,6 @@
       "link": "https://www.youtube.com/watch?v=-H0R6mmfA80",
       "pubDate": "2026-12-15T01:00:58Z",
       "thumb": "https://i.ytimg.com/vi/-H0R6mmfA80/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "Cobham Next Gen vs Wolves U21 | HIGHLIGHTS | Premier League 2 | 2026-27",
-      "link": "https://www.youtube.com/watch?v=4ec2Bpk1SK0",
-      "pubDate": "2026-12-14T22:26:38Z",
-      "thumb": "https://i.ytimg.com/vi/4ec2Bpk1SK0/hqdefault.jpg"
-    },
-    {
-      "team": "Aston Villa",
-      "title": "Aston Villa knock Coventry for SIX 🔥 | Coventry City v Aston Villa | Highlights",
-      "link": "https://www.youtube.com/watch?v=TwVZKb6l3XU",
-      "pubDate": "2026-12-13T22:00:30Z",
-      "thumb": "https://i.ytimg.com/vi/TwVZKb6l3XU/hqdefault.jpg"
-    },
-    {
-      "team": "Aston Villa",
-      "title": "\"The players followed the game plan fantastic\" | POST MATCH | Unai Emery on Coventry City Victory 🗣️",
-      "link": "https://www.youtube.com/watch?v=BjgJPkPHx7E",
-      "pubDate": "2026-12-13T19:36:11Z",
-      "thumb": "https://i.ytimg.com/vi/BjgJPkPHx7E/hqdefault.jpg"
     },
     {
       "team": "Fulham",
