@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-22T04:07:40.937Z",
+  "updatedAt": "2026-12-22T11:39:37.316Z",
   "videos": [
+    {
+      "team": "Crystal Palace",
+      "title": "EXTENDED HIGHLIGHTS | Sunderland 2-2 Crystal Palace",
+      "link": "https://www.youtube.com/watch?v=6yYl6JL_cDA",
+      "pubDate": "2026-12-22T10:15:51Z",
+      "thumb": "https://i.ytimg.com/vi/6yYl6JL_cDA/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "Bottom At Christmas! Man Utd Must Wake Up Before It's Too Late! | Stick to United EP 19",
+      "link": "https://www.youtube.com/watch?v=ykj1jhyWvmI",
+      "pubDate": "2026-12-22T08:00:29Z",
+      "thumb": "https://i.ytimg.com/vi/ykj1jhyWvmI/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "BEST behind-the-scenes access! Inside Anfield: Liverpool 2-1 Spurs",
+      "link": "https://www.youtube.com/watch?v=-aRegsL7dps",
+      "pubDate": "2026-12-22T08:00:12Z",
+      "thumb": "https://i.ytimg.com/vi/-aRegsL7dps/hqdefault.jpg"
+    },
+    {
+      "team": "Fulham",
+      "title": "Fulham Fix | Episode 60 | Kit Symons",
+      "link": "https://www.youtube.com/watch?v=MgZUSrZO3BU",
+      "pubDate": "2026-12-22T07:00:33Z",
+      "thumb": "https://i.ytimg.com/vi/MgZUSrZO3BU/hqdefault.jpg"
+    },
     {
       "team": "Brighton & Hove Albion",
       "title": "EXTENDED HIGHLIGHTS | Brighton v Ipswich Town | Premier League",
@@ -184,13 +212,6 @@
       "thumb": "https://i.ytimg.com/vi/Tp4xTWFcYgs/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "TOP OF THE LEAGUE AT CHRISTMAS | Arsenal vs Manchester United (3-2) | Tzolis, Hincapie, Havertz | PL",
-      "link": "https://www.youtube.com/watch?v=Fj83CVU-wnY",
-      "pubDate": "2026-12-20T22:00:24Z",
-      "thumb": "https://i.ytimg.com/vi/Fj83CVU-wnY/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "HIGHLIGHTS | Brighton v Ipswich Town | Premier League",
       "link": "https://www.youtube.com/watch?v=egZvZl2DN3A",
@@ -224,13 +245,6 @@
       "link": "https://www.youtube.com/watch?v=XWvkrM5-XfY",
       "pubDate": "2026-12-20T22:00:01Z",
       "thumb": "https://i.ytimg.com/vi/XWvkrM5-XfY/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Bruno SPEAKS OUT! United BOTTOM at Xmas! Arsenal 3 - 2 Man United! Fan Forum",
-      "link": "https://www.youtube.com/watch?v=0-yKLnzjwkA",
-      "pubDate": "2026-12-20T20:27:36Z",
-      "thumb": "https://i.ytimg.com/vi/0-yKLnzjwkA/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
@@ -324,13 +338,6 @@
       "thumb": "https://i.ytimg.com/vi/11SEUgriauI/hqdefault.jpg"
     },
     {
-      "team": "Newcastle United",
-      "title": "Brentford 1 Newcastle United 4 | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=b1yMLYz7RPk",
-      "pubDate": "2026-12-19T22:00:05Z",
-      "thumb": "https://i.ytimg.com/vi/b1yMLYz7RPk/hqdefault.jpg"
-    },
-    {
       "team": "Hull City",
       "title": "Battling Display At The Etihad | Manchester City 2-1 Hull City | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=woaWgq1axhE",
@@ -415,13 +422,6 @@
       "thumb": "https://i.ytimg.com/vi/0JpKF1G6ovQ/hqdefault.jpg"
     },
     {
-      "team": "Crystal Palace",
-      "title": "ROCKET FROM TIMBER 🚀🇳🇱 | Crystal Palace 1-0 Sunderland | Carabao Cup Highlights",
-      "link": "https://www.youtube.com/watch?v=0vf_YDjUxME",
-      "pubDate": "2026-12-17T01:06:28Z",
-      "thumb": "https://i.ytimg.com/vi/0vf_YDjUxME/hqdefault.jpg"
-    },
-    {
       "team": "Hull City",
       "title": "Gooooooood Win Under The Lights 😏 Behind The Tigers Spurs (h)",
       "link": "https://www.youtube.com/watch?v=2SQYglbPAjM",
@@ -462,13 +462,6 @@
       "link": "https://www.youtube.com/watch?v=BA1TEAcJRaE",
       "pubDate": "2026-12-12T22:00:06Z",
       "thumb": "https://i.ytimg.com/vi/BA1TEAcJRaE/hqdefault.jpg"
-    },
-    {
-      "team": "Fulham",
-      "title": "Local Derby, Injury Updates, Sell Out  🗣️ | Álvaro Arbeloa Press Conference | Fulham v Brentford",
-      "link": "https://www.youtube.com/watch?v=j4ghlohR4Mg",
-      "pubDate": "2026-12-11T11:22:48Z",
-      "thumb": "https://i.ytimg.com/vi/j4ghlohR4Mg/hqdefault.jpg"
     },
     {
       "team": "Everton",
