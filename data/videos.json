@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-22T18:14:45.222Z",
+  "updatedAt": "2026-12-22T23:10:05.878Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "United's BIGGEST Mistake! Goldbridge Man Utd Transfer News",
+      "link": "https://www.youtube.com/watch?v=ihbc0GmMpRI",
+      "pubDate": "2026-12-22T21:44:46Z",
+      "thumb": "https://i.ytimg.com/vi/ihbc0GmMpRI/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "'It's an amazing place!' | Liverpool FC make Christmas visit to Alder Hey ❤️",
+      "link": "https://www.youtube.com/watch?v=5u-Fma0utbc",
+      "pubDate": "2026-12-22T21:30:35Z",
+      "thumb": "https://i.ytimg.com/vi/5u-Fma0utbc/hqdefault.jpg"
+    },
     {
       "team": "Arsenal",
       "title": "MIKEL ARTETA REACTS TO MANCHESTER UNITED GOALS | BENCH CAM | PREMIER LEAGUE",
@@ -9,15 +23,8 @@
       "thumb": "https://i.ytimg.com/vi/kfHDb912-20/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "Goldbridge Man Utd Transfer News",
-      "link": "https://www.youtube.com/watch?v=ihbc0GmMpRI",
-      "pubDate": "2026-12-22T17:40:01Z",
-      "thumb": "https://i.ytimg.com/vi/ihbc0GmMpRI/hqdefault.jpg?v=6b2ab5f3"
-    },
-    {
       "team": "Liverpool",
-      "title": "Inside Training: Full access as Liverpool FC prepare for festive fixtures",
+      "title": "Inside Training: Full access as Liverpool FC prepare for Christmas fixtures",
       "link": "https://www.youtube.com/watch?v=qrGcQed09oM",
       "pubDate": "2026-12-22T17:00:36Z",
       "thumb": "https://i.ytimg.com/vi/qrGcQed09oM/hqdefault.jpg"
@@ -28,6 +35,13 @@
       "link": "https://www.youtube.com/watch?v=LlusvEmqEkg",
       "pubDate": "2026-12-22T16:56:51Z",
       "thumb": "https://i.ytimg.com/vi/LlusvEmqEkg/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "Out Of Office with Experience Kissimmee | Ep. 2: Svoboda, Boscagli, McGill & Sidwell Return!",
+      "link": "https://www.youtube.com/watch?v=FLbK9s2Q-8k",
+      "pubDate": "2026-12-22T16:04:11Z",
+      "thumb": "https://i.ytimg.com/vi/FLbK9s2Q-8k/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
@@ -261,13 +275,6 @@
       "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Extended Highlights: Liverpool 2-1 Tottenham Hotspur",
-      "link": "https://www.youtube.com/watch?v=hTmFH5x741k",
-      "pubDate": "2026-12-21T00:00:16Z",
-      "thumb": "https://i.ytimg.com/vi/hTmFH5x741k/hqdefault.jpg"
-    },
-    {
       "team": "Manchester City",
       "title": "Extended Highlights | Man City 2-1 Hull City | City make it six unbeaten!",
       "link": "https://www.youtube.com/watch?v=RqdVziWzrUA",
@@ -308,13 +315,6 @@
       "link": "https://www.youtube.com/watch?v=LSHVp8qOmlo",
       "pubDate": "2026-12-20T17:25:36Z",
       "thumb": "https://i.ytimg.com/vi/LSHVp8qOmlo/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "POST-MATCH | Hurzeler, Gross & Hinshelwood | Brighton v Ipswich Town | Premier League",
-      "link": "https://www.youtube.com/watch?v=CYp04RuEma0",
-      "pubDate": "2026-12-20T16:53:30Z",
-      "thumb": "https://i.ytimg.com/vi/CYp04RuEma0/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
