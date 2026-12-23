@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-23T17:31:39.472Z",
+  "updatedAt": "2026-12-23T22:07:32.175Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "Don't Do It POCH! Glazers TRANSFER Plan! Goldbridge Man Utd Transfer News",
+      "link": "https://www.youtube.com/watch?v=QMRFBpmc6DI",
+      "pubDate": "2026-12-23T21:08:34Z",
+      "thumb": "https://i.ytimg.com/vi/QMRFBpmc6DI/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Everton vs Sunderland AFC | Régis Le Bris' Premier League Press Conference",
+      "link": "https://www.youtube.com/watch?v=rOUq7_JsduI",
+      "pubDate": "2026-12-23T18:29:38Z",
+      "thumb": "https://i.ytimg.com/vi/rOUq7_JsduI/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "BOARDROOM SIGNING AND SURPRISING SUPPORTERS | Behind the scenes | Piero Hincapie signs new contract",
+      "link": "https://www.youtube.com/watch?v=6uSPXLBodsM",
+      "pubDate": "2026-12-23T18:00:23Z",
+      "thumb": "https://i.ytimg.com/vi/6uSPXLBodsM/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "Monday Night festive fun at the Bridge 🎅 | Chelsea vs Aston Villa | PITCHSIDE",
+      "link": "https://www.youtube.com/watch?v=XKH1-3637hM",
+      "pubDate": "2026-12-23T18:00:10Z",
+      "thumb": "https://i.ytimg.com/vi/XKH1-3637hM/hqdefault.jpg"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "\" We've been exceptional in the first half\" 🎙️🗣️ | Premier League Press Conference: Arsenal",
+      "link": "https://www.youtube.com/watch?v=IQmRX-awR5E",
+      "pubDate": "2026-12-23T18:00:00Z",
+      "thumb": "https://i.ytimg.com/vi/IQmRX-awR5E/hqdefault.jpg"
+    },
     {
       "team": "Tottenham Hotspur",
       "title": "Behind the scenes at Tottenham training ahead of Bournemouth on Boxing Day in the Premier League!",
@@ -105,13 +140,6 @@
       "link": "https://www.youtube.com/watch?v=Zm3zAheaaTU",
       "pubDate": "2026-12-23T13:52:42Z",
       "thumb": "https://i.ytimg.com/vi/Zm3zAheaaTU/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Everton vs Sunderland AFC | Régis Le Bris' Premier League Press Conference",
-      "link": "https://www.youtube.com/watch?v=rOUq7_JsduI",
-      "pubDate": "2026-12-23T13:40:47Z",
-      "thumb": "https://i.ytimg.com/vi/rOUq7_JsduI/hqdefault.jpg?v=6b2a7f01"
     },
     {
       "team": "Everton",
@@ -233,13 +261,6 @@
       "thumb": "https://i.ytimg.com/vi/E697GtlN9TA/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "SAKA AND LEWIS-SKELLY SURPRISE SUPERFAN JOYCE",
-      "link": "https://www.youtube.com/watch?v=C2AmxuVo9Vg",
-      "pubDate": "2026-12-22T15:00:27Z",
-      "thumb": "https://i.ytimg.com/vi/C2AmxuVo9Vg/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "HIGHLIGHTS | Spurs U21 v Albion U21 | PL2",
       "link": "https://www.youtube.com/watch?v=ctSR9X36jUo",
@@ -266,13 +287,6 @@
       "link": "https://www.youtube.com/watch?v=6yYl6JL_cDA",
       "pubDate": "2026-12-22T10:15:51Z",
       "thumb": "https://i.ytimg.com/vi/6yYl6JL_cDA/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Bruno Fernandes Is WRONG About Relegation! | Stick to United EP 19",
-      "link": "https://www.youtube.com/watch?v=ykj1jhyWvmI",
-      "pubDate": "2026-12-22T08:00:29Z",
-      "thumb": "https://i.ytimg.com/vi/ykj1jhyWvmI/hqdefault.jpg"
     },
     {
       "team": "Fulham",
@@ -371,13 +385,6 @@
       "link": "https://www.youtube.com/watch?v=ldlW8gzYhAY",
       "pubDate": "2026-12-21T09:30:44Z",
       "thumb": "https://i.ytimg.com/vi/ldlW8gzYhAY/hqdefault.jpg"
-    },
-    {
-      "team": "Aston Villa",
-      "title": "COMPOSED, CLINICAL & CLASSY 😱🔥 | TOP 10 ASTON VILLA Goals vs Chelsea",
-      "link": "https://www.youtube.com/watch?v=dDDW2bzRh-s",
-      "pubDate": "2026-12-21T08:00:24Z",
-      "thumb": "https://i.ytimg.com/vi/dDDW2bzRh-s/hqdefault.jpg"
     },
     {
       "team": "AFC Bournemouth",
@@ -490,13 +497,6 @@
       "link": "https://www.youtube.com/watch?v=BpGMF-JBfgk",
       "pubDate": "2026-12-18T17:00:14Z",
       "thumb": "https://i.ytimg.com/vi/BpGMF-JBfgk/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "\"It's a disaster\" 🚨🗣️ | Premier League Press Conference: Sunderland",
-      "link": "https://www.youtube.com/watch?v=3RebprTIckc",
-      "pubDate": "2026-12-18T15:01:44Z",
-      "thumb": "https://i.ytimg.com/vi/3RebprTIckc/hqdefault.jpg"
     },
     {
       "team": "Hull City",
