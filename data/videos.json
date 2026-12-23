@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-22T23:10:05.878Z",
+  "updatedAt": "2026-12-23T03:20:22.928Z",
   "videos": [
+    {
+      "team": "Chelsea",
+      "title": "Chelsea 0-2 Aston Villa | HIGHLIGHTS - Extended | Premier League 2026/27",
+      "link": "https://www.youtube.com/watch?v=50SwZ_a-xqM",
+      "pubDate": "2026-12-23T00:01:08Z",
+      "thumb": "https://i.ytimg.com/vi/50SwZ_a-xqM/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "ALYSSON 🔥 Chelsea 0-2 Villa | Extended Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=5R22rdwpQ-0",
+      "pubDate": "2026-12-23T00:00:19Z",
+      "thumb": "https://i.ytimg.com/vi/5R22rdwpQ-0/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "United's BIGGEST Mistake! Goldbridge Man Utd Transfer News",
@@ -434,13 +448,6 @@
       "link": "https://www.youtube.com/watch?v=u9cfO74lsdw",
       "pubDate": "2026-12-18T01:14:31Z",
       "thumb": "https://i.ytimg.com/vi/u9cfO74lsdw/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "Alonso Press Conference | 17/12/26 | Chelsea vs Aston Villa | CFC 26/27",
-      "link": "https://www.youtube.com/watch?v=vn1kQ0I_oBc",
-      "pubDate": "2026-12-17T15:07:38Z",
-      "thumb": "https://i.ytimg.com/vi/vn1kQ0I_oBc/hqdefault.jpg"
     },
     {
       "team": "Coventry City",
