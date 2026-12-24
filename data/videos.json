@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-24T16:50:00.152Z",
+  "updatedAt": "2026-12-24T21:44:16.376Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "United ARE Finished! Man Utd Transfer News",
+      "link": "https://www.youtube.com/watch?v=CKqR8dDpfDM",
+      "pubDate": "2026-12-24T21:03:41Z",
+      "thumb": "https://i.ytimg.com/vi/CKqR8dDpfDM/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Merry Christmas from Liverpool FC",
+      "link": "https://www.youtube.com/watch?v=LcOKlhd-IFU",
+      "pubDate": "2026-12-24T20:00:07Z",
+      "thumb": "https://i.ytimg.com/vi/LcOKlhd-IFU/hqdefault.jpg"
+    },
+    {
+      "team": "Hull City",
+      "title": "🎁 \"I've never wrapped a mug\" | Lewie & Regan take on a wrapping challenge!",
+      "link": "https://www.youtube.com/watch?v=PI_wvB2CtBg",
+      "pubDate": "2026-12-24T19:00:26Z",
+      "thumb": "https://i.ytimg.com/vi/PI_wvB2CtBg/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "INSIDE CITY 531 | Paintballing, Christmas Jumpers and Carol Singing!",
+      "link": "https://www.youtube.com/watch?v=Y7aLY-E9kac",
+      "pubDate": "2026-12-24T18:00:12Z",
+      "thumb": "https://i.ytimg.com/vi/Y7aLY-E9kac/hqdefault.jpg"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "Daphne's Christmas Surprise 🎄🎁",
+      "link": "https://www.youtube.com/watch?v=DyLydEVM-mg",
+      "pubDate": "2026-12-24T18:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/DyLydEVM-mg/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Poch Wants BIG Signings! United BOTTOM At Xmas! Daily United",
@@ -177,13 +212,6 @@
       "thumb": "https://i.ytimg.com/vi/SiAM7s1yI-M/hqdefault.jpg"
     },
     {
-      "team": "Manchester United",
-      "title": "Watkins TRANSFER Latest! Protest Security CRACKDOWN! Daily United",
-      "link": "https://www.youtube.com/watch?v=HJXqGzPa6No",
-      "pubDate": "2026-12-23T14:44:38Z",
-      "thumb": "https://i.ytimg.com/vi/HJXqGzPa6No/hqdefault.jpg"
-    },
-    {
       "team": "Liverpool",
       "title": "Press Conference: Hull City vs Liverpool | Premier League",
       "link": "https://www.youtube.com/watch?v=E6pDpoHnZ20",
@@ -280,13 +308,6 @@
       "link": "https://www.youtube.com/watch?v=kfHDb912-20",
       "pubDate": "2026-12-22T18:00:29Z",
       "thumb": "https://i.ytimg.com/vi/kfHDb912-20/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Inside Training: Full access as Liverpool FC prepare for Christmas fixtures",
-      "link": "https://www.youtube.com/watch?v=qrGcQed09oM",
-      "pubDate": "2026-12-22T17:00:36Z",
-      "thumb": "https://i.ytimg.com/vi/qrGcQed09oM/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
@@ -429,13 +450,6 @@
       "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "Extended Highlights | Man City 2-1 Hull City | City make it six unbeaten!",
-      "link": "https://www.youtube.com/watch?v=RqdVziWzrUA",
-      "pubDate": "2026-12-21T00:00:04Z",
-      "thumb": "https://i.ytimg.com/vi/RqdVziWzrUA/hqdefault.jpg"
-    },
-    {
       "team": "Ipswich Town",
       "title": "HIGHLIGHTS | BRIGHTON 4 IPSWICH 0",
       "link": "https://www.youtube.com/watch?v=Tp4xTWFcYgs",
@@ -448,13 +462,6 @@
       "link": "https://www.youtube.com/watch?v=zlQ1ND-x-jw",
       "pubDate": "2026-12-20T22:00:09Z",
       "thumb": "https://i.ytimg.com/vi/zlQ1ND-x-jw/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "Osorio Scores a Brace 🇨🇱2️⃣ | Sunderland 2-2 Crystal Palace | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=XWvkrM5-XfY",
-      "pubDate": "2026-12-20T22:00:01Z",
-      "thumb": "https://i.ytimg.com/vi/XWvkrM5-XfY/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -511,13 +518,6 @@
       "link": "https://www.youtube.com/watch?v=Euxtu0faswY",
       "pubDate": "2026-12-19T18:35:02Z",
       "thumb": "https://i.ytimg.com/vi/Euxtu0faswY/hqdefault.jpg"
-    },
-    {
-      "team": "Hull City",
-      "title": "Manchester City 2-1 Hull City | Sergej Jakirović's Post-Match Reaction",
-      "link": "https://www.youtube.com/watch?v=mmUnMeXaqF0",
-      "pubDate": "2026-12-19T18:23:21Z",
-      "thumb": "https://i.ytimg.com/vi/mmUnMeXaqF0/hqdefault.jpg"
     },
     {
       "team": "Everton",
