@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-25T01:58:50.559Z",
+  "updatedAt": "2026-12-25T08:37:33.999Z",
   "videos": [
+    {
+      "team": "AFC Bournemouth",
+      "title": "It's Fletchmas Christmas Special 🎄",
+      "link": "https://www.youtube.com/watch?v=nocTixexRDY",
+      "pubDate": "2026-12-25T07:00:01Z",
+      "thumb": "https://i.ytimg.com/vi/nocTixexRDY/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "United ARE Finished! Man Utd Transfer News",
@@ -483,13 +490,6 @@
       "link": "https://www.youtube.com/watch?v=qIMtUIACNE4",
       "pubDate": "2026-12-20T10:25:15Z",
       "thumb": "https://i.ytimg.com/vi/qIMtUIACNE4/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "🔴 LIVE: Reading U18 v AFC Bournemouth U18",
-      "link": "https://www.youtube.com/watch?v=2Uu_xxao4Ec",
-      "pubDate": "2026-12-20T01:11:38Z",
-      "thumb": "https://i.ytimg.com/vi/2Uu_xxao4Ec/hqdefault.jpg"
     },
     {
       "team": "Fulham",
