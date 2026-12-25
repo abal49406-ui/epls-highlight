@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-25T08:37:33.999Z",
+  "updatedAt": "2026-12-25T15:57:14.215Z",
   "videos": [
+    {
+      "team": "Newcastle United",
+      "title": "Blind ranking the best parts of a Christmas dinner 🦃🍽️",
+      "link": "https://www.youtube.com/watch?v=M58EpTrqq9k",
+      "pubDate": "2026-12-25T12:07:16Z",
+      "thumb": "https://i.ytimg.com/vi/M58EpTrqq9k/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "Tottenham Christmas 2026 Gift Appeal | Making Christmas special for local children 🤍",
+      "link": "https://www.youtube.com/watch?v=uHZPpM8SsfI",
+      "pubDate": "2026-12-25T11:00:26Z",
+      "thumb": "https://i.ytimg.com/vi/uHZPpM8SsfI/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "THE UNITED STAND 2026 GOLDBRIDGE BEST BITS!",
+      "link": "https://www.youtube.com/watch?v=VqM3d-IL82c",
+      "pubDate": "2026-12-25T10:00:09Z",
+      "thumb": "https://i.ytimg.com/vi/VqM3d-IL82c/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Albie & Alfie's Christmas Surprise from Liverpool FC",
+      "link": "https://www.youtube.com/watch?v=IdAHmMmSz5o",
+      "pubDate": "2026-12-25T09:00:02Z",
+      "thumb": "https://i.ytimg.com/vi/IdAHmMmSz5o/hqdefault.jpg"
+    },
     {
       "team": "AFC Bournemouth",
       "title": "It's Fletchmas Christmas Special 🎄",
@@ -112,13 +140,6 @@
       "link": "https://www.youtube.com/watch?v=NHEsPf4rHWQ",
       "pubDate": "2026-12-24T10:00:23Z",
       "thumb": "https://i.ytimg.com/vi/NHEsPf4rHWQ/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Don't Do It POCH! Glazers TRANSFER Plan! Goldbridge Man Utd Transfer News",
-      "link": "https://www.youtube.com/watch?v=QMRFBpmc6DI",
-      "pubDate": "2026-12-23T21:08:34Z",
-      "thumb": "https://i.ytimg.com/vi/QMRFBpmc6DI/hqdefault.jpg"
     },
     {
       "team": "Sunderland",
@@ -303,13 +324,6 @@
       "thumb": "https://i.ytimg.com/vi/5R22rdwpQ-0/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "'It's an amazing place!' | Liverpool FC make Christmas visit to Alder Hey ❤️",
-      "link": "https://www.youtube.com/watch?v=5u-Fma0utbc",
-      "pubDate": "2026-12-22T21:30:35Z",
-      "thumb": "https://i.ytimg.com/vi/5u-Fma0utbc/hqdefault.jpg"
-    },
-    {
       "team": "Arsenal",
       "title": "MIKEL ARTETA REACTS TO MANCHESTER UNITED GOALS | BENCH CAM | PREMIER LEAGUE",
       "link": "https://www.youtube.com/watch?v=kfHDb912-20",
@@ -441,13 +455,6 @@
       "link": "https://www.youtube.com/watch?v=F6GNpdvTOz4",
       "pubDate": "2026-12-21T12:06:55Z",
       "thumb": "https://i.ytimg.com/vi/F6GNpdvTOz4/hqdefault.jpg"
-    },
-    {
-      "team": "Newcastle United",
-      "title": "Brentford 1 Newcastle United 4 | EXTENDED Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=ldlW8gzYhAY",
-      "pubDate": "2026-12-21T09:30:44Z",
-      "thumb": "https://i.ytimg.com/vi/ldlW8gzYhAY/hqdefault.jpg"
     },
     {
       "team": "AFC Bournemouth",
