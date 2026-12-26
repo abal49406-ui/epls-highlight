@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-25T21:03:48.751Z",
+  "updatedAt": "2026-12-26T01:12:52.671Z",
   "videos": [
+    {
+      "team": "Fulham",
+      "title": "Muniz Late Winner, Mitrović Header and Silky Berbatov | Every Fulham Boxing Day Premier League Goal",
+      "link": "https://www.youtube.com/watch?v=i0hr4hktsCA",
+      "pubDate": "2026-12-25T22:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/i0hr4hktsCA/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Ultimate United Christmas Quiz! Players vs Fans!",
@@ -497,13 +504,6 @@
       "link": "https://www.youtube.com/watch?v=qIMtUIACNE4",
       "pubDate": "2026-12-20T10:25:15Z",
       "thumb": "https://i.ytimg.com/vi/qIMtUIACNE4/hqdefault.jpg"
-    },
-    {
-      "team": "Fulham",
-      "title": "Elland Road Defeat | Leeds United 3-0 Fulham | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=K-weAYcH-NY",
-      "pubDate": "2026-12-19T22:58:19Z",
-      "thumb": "https://i.ytimg.com/vi/K-weAYcH-NY/hqdefault.jpg"
     },
     {
       "team": "Coventry City",
