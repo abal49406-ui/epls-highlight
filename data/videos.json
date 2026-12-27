@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-26T22:32:50.942Z",
+  "updatedAt": "2026-12-27T01:52:04.444Z",
   "videos": [
+    {
+      "team": "Manchester City",
+      "title": "HIGHLIGHTS | Newcastle 1-2 Man City | Haaland and Doku on target in Boxing Day victory!",
+      "link": "https://www.youtube.com/watch?v=bvarMS5Eyd4",
+      "pubDate": "2026-12-27T00:00:23Z",
+      "thumb": "https://i.ytimg.com/vi/bvarMS5Eyd4/hqdefault.jpg"
+    },
+    {
+      "team": "Newcastle United",
+      "title": "Newcastle United 1 Manchester City 2 | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=yGCFDS5cReI",
+      "pubDate": "2026-12-27T00:00:15Z",
+      "thumb": "https://i.ytimg.com/vi/yGCFDS5cReI/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "BOXING DAY LIVE! DOKU WRAPS UP THE THREE POINTS! Newcastle 1-2 Man city | Premier League",
+      "link": "https://www.youtube.com/watch?v=eH7_-l8xVgk",
+      "pubDate": "2026-12-26T23:05:21Z",
+      "thumb": "https://i.ytimg.com/vi/eH7_-l8xVgk/hqdefault.jpg"
+    },
     {
       "team": "Brentford",
       "title": "Ipswich Town 0-0 Brentford | Balcombe keeps clean sheet on PL debut 👏 | Premier League Highlights",
@@ -70,13 +91,6 @@
       "link": "https://www.youtube.com/watch?v=E26Aa7s3KSk",
       "pubDate": "2026-12-26T22:00:12Z",
       "thumb": "https://i.ytimg.com/vi/E26Aa7s3KSk/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "BOXING DAY LIVE! DOKU WRAPS UP THE THREE POINTS! Newcastle 1-2 Man city | Premier League",
-      "link": "https://www.youtube.com/watch?v=eH7_-l8xVgk",
-      "pubDate": "2026-12-26T21:58:34Z",
-      "thumb": "https://i.ytimg.com/vi/eH7_-l8xVgk/hqdefault.jpg?v=6b303853"
     },
     {
       "team": "Hull City",
@@ -268,13 +282,6 @@
       "thumb": "https://i.ytimg.com/vi/PI_wvB2CtBg/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "INSIDE CITY 531 | Paintballing, Christmas Jumpers and Carol Singing!",
-      "link": "https://www.youtube.com/watch?v=Y7aLY-E9kac",
-      "pubDate": "2026-12-24T18:00:12Z",
-      "thumb": "https://i.ytimg.com/vi/Y7aLY-E9kac/hqdefault.jpg"
-    },
-    {
       "team": "Crystal Palace",
       "title": "Daphne's Christmas Surprise 🎄🎁",
       "link": "https://www.youtube.com/watch?v=DyLydEVM-mg",
@@ -378,13 +385,6 @@
       "link": "https://www.youtube.com/watch?v=QJW6Z-s0yNw",
       "pubDate": "2026-12-23T15:50:39Z",
       "thumb": "https://i.ytimg.com/vi/QJW6Z-s0yNw/hqdefault.jpg"
-    },
-    {
-      "team": "Newcastle United",
-      "title": "PRESS CONFERENCE | Matthias Jaissle pre-Manchester City (H)",
-      "link": "https://www.youtube.com/watch?v=6hHI_63fEkU",
-      "pubDate": "2026-12-23T15:10:45Z",
-      "thumb": "https://i.ytimg.com/vi/6hHI_63fEkU/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
