@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-28T11:35:32.564Z",
+  "updatedAt": "2026-12-28T21:40:13.025Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "This HAS To Stop! Goldbridge Man Utd Transfer News",
+      "link": "https://www.youtube.com/watch?v=ek8xPRJtaew",
+      "pubDate": "2026-12-28T21:16:30Z",
+      "thumb": "https://i.ytimg.com/vi/ek8xPRJtaew/hqdefault.jpg"
+    },
+    {
+      "team": "Everton",
+      "title": "F1",
+      "link": "https://www.youtube.com/watch?v=u96CftqIcgo",
+      "pubDate": "2026-12-28T18:22:31Z",
+      "thumb": "https://i.ytimg.com/vi/u96CftqIcgo/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Daniel Farke pre-match press conference | Hull City v Leeds United | Premier League",
+      "link": "https://www.youtube.com/watch?v=XqQFIuOPRlw",
+      "pubDate": "2026-12-28T12:00:27Z",
+      "thumb": "https://i.ytimg.com/vi/XqQFIuOPRlw/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Rashford and Shaw NEW Deals? Poch WANTS Quansah? Goldbridge Man Utd Transfer News",
@@ -105,13 +126,6 @@
       "link": "https://www.youtube.com/watch?v=xJfxsQQQPC0",
       "pubDate": "2026-12-27T19:29:08Z",
       "thumb": "https://i.ytimg.com/vi/xJfxsQQQPC0/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "Poch MASTERCLASS! Man United 2-0 Nottingham Forest Goldbridge Match Reaction",
-      "link": "https://www.youtube.com/watch?v=4tGpbXAkLQo",
-      "pubDate": "2026-12-27T19:07:34Z",
-      "thumb": "https://i.ytimg.com/vi/4tGpbXAkLQo/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
@@ -448,13 +462,6 @@
       "link": "https://www.youtube.com/watch?v=SiAM7s1yI-M",
       "pubDate": "2026-12-23T14:56:30Z",
       "thumb": "https://i.ytimg.com/vi/SiAM7s1yI-M/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "Daniel Farke pre-match press conference | Aston Villa v Leeds United | Premier League",
-      "link": "https://www.youtube.com/watch?v=3wt4F7ZiV9o",
-      "pubDate": "2026-12-23T13:54:38Z",
-      "thumb": "https://i.ytimg.com/vi/3wt4F7ZiV9o/hqdefault.jpg"
     },
     {
       "team": "Everton",
