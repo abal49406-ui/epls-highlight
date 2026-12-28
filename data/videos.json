@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-27T23:23:19.972Z",
+  "updatedAt": "2026-12-28T03:13:27.610Z",
   "videos": [
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "EXTENDED HIGHLIGHTS | Fulham v Brighton | Premier League",
+      "link": "https://www.youtube.com/watch?v=aYergaHa62k",
+      "pubDate": "2026-12-28T00:15:10Z",
+      "thumb": "https://i.ytimg.com/vi/aYergaHa62k/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Extended Highlights: Hull 1-1 Liverpool | Premier League",
+      "link": "https://www.youtube.com/watch?v=kkq85tXImbo",
+      "pubDate": "2026-12-28T00:00:36Z",
+      "thumb": "https://i.ytimg.com/vi/kkq85tXImbo/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Everton 0-2 Sunderland AFC | Extended Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=4sf1pzR06W0",
+      "pubDate": "2026-12-28T00:00:36Z",
+      "thumb": "https://i.ytimg.com/vi/4sf1pzR06W0/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "EXTENDED HIGHLIGHTS | Newcastle 1 - 2 Man City | Big Boxing Day three points for the Blues!",
+      "link": "https://www.youtube.com/watch?v=u0GV4jCFkvo",
+      "pubDate": "2026-12-28T00:00:33Z",
+      "thumb": "https://i.ytimg.com/vi/u0GV4jCFkvo/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "Havertz on the scoresheet l Highlights l Crystal Palace vs Arsenal (1-1) l Premier League",
+      "link": "https://www.youtube.com/watch?v=aiE04YBn27Y",
+      "pubDate": "2026-12-28T00:00:17Z",
+      "thumb": "https://i.ytimg.com/vi/aiE04YBn27Y/hqdefault.jpg"
+    },
     {
       "team": "Nottingham Forest",
       "title": "Manchester United 2-0 Nottingham Forest | Premier League | Highlights 📺",
@@ -212,13 +247,6 @@
       "thumb": "https://i.ytimg.com/vi/GjX-VbKab8o/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "BOXING DAY LIVE! Newcastle v Man city | Premier League",
-      "link": "https://www.youtube.com/watch?v=51vWuHlyXro",
-      "pubDate": "2026-12-26T19:58:56Z",
-      "thumb": "https://i.ytimg.com/vi/51vWuHlyXro/hqdefault.jpg"
-    },
-    {
       "team": "Ipswich Town",
       "title": "SONE ALUKO ON BRENTFORD DRAW",
       "link": "https://www.youtube.com/watch?v=ueR10dVbUIM",
@@ -252,13 +280,6 @@
       "link": "https://www.youtube.com/watch?v=zq9fSmsOtoU",
       "pubDate": "2026-12-26T17:45:47Z",
       "thumb": "https://i.ytimg.com/vi/zq9fSmsOtoU/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Matchday Live: Hull City vs Liverpool | Team news and Premier League build-up",
-      "link": "https://www.youtube.com/watch?v=HhNG0trQ-AI",
-      "pubDate": "2026-12-26T16:43:46Z",
-      "thumb": "https://i.ytimg.com/vi/HhNG0trQ-AI/hqdefault.jpg"
     },
     {
       "team": "Aston Villa",
@@ -429,13 +450,6 @@
       "thumb": "https://i.ytimg.com/vi/3wt4F7ZiV9o/hqdefault.jpg"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "title": "Fulham v Albion | Hurzeler pre-match press conference 🎙️",
-      "link": "https://www.youtube.com/watch?v=Zm3zAheaaTU",
-      "pubDate": "2026-12-23T13:52:42Z",
-      "thumb": "https://i.ytimg.com/vi/Zm3zAheaaTU/hqdefault.jpg"
-    },
-    {
       "team": "Everton",
       "title": "firmino",
       "link": "https://www.youtube.com/watch?v=N_lmgMMKpis",
@@ -448,13 +462,6 @@
       "link": "https://www.youtube.com/watch?v=VsH_fVKGlfs",
       "pubDate": "2026-12-23T13:00:20Z",
       "thumb": "https://i.ytimg.com/vi/VsH_fVKGlfs/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "Out Of Office with Experience Kissimmee | Ep. 2: Svoboda, Boscagli, McGill & Sidwell Return!",
-      "link": "https://www.youtube.com/watch?v=FLbK9s2Q-8k",
-      "pubDate": "2026-12-22T16:04:11Z",
-      "thumb": "https://i.ytimg.com/vi/FLbK9s2Q-8k/hqdefault.jpg"
     },
     {
       "team": "AFC Bournemouth",
