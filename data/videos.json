@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-28T03:13:27.610Z",
+  "updatedAt": "2026-12-28T11:35:32.564Z",
   "videos": [
+    {
+      "team": "Manchester United",
+      "title": "Rashford and Shaw NEW Deals? Poch WANTS Quansah? Goldbridge Man Utd Transfer News",
+      "link": "https://www.youtube.com/watch?v=58O4sCfRNLA",
+      "pubDate": "2026-12-28T11:04:32Z",
+      "thumb": "https://i.ytimg.com/vi/58O4sCfRNLA/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "Spurs v Albion | Hurzeler pre-match press conference 🎙️",
+      "link": "https://www.youtube.com/watch?v=ffU7oIW5OiA",
+      "pubDate": "2026-12-28T10:12:42Z",
+      "thumb": "https://i.ytimg.com/vi/ffU7oIW5OiA/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Behind The Scenes Of HUGE Away Win | Everton 0-2 Sunderland | On The Road",
+      "link": "https://www.youtube.com/watch?v=Kx1MqaVvbKo",
+      "pubDate": "2026-12-28T10:00:21Z",
+      "thumb": "https://i.ytimg.com/vi/Kx1MqaVvbKo/hqdefault.jpg"
+    },
     {
       "team": "Brighton & Hove Albion",
       "title": "EXTENDED HIGHLIGHTS | Fulham v Brighton | Premier League",
@@ -91,13 +112,6 @@
       "link": "https://www.youtube.com/watch?v=4tGpbXAkLQo",
       "pubDate": "2026-12-27T19:07:34Z",
       "thumb": "https://i.ytimg.com/vi/4tGpbXAkLQo/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "MAN UNITED vs NOTTINGHAM FOREST LIVE Premier League Watchalong",
-      "link": "https://www.youtube.com/watch?v=L29znYVHoX4",
-      "pubDate": "2026-12-27T18:30:35Z",
-      "thumb": "https://i.ytimg.com/vi/L29znYVHoX4/hqdefault.jpg"
     },
     {
       "team": "Chelsea",
@@ -294,13 +308,6 @@
       "link": "https://www.youtube.com/watch?v=ldZQjvxfV8I",
       "pubDate": "2026-12-26T15:17:37Z",
       "thumb": "https://i.ytimg.com/vi/ldZQjvxfV8I/hqdefault.jpg"
-    },
-    {
-      "team": "Tottenham Hotspur",
-      "title": "Tottenham Hotspur v Bournemouth | THE WARM-UP LIVE",
-      "link": "https://www.youtube.com/watch?v=c9ZWInvTD2Q",
-      "pubDate": "2026-12-26T15:00:05Z",
-      "thumb": "https://i.ytimg.com/vi/c9ZWInvTD2Q/hqdefault.jpg"
     },
     {
       "team": "Leeds United",
