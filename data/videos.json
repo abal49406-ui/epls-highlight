@@ -1,6 +1,34 @@
 {
-  "updatedAt": "2026-12-28T21:40:13.025Z",
+  "updatedAt": "2026-12-29T03:59:09.619Z",
   "videos": [
+    {
+      "team": "Chelsea",
+      "title": "Coventry City 1-3 Chelsea | HIGHLIGHTS - Extended | Premier League 26/27",
+      "link": "https://www.youtube.com/watch?v=Y-yYgiEA0Js",
+      "pubDate": "2026-12-29T00:01:37Z",
+      "thumb": "https://i.ytimg.com/vi/Y-yYgiEA0Js/hqdefault.jpg"
+    },
+    {
+      "team": "Coventry City",
+      "title": "Coventry City 1-3 Chelsea | Extended Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=GSUMoK_CqDw",
+      "pubDate": "2026-12-29T00:01:02Z",
+      "thumb": "https://i.ytimg.com/vi/GSUMoK_CqDw/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Manchester United 2-0 Nottingham Forest | Premier League | Extended Highlights 📺",
+      "link": "https://www.youtube.com/watch?v=x4bIfRqb1Zs",
+      "pubDate": "2026-12-29T00:00:38Z",
+      "thumb": "https://i.ytimg.com/vi/x4bIfRqb1Zs/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "Extended Highlights l Crystal Palace 1-1 Arsenal l Premier League",
+      "link": "https://www.youtube.com/watch?v=tlY_O_Y9Z7Y",
+      "pubDate": "2026-12-29T00:00:29Z",
+      "thumb": "https://i.ytimg.com/vi/tlY_O_Y9Z7Y/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "This HAS To Stop! Goldbridge Man Utd Transfer News",
@@ -345,13 +373,6 @@
       "thumb": "https://i.ytimg.com/vi/vzXAask2uFA/hqdefault.jpg"
     },
     {
-      "team": "Arsenal",
-      "title": "EVERY Arsenal Goal Scored On Boxing Day | Premier League",
-      "link": "https://www.youtube.com/watch?v=5P2SFBiW-BM",
-      "pubDate": "2026-12-26T10:01:15Z",
-      "thumb": "https://i.ytimg.com/vi/5P2SFBiW-BM/hqdefault.jpg"
-    },
-    {
       "team": "Fulham",
       "title": "Muniz Late Winner, Mitrović Header and Silky Berbatov | Every Fulham Boxing Day Premier League Goal",
       "link": "https://www.youtube.com/watch?v=i0hr4hktsCA",
@@ -436,25 +457,11 @@
       "thumb": "https://i.ytimg.com/vi/IQmRX-awR5E/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "Oliver Glasner Press Conference 🎙️ | Manchester United vs Nottingham Forest | Premier League",
-      "link": "https://www.youtube.com/watch?v=1zJEZZV4XRw",
-      "pubDate": "2026-12-23T16:14:51Z",
-      "thumb": "https://i.ytimg.com/vi/1zJEZZV4XRw/hqdefault.jpg"
-    },
-    {
       "team": "Coventry City",
       "title": "Frank Lampard Pre-Match Press Conference | Coventry City vs Chelsea | Premier League",
       "link": "https://www.youtube.com/watch?v=QJW6Z-s0yNw",
       "pubDate": "2026-12-23T15:50:39Z",
       "thumb": "https://i.ytimg.com/vi/QJW6Z-s0yNw/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "Alonso Press Conference | 23/12/26 | Coventry City vs Chelsea | CFC 26/27",
-      "link": "https://www.youtube.com/watch?v=X7lyWABa-iw",
-      "pubDate": "2026-12-23T15:05:12Z",
-      "thumb": "https://i.ytimg.com/vi/X7lyWABa-iw/hqdefault.jpg"
     },
     {
       "team": "AFC Bournemouth",
@@ -492,25 +499,11 @@
       "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg"
     },
     {
-      "team": "Coventry City",
-      "title": "AFC Bournemouth 1-1 Coventry City | Extended Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=zlQ1ND-x-jw",
-      "pubDate": "2026-12-20T22:00:09Z",
-      "thumb": "https://i.ytimg.com/vi/zlQ1ND-x-jw/hqdefault.jpg"
-    },
-    {
       "team": "Brentford",
       "title": "MATCH HIGHLIGHTS | Brentford 1-4 Newcastle United | Premier League",
       "link": "https://www.youtube.com/watch?v=qIMtUIACNE4",
       "pubDate": "2026-12-20T10:25:15Z",
       "thumb": "https://i.ytimg.com/vi/qIMtUIACNE4/hqdefault.jpg"
-    },
-    {
-      "team": "Everton",
-      "title": "Andre",
-      "link": "https://www.youtube.com/watch?v=OnpW0jN465Q",
-      "pubDate": "2026-11-30T23:10:41Z",
-      "thumb": "https://i.ytimg.com/vi/OnpW0jN465Q/hqdefault.jpg"
     }
   ]
 }
