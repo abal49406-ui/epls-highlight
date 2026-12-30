@@ -1,6 +1,97 @@
 {
-  "updatedAt": "2026-12-29T19:59:34.457Z",
+  "updatedAt": "2026-12-30T01:13:30.706Z",
   "videos": [
+    {
+      "team": "Manchester City",
+      "title": "HIGHLIGHTS | Everton 0-0 Man City | City end 2026 with goalless draw!",
+      "link": "https://www.youtube.com/watch?v=xwWZl5yP8yw",
+      "pubDate": "2026-12-30T00:00:06Z",
+      "thumb": "https://i.ytimg.com/vi/xwWZl5yP8yw/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "2026년 마지막 경기 | 토트넘 1-1 브라이튼 | 18R 프리미어리그 하이라이트",
+      "link": "https://www.youtube.com/watch?v=DgmnKgzwT58",
+      "pubDate": "2026-12-29T23:55:29Z",
+      "thumb": "https://i.ytimg.com/vi/DgmnKgzwT58/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "HIGHLIGHTS | Tottenham v Albion | Premier League",
+      "link": "https://www.youtube.com/watch?v=jNeowACTZmE",
+      "pubDate": "2026-12-29T23:30:26Z",
+      "thumb": "https://i.ytimg.com/vi/jNeowACTZmE/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Hull City 0-5 Leeds United | Premier League highlights | Five-star Whites maul Tigers!",
+      "link": "https://www.youtube.com/watch?v=8h4jz9ScGDw",
+      "pubDate": "2026-12-29T23:30:08Z",
+      "thumb": "https://i.ytimg.com/vi/8h4jz9ScGDw/hqdefault.jpg"
+    },
+    {
+      "team": "Tottenham Hotspur",
+      "title": "Marmoush strikes! 🇪🇬 | Tottenham 1-1 Brighton | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=UMA3ALFxkQI",
+      "pubDate": "2026-12-29T23:20:36Z",
+      "thumb": "https://i.ytimg.com/vi/UMA3ALFxkQI/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "FULL TIME! Our final game of 2026 ends all square| Everton 0-0 Man City | Premier League",
+      "link": "https://www.youtube.com/watch?v=-i1XIl5W04A",
+      "pubDate": "2026-12-29T23:09:34Z",
+      "thumb": "https://i.ytimg.com/vi/-i1XIl5W04A/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "POST-MATCH | Hurzeler & Kostoulas | Tottenham v Brighton | Premier League",
+      "link": "https://www.youtube.com/watch?v=0Ql10SsYoJc",
+      "pubDate": "2026-12-29T22:28:19Z",
+      "thumb": "https://i.ytimg.com/vi/0Ql10SsYoJc/hqdefault.jpg"
+    },
+    {
+      "team": "Hull City",
+      "title": "Hull City 0-5 Leeds United | Sergej Jakirović's Post-Match Reaction",
+      "link": "https://www.youtube.com/watch?v=ACPBX8A0nkk",
+      "pubDate": "2026-12-29T22:22:30Z",
+      "thumb": "https://i.ytimg.com/vi/ACPBX8A0nkk/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "“Terrific from the boys” | Daniel Farke reaction | Hull City 0-5 Leeds United",
+      "link": "https://www.youtube.com/watch?v=_90JPrSCV48",
+      "pubDate": "2026-12-29T22:10:20Z",
+      "thumb": "https://i.ytimg.com/vi/_90JPrSCV48/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "Matchday Live: The Verdict | Hull City v Leeds United",
+      "link": "https://www.youtube.com/watch?v=LincRPInWQk",
+      "pubDate": "2026-12-29T22:10:06Z",
+      "thumb": "https://i.ytimg.com/vi/LincRPInWQk/hqdefault.jpg"
+    },
+    {
+      "team": "Leeds United",
+      "title": "“A really good night to end a good year” | Anton Stach | Hull City 0-5 Leeds United",
+      "link": "https://www.youtube.com/watch?v=XTngMShprhQ",
+      "pubDate": "2026-12-29T22:08:14Z",
+      "thumb": "https://i.ytimg.com/vi/XTngMShprhQ/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "HALF TIME! Goalless at the Hill Dickinson Stadium! Everton 0-0 Man City | Premier League",
+      "link": "https://www.youtube.com/watch?v=aVdqVPd4zvc",
+      "pubDate": "2026-12-29T21:33:01Z",
+      "thumb": "https://i.ytimg.com/vi/aVdqVPd4zvc/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "MATCHDAY LIVE! Our final game of 2026! Everton v Man City | Premier League",
+      "link": "https://www.youtube.com/watch?v=T9ld5aU0iC4",
+      "pubDate": "2026-12-29T20:16:19Z",
+      "thumb": "https://i.ytimg.com/vi/T9ld5aU0iC4/hqdefault.jpg"
+    },
     {
       "team": "Manchester United",
       "title": "Poch DEMANDS More! Pogba NONSENSE! Man United vs Sunderland Goldbridge Preview",
@@ -9,25 +100,11 @@
       "thumb": "https://i.ytimg.com/vi/ImEJNR-kR-4/hqdefault.jpg"
     },
     {
-      "team": "Leeds United",
-      "title": "Matchday Live | Hull City v Leeds United",
-      "link": "https://www.youtube.com/watch?v=S_vVnRKZCWI",
-      "pubDate": "2026-12-29T19:30:09Z",
-      "thumb": "https://i.ytimg.com/vi/S_vVnRKZCWI/hqdefault.jpg"
-    },
-    {
       "team": "Sunderland",
       "title": "Sunderland vs Manchester United Through The Years: Archive Highlights",
       "link": "https://www.youtube.com/watch?v=kGEdDOnc8j4",
       "pubDate": "2026-12-29T19:30:05Z",
       "thumb": "https://i.ytimg.com/vi/kGEdDOnc8j4/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "MATCHDAY LIVE! Our final game of 2026! Everton v Man City | Premier League",
-      "link": "https://www.youtube.com/watch?v=T9ld5aU0iC4",
-      "pubDate": "2026-12-29T19:05:40Z",
-      "thumb": "https://i.ytimg.com/vi/T9ld5aU0iC4/hqdefault.jpg?v=6b33da05"
     },
     {
       "team": "Crystal Palace",
@@ -128,13 +205,6 @@
       "thumb": "https://i.ytimg.com/vi/u96CftqIcgo/hqdefault.jpg"
     },
     {
-      "team": "Leeds United",
-      "title": "Daniel Farke pre-match press conference | Hull City v Leeds United | Premier League",
-      "link": "https://www.youtube.com/watch?v=XqQFIuOPRlw",
-      "pubDate": "2026-12-28T12:00:27Z",
-      "thumb": "https://i.ytimg.com/vi/XqQFIuOPRlw/hqdefault.jpg"
-    },
-    {
       "team": "Manchester United",
       "title": "Rashford and Shaw NEW Deals? Poch WANTS Quansah? Goldbridge Man Utd Transfer News",
       "link": "https://www.youtube.com/watch?v=58O4sCfRNLA",
@@ -175,13 +245,6 @@
       "link": "https://www.youtube.com/watch?v=4sf1pzR06W0",
       "pubDate": "2026-12-28T00:00:36Z",
       "thumb": "https://i.ytimg.com/vi/4sf1pzR06W0/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "EXTENDED HIGHLIGHTS | Newcastle 1 - 2 Man City | Big Boxing Day three points for the Blues!",
-      "link": "https://www.youtube.com/watch?v=u0GV4jCFkvo",
-      "pubDate": "2026-12-28T00:00:33Z",
-      "thumb": "https://i.ytimg.com/vi/u0GV4jCFkvo/hqdefault.jpg"
     },
     {
       "team": "Arsenal",
@@ -268,25 +331,11 @@
       "thumb": "https://i.ytimg.com/vi/qAsppX1uQZc/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "HIGHLIGHTS | Newcastle 1-2 Man City | Haaland and Doku on target in Boxing Day victory!",
-      "link": "https://www.youtube.com/watch?v=bvarMS5Eyd4",
-      "pubDate": "2026-12-27T00:00:23Z",
-      "thumb": "https://i.ytimg.com/vi/bvarMS5Eyd4/hqdefault.jpg"
-    },
-    {
       "team": "Newcastle United",
       "title": "Newcastle United 1 Manchester City 2 | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=yGCFDS5cReI",
       "pubDate": "2026-12-27T00:00:15Z",
       "thumb": "https://i.ytimg.com/vi/yGCFDS5cReI/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester City",
-      "title": "BOXING DAY LIVE! DOKU WRAPS UP THE THREE POINTS! Newcastle 1-2 Man city | Premier League",
-      "link": "https://www.youtube.com/watch?v=eH7_-l8xVgk",
-      "pubDate": "2026-12-26T23:05:21Z",
-      "thumb": "https://i.ytimg.com/vi/eH7_-l8xVgk/hqdefault.jpg"
     },
     {
       "team": "Brentford",
@@ -303,25 +352,11 @@
       "thumb": "https://i.ytimg.com/vi/38u4TQ6R00M/hqdefault.jpg"
     },
     {
-      "team": "Leeds United",
-      "title": "Aston Villa 2-0 Leeds United  | Premier League highlights",
-      "link": "https://www.youtube.com/watch?v=XXqqHfTys1s",
-      "pubDate": "2026-12-26T22:00:30Z",
-      "thumb": "https://i.ytimg.com/vi/XXqqHfTys1s/hqdefault.jpg"
-    },
-    {
       "team": "Hull City",
       "title": "SUPER John Egan Brings Tigers Level Against Liverpool! Hull City 1-1 Liverpool",
       "link": "https://www.youtube.com/watch?v=vkwF2yyyL3E",
       "pubDate": "2026-12-26T22:00:27Z",
       "thumb": "https://i.ytimg.com/vi/vkwF2yyyL3E/hqdefault.jpg"
-    },
-    {
-      "team": "Brighton & Hove Albion",
-      "title": "HIGHLIGHTS | Fulham v Brighton | Premier League",
-      "link": "https://www.youtube.com/watch?v=ij3EqiGN-q4",
-      "pubDate": "2026-12-26T22:00:26Z",
-      "thumb": "https://i.ytimg.com/vi/ij3EqiGN-q4/hqdefault.jpg"
     },
     {
       "team": "Fulham",
@@ -373,25 +408,11 @@
       "thumb": "https://i.ytimg.com/vi/V6lGjUByN5E/hqdefault.jpg"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "title": "POST-MATCH | Hurzeler & Hinshelwood | Fulham v Brighton | Premier League",
-      "link": "https://www.youtube.com/watch?v=zq9fSmsOtoU",
-      "pubDate": "2026-12-26T17:45:47Z",
-      "thumb": "https://i.ytimg.com/vi/zq9fSmsOtoU/hqdefault.jpg"
-    },
-    {
       "team": "Aston Villa",
       "title": "\"I'm so happy!\" 😄 | Unai Emery on win over Leeds United",
       "link": "https://www.youtube.com/watch?v=LclgsZpNsnM",
       "pubDate": "2026-12-26T16:34:00Z",
       "thumb": "https://i.ytimg.com/vi/LclgsZpNsnM/hqdefault.jpg"
-    },
-    {
-      "team": "Leeds United",
-      "title": "“It was not our best day” | Daniel Farke reaction | Aston Villa 2-0 Leeds United",
-      "link": "https://www.youtube.com/watch?v=ldZQjvxfV8I",
-      "pubDate": "2026-12-26T15:17:37Z",
-      "thumb": "https://i.ytimg.com/vi/ldZQjvxfV8I/hqdefault.jpg"
     },
     {
       "team": "Aston Villa",
@@ -441,13 +462,6 @@
       "link": "https://www.youtube.com/watch?v=GVmjtQt1aKU",
       "pubDate": "2026-12-24T12:33:37Z",
       "thumb": "https://i.ytimg.com/vi/GVmjtQt1aKU/hqdefault.jpg"
-    },
-    {
-      "team": "Hull City",
-      "title": "Sergej's 50th Birthday Surprise, Tigers Gear Up For Festive Fixtures! Behind the Tigers Training",
-      "link": "https://www.youtube.com/watch?v=6IJUQF2J6gw",
-      "pubDate": "2026-12-24T12:00:09Z",
-      "thumb": "https://i.ytimg.com/vi/6IJUQF2J6gw/hqdefault.jpg"
     },
     {
       "team": "Brentford",
