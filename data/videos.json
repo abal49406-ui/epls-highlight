@@ -1,19 +1,166 @@
 {
-  "updatedAt": "2026-12-30T21:43:53.307Z",
+  "updatedAt": "2026-12-31T02:01:50.618Z",
   "videos": [
     {
+      "team": "Fulham",
+      "title": "Narrow Defeat At Cottage | Fulham 1-2 Arsenal | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=Yq1hny_czE4",
+      "pubDate": "2026-12-31T02:00:04Z",
+      "thumb": "https://i.ytimg.com/vi/Yq1hny_czE4/hqdefault.jpg"
+    },
+    {
+      "team": "Crystal Palace",
+      "title": "Crystal Palace 0-2 Bournemouth | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=LGvhfiv0jSA",
+      "pubDate": "2026-12-31T01:11:29Z",
+      "thumb": "https://i.ytimg.com/vi/LGvhfiv0jSA/hqdefault.jpg"
+    },
+    {
+      "team": "AFC Bournemouth",
+      "title": "SPECIAL Brooks finish and Kluivert penalty seal HUGE away win | Crystal Palace 0-2 AFC Bournemouth",
+      "link": "https://www.youtube.com/watch?v=51NbPFgA6VI",
+      "pubDate": "2026-12-31T01:00:26Z",
+      "thumb": "https://i.ytimg.com/vi/51NbPFgA6VI/hqdefault.jpg"
+    },
+    {
+      "team": "Coventry City",
+      "title": "Coventry City 1-3 Brentford | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=tbPHwmO4L78",
+      "pubDate": "2026-12-31T00:53:00Z",
+      "thumb": "https://i.ytimg.com/vi/tbPHwmO4L78/hqdefault.jpg"
+    },
+    {
+      "team": "Chelsea",
+      "title": "ALONSO & EZENWATA react post-Ipswich | Ipswich Town 0-4 Chelsea | Premier League 2026/27",
+      "link": "https://www.youtube.com/watch?v=iDK2cJgvEEM",
+      "pubDate": "2026-12-31T00:28:35Z",
+      "thumb": "https://i.ytimg.com/vi/iDK2cJgvEEM/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Highlights: Aston Villa 2-5 Liverpool",
+      "link": "https://www.youtube.com/watch?v=-b6klaBCdcc",
+      "pubDate": "2026-12-31T00:14:33Z",
+      "thumb": "https://i.ytimg.com/vi/-b6klaBCdcc/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "ENDING 2026 TOP OF THE LEAGUE! 🤩 | HIGHLIGHTS | Fulham vs Arsenal (1-2) | Hincapie, Tzolis | EPL",
+      "link": "https://www.youtube.com/watch?v=sR7-NUghLyA",
+      "pubDate": "2026-12-31T00:00:33Z",
+      "thumb": "https://i.ytimg.com/vi/sR7-NUghLyA/hqdefault.jpg"
+    },
+    {
+      "team": "Newcastle United",
+      "title": "Newcastle United 2 Nottingham Forest 2 | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=tkR9wD2nlTo",
+      "pubDate": "2026-12-31T00:00:32Z",
+      "thumb": "https://i.ytimg.com/vi/tkR9wD2nlTo/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "BIG SECOND-HALF COMEBACK! 💪 | Newcastle United 2-2 Nottingham Forest | Premier League | Highlights 📺",
+      "link": "https://www.youtube.com/watch?v=qoYNI3Z7rcs",
+      "pubDate": "2026-12-31T00:00:32Z",
+      "thumb": "https://i.ytimg.com/vi/qoYNI3Z7rcs/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Highlights: Aston Villa 2-5 Liverpool | Five-star Reds comeback against 10-men Villa!",
+      "link": "https://www.youtube.com/watch?v=nfcBrkgIvKw",
+      "pubDate": "2026-12-31T00:00:28Z",
+      "thumb": "https://i.ytimg.com/vi/nfcBrkgIvKw/hqdefault.jpg"
+    },
+    {
+      "team": "Brighton & Hove Albion",
+      "title": "EXTENDED HIGHLIGHTS | Tottenham v Brighton | Premier League",
+      "link": "https://www.youtube.com/watch?v=0z6-hQpTQYs",
+      "pubDate": "2026-12-31T00:00:27Z",
+      "thumb": "https://i.ytimg.com/vi/0z6-hQpTQYs/hqdefault.jpg"
+    },
+    {
+      "team": "Chelsea",
+      "title": "Ipswich Town 0-4 Chelsea | HIGHLIGHTS | Premier League 26/27",
+      "link": "https://www.youtube.com/watch?v=8vxCm-74A6o",
+      "pubDate": "2026-12-31T00:00:18Z",
+      "thumb": "https://i.ytimg.com/vi/8vxCm-74A6o/hqdefault.jpg"
+    },
+    {
+      "team": "Brentford",
+      "title": "Coventry City 1-3 Brentford | Goals from Anthony, Thiago and Carvalho 🤩 | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=Vsr7Krz7jnw",
+      "pubDate": "2026-12-31T00:00:18Z",
+      "thumb": "https://i.ytimg.com/vi/Vsr7Krz7jnw/hqdefault.jpg"
+    },
+    {
+      "team": "Aston Villa",
+      "title": "Villa 2-5 Liverpool | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=LF7igwAX98g",
+      "pubDate": "2026-12-31T00:00:14Z",
+      "thumb": "https://i.ytimg.com/vi/LF7igwAX98g/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Defeat at Old Trafford | Manchester United 2-0 Sunderland AFC | Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=Z3gnMuCjVRg",
+      "pubDate": "2026-12-31T00:00:13Z",
+      "thumb": "https://i.ytimg.com/vi/Z3gnMuCjVRg/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester City",
+      "title": "EXTENDED HIGHLIGHTS | Everton 0-0 Man City | 2026 rounded off with a point!",
+      "link": "https://www.youtube.com/watch?v=HusKiIGRLXc",
+      "pubDate": "2026-12-31T00:00:10Z",
+      "thumb": "https://i.ytimg.com/vi/HusKiIGRLXc/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "\"It was a VERY important game for us!\" Andoni Iraola Press Conference | Aston Villa 2-5 Liverpool",
+      "link": "https://www.youtube.com/watch?v=vQ2pa3m16Dk",
+      "pubDate": "2026-12-30T23:40:07Z",
+      "thumb": "https://i.ytimg.com/vi/vQ2pa3m16Dk/hqdefault.jpg"
+    },
+    {
       "team": "Manchester United",
-      "title": "RASHFORD and DORGU Superb! Man United 2-0 Sunderland Goldbridge Match Reaction",
-      "link": "https://www.youtube.com/watch?v=oJWJnZvCZOQ",
-      "pubDate": "2026-12-30T21:31:09Z",
-      "thumb": "https://i.ytimg.com/vi/oJWJnZvCZOQ/hqdefault.jpg?v=6b3574ff"
+      "title": "ANOTHER Rashford MotM?! 🔥 Man United 2-0 Sunderland Goldbridge Player Ratings",
+      "link": "https://www.youtube.com/watch?v=uytYvd8UBT0",
+      "pubDate": "2026-12-30T23:15:10Z",
+      "thumb": "https://i.ytimg.com/vi/uytYvd8UBT0/hqdefault.jpg"
+    },
+    {
+      "team": "Coventry City",
+      "title": "Frank Lampard and Jack Rudoni Reaction | Coventry City vs Brentford | Premier League",
+      "link": "https://www.youtube.com/watch?v=nqK-ypjfxZ4",
+      "pubDate": "2026-12-30T23:14:53Z",
+      "thumb": "https://i.ytimg.com/vi/nqK-ypjfxZ4/hqdefault.jpg"
     },
     {
       "team": "Manchester United",
       "title": "Rashford MASTERCLASS! Two Wins IN A ROW! MAN UNITED 2-0 SUNDERLAND! FANS' FORUM",
       "link": "https://www.youtube.com/watch?v=kCfKL2fvjck",
-      "pubDate": "2026-12-30T21:30:48Z",
-      "thumb": "https://i.ytimg.com/vi/kCfKL2fvjck/hqdefault.jpg?v=6b35780a"
+      "pubDate": "2026-12-30T23:10:29Z",
+      "thumb": "https://i.ytimg.com/vi/kCfKL2fvjck/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "Oliver Glasner's Reaction 🗣️ | Newcastle United 2-2 Nottingham Forest | Premier League",
+      "link": "https://www.youtube.com/watch?v=fCQt9MczATA",
+      "pubDate": "2026-12-30T22:59:19Z",
+      "thumb": "https://i.ytimg.com/vi/fCQt9MczATA/hqdefault.jpg"
+    },
+    {
+      "team": "Sunderland",
+      "title": "Regis Le Bris and Kevin Danso | Post-Match Reaction | Manchester United 2-0 Sunderland",
+      "link": "https://www.youtube.com/watch?v=6DHegOXeh_g",
+      "pubDate": "2026-12-30T22:48:24Z",
+      "thumb": "https://i.ytimg.com/vi/6DHegOXeh_g/hqdefault.jpg"
+    },
+    {
+      "team": "Manchester United",
+      "title": "RASHFORD and DORGU Superb! Man United 2-0 Sunderland Goldbridge Match Reaction",
+      "link": "https://www.youtube.com/watch?v=oJWJnZvCZOQ",
+      "pubDate": "2026-12-30T22:05:40Z",
+      "thumb": "https://i.ytimg.com/vi/oJWJnZvCZOQ/hqdefault.jpg"
     },
     {
       "team": "Manchester United",
@@ -21,13 +168,6 @@
       "link": "https://www.youtube.com/watch?v=b7f9qmg77Sg",
       "pubDate": "2026-12-30T21:30:28Z",
       "thumb": "https://i.ytimg.com/vi/b7f9qmg77Sg/hqdefault.jpg"
-    },
-    {
-      "team": "Manchester United",
-      "title": "UNITED END THE YEAR WITH A WIN! 💪",
-      "link": "https://www.youtube.com/watch?v=UwFxQ18liZs",
-      "pubDate": "2026-12-30T21:27:43Z",
-      "thumb": "https://i.ytimg.com/vi/UwFxQ18liZs/hqdefault.jpg"
     },
     {
       "team": "Ipswich Town",
@@ -163,13 +303,6 @@
       "thumb": "https://i.ytimg.com/vi/LincRPInWQk/hqdefault.jpg"
     },
     {
-      "team": "Manchester City",
-      "title": "HALF TIME! Goalless at the Hill Dickinson Stadium! Everton 0-0 Man City | Premier League",
-      "link": "https://www.youtube.com/watch?v=aVdqVPd4zvc",
-      "pubDate": "2026-12-29T21:33:01Z",
-      "thumb": "https://i.ytimg.com/vi/aVdqVPd4zvc/hqdefault.jpg"
-    },
-    {
       "team": "Sunderland",
       "title": "Sunderland vs Manchester United Through The Years: Archive Highlights",
       "link": "https://www.youtube.com/watch?v=kGEdDOnc8j4",
@@ -203,13 +336,6 @@
       "link": "https://www.youtube.com/watch?v=xK2WUsLDuwg",
       "pubDate": "2026-12-29T15:01:19Z",
       "thumb": "https://i.ytimg.com/vi/xK2WUsLDuwg/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Andoni Iraola's press conference | Aston Villa vs Liverpool",
-      "link": "https://www.youtube.com/watch?v=iGPCB-FL30M",
-      "pubDate": "2026-12-29T13:30:14Z",
-      "thumb": "https://i.ytimg.com/vi/iGPCB-FL30M/hqdefault.jpg"
     },
     {
       "team": "Crystal Palace",
@@ -261,39 +387,11 @@
       "thumb": "https://i.ytimg.com/vi/u96CftqIcgo/hqdefault.jpg"
     },
     {
-      "team": "Brighton & Hove Albion",
-      "title": "Spurs v Albion | Hurzeler pre-match press conference 🎙️",
-      "link": "https://www.youtube.com/watch?v=ffU7oIW5OiA",
-      "pubDate": "2026-12-28T10:12:42Z",
-      "thumb": "https://i.ytimg.com/vi/ffU7oIW5OiA/hqdefault.jpg"
-    },
-    {
       "team": "Sunderland",
       "title": "Behind The Scenes Of HUGE Away Win | Everton 0-2 Sunderland AFC | On The Road",
       "link": "https://www.youtube.com/watch?v=Kx1MqaVvbKo",
       "pubDate": "2026-12-28T10:00:21Z",
       "thumb": "https://i.ytimg.com/vi/Kx1MqaVvbKo/hqdefault.jpg"
-    },
-    {
-      "team": "Liverpool",
-      "title": "Extended Highlights: Hull 1-1 Liverpool | Premier League",
-      "link": "https://www.youtube.com/watch?v=kkq85tXImbo",
-      "pubDate": "2026-12-28T00:00:36Z",
-      "thumb": "https://i.ytimg.com/vi/kkq85tXImbo/hqdefault.jpg"
-    },
-    {
-      "team": "Sunderland",
-      "title": "Everton 0-2 Sunderland AFC | Extended Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=4sf1pzR06W0",
-      "pubDate": "2026-12-28T00:00:36Z",
-      "thumb": "https://i.ytimg.com/vi/4sf1pzR06W0/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "Havertz on the scoresheet l Highlights l Crystal Palace vs Arsenal (1-1) l Premier League",
-      "link": "https://www.youtube.com/watch?v=aiE04YBn27Y",
-      "pubDate": "2026-12-28T00:00:17Z",
-      "thumb": "https://i.ytimg.com/vi/aiE04YBn27Y/hqdefault.jpg"
     },
     {
       "team": "Nottingham Forest",
@@ -310,34 +408,6 @@
       "thumb": "https://i.ytimg.com/vi/QXABracOe8s/hqdefault.jpg"
     },
     {
-      "team": "Coventry City",
-      "title": "Coventry City 1-3 Chelsea | Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=WiiWvBNlrY4",
-      "pubDate": "2026-12-27T22:01:25Z",
-      "thumb": "https://i.ytimg.com/vi/WiiWvBNlrY4/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "Coventry City 1-3 Chelsea | HIGHLIGHTS | Premier League 26/27",
-      "link": "https://www.youtube.com/watch?v=Nu9nbWH9OVA",
-      "pubDate": "2026-12-27T22:00:22Z",
-      "thumb": "https://i.ytimg.com/vi/Nu9nbWH9OVA/hqdefault.jpg"
-    },
-    {
-      "team": "Nottingham Forest",
-      "title": "Oliver Glasner's Reaction 🗣️ | Manchester United 2-0 Nottingham Forest | Premier League",
-      "link": "https://www.youtube.com/watch?v=xJfxsQQQPC0",
-      "pubDate": "2026-12-27T19:29:08Z",
-      "thumb": "https://i.ytimg.com/vi/xJfxsQQQPC0/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "LACROIX & ALONSO react post-Coventry | Coventry City 1-3 Chelsea | Premier League 2026/27",
-      "link": "https://www.youtube.com/watch?v=UDraX6wgjMw",
-      "pubDate": "2026-12-27T17:36:04Z",
-      "thumb": "https://i.ytimg.com/vi/UDraX6wgjMw/hqdefault.jpg"
-    },
-    {
       "team": "Ipswich Town",
       "title": "TOWN IN FIVE | BRENTFORD (H)",
       "link": "https://www.youtube.com/watch?v=RIddITU3e0c",
@@ -345,25 +415,11 @@
       "thumb": "https://i.ytimg.com/vi/RIddITU3e0c/hqdefault.jpg"
     },
     {
-      "team": "Coventry City",
-      "title": "Frank Lampard and Ethan Pinnock Reaction | Coventry City vs Chelsea | Premier League",
-      "link": "https://www.youtube.com/watch?v=-tTBTRaWbhg",
-      "pubDate": "2026-12-27T16:46:47Z",
-      "thumb": "https://i.ytimg.com/vi/-tTBTRaWbhg/hqdefault.jpg"
-    },
-    {
       "team": "Everton",
       "title": "treinos",
       "link": "https://www.youtube.com/watch?v=KpjrxtjeA8c",
       "pubDate": "2026-12-27T13:01:04Z",
       "thumb": "https://i.ytimg.com/vi/KpjrxtjeA8c/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "EVERY Arsenal Goal Scored On December 27th Ft. Martin Odegaard & Kai Havertz | Premier League",
-      "link": "https://www.youtube.com/watch?v=qAsppX1uQZc",
-      "pubDate": "2026-12-27T10:01:20Z",
-      "thumb": "https://i.ytimg.com/vi/qAsppX1uQZc/hqdefault.jpg"
     },
     {
       "team": "Newcastle United",
@@ -401,32 +457,11 @@
       "thumb": "https://i.ytimg.com/vi/wVg7yKaaRjM/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Highlights: Liverpool 1-1 Hull | Mac Allister scores in Premier League draw",
-      "link": "https://www.youtube.com/watch?v=spwMHaWnePI",
-      "pubDate": "2026-12-26T22:00:15Z",
-      "thumb": "https://i.ytimg.com/vi/spwMHaWnePI/hqdefault.jpg"
-    },
-    {
       "team": "Hull City",
       "title": "Hull City 1-1 Liverpool | Dean Holden's Post-Match Reaction",
       "link": "https://www.youtube.com/watch?v=E68Pm2quOwQ",
       "pubDate": "2026-12-26T21:24:22Z",
       "thumb": "https://i.ytimg.com/vi/E68Pm2quOwQ/hqdefault.jpg"
-    },
-    {
-      "team": "Crystal Palace",
-      "title": "Festive Preparations for Arsenal 🎄💪 | CCTV",
-      "link": "https://www.youtube.com/watch?v=1-e_9RBG2EI",
-      "pubDate": "2026-12-26T19:30:11Z",
-      "thumb": "https://i.ytimg.com/vi/1-e_9RBG2EI/hqdefault.jpg"
-    },
-    {
-      "team": "Aston Villa",
-      "title": "\"I'm so happy!\" 😄 | Unai Emery on win over Leeds United",
-      "link": "https://www.youtube.com/watch?v=LclgsZpNsnM",
-      "pubDate": "2026-12-26T16:34:00Z",
-      "thumb": "https://i.ytimg.com/vi/LclgsZpNsnM/hqdefault.jpg"
     },
     {
       "team": "Fulham",
@@ -464,13 +499,6 @@
       "thumb": "https://i.ytimg.com/vi/KrdNpFZdXi8/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "UNSEEN Interview With Joseph Before James McAtee & Ryan Yates SURPRISE ❤️ | Home For Christmas",
-      "link": "https://www.youtube.com/watch?v=NHEsPf4rHWQ",
-      "pubDate": "2026-12-24T10:00:23Z",
-      "thumb": "https://i.ytimg.com/vi/NHEsPf4rHWQ/hqdefault.jpg"
-    },
-    {
       "team": "AFC Bournemouth",
       "title": "Marco Rose speaks ahead of Boxing Day trip to Tottenham Hotspur | Premier League Press Conference",
       "link": "https://www.youtube.com/watch?v=SiAM7s1yI-M",
@@ -485,32 +513,11 @@
       "thumb": "https://i.ytimg.com/vi/N_lmgMMKpis/hqdefault.jpg"
     },
     {
-      "team": "Fulham",
-      "title": "\"Jude took me under his wing\" | Josh King talks about his England call-up",
-      "link": "https://www.youtube.com/watch?v=VsH_fVKGlfs",
-      "pubDate": "2026-12-23T13:00:20Z",
-      "thumb": "https://i.ytimg.com/vi/VsH_fVKGlfs/hqdefault.jpg"
-    },
-    {
       "team": "AFC Bournemouth",
       "title": "António Silva scores first Cherries goal as Cov level late on | AFC Bournemouth 1-1 Coventry City",
       "link": "https://www.youtube.com/watch?v=F6GNpdvTOz4",
       "pubDate": "2026-12-21T12:06:55Z",
       "thumb": "https://i.ytimg.com/vi/F6GNpdvTOz4/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "🔴 LIVE: Cheltenham Town v AFC Bournemouth Women",
-      "link": "https://www.youtube.com/watch?v=az36jN8cdTg",
-      "pubDate": "2026-12-21T04:31:43Z",
-      "thumb": "https://i.ytimg.com/vi/az36jN8cdTg/hqdefault.jpg"
-    },
-    {
-      "team": "Brentford",
-      "title": "MATCH HIGHLIGHTS | Brentford 1-4 Newcastle United | Premier League",
-      "link": "https://www.youtube.com/watch?v=qIMtUIACNE4",
-      "pubDate": "2026-12-20T10:25:15Z",
-      "thumb": "https://i.ytimg.com/vi/qIMtUIACNE4/hqdefault.jpg"
     }
   ]
 }
