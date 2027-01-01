@@ -1,6 +1,55 @@
 {
-  "updatedAt": "2026-12-31T22:49:25.547Z",
+  "updatedAt": "2027-01-01T03:24:54.189Z",
   "videos": [
+    {
+      "team": "Coventry City",
+      "title": "Coventry City 1-3 Brentford | Extended Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=zXHqaS6JXiU",
+      "pubDate": "2027-01-01T00:01:04Z",
+      "thumb": "https://i.ytimg.com/vi/zXHqaS6JXiU/hqdefault.jpg"
+    },
+    {
+      "team": "Nottingham Forest",
+      "title": "RESCUING A POINT! | Newcastle United 2-2 Nottingham Forest | Premier League | Extended Highlights 📺",
+      "link": "https://www.youtube.com/watch?v=rgde_WGi0s8",
+      "pubDate": "2027-01-01T00:00:34Z",
+      "thumb": "https://i.ytimg.com/vi/rgde_WGi0s8/hqdefault.jpg"
+    },
+    {
+      "team": "Chelsea",
+      "title": "Ipswich Town 0-4 Chelsea | HIGHLIGHTS - Extended | Premier League 26/27",
+      "link": "https://www.youtube.com/watch?v=SIRJmnCBl94",
+      "pubDate": "2027-01-01T00:00:33Z",
+      "thumb": "https://i.ytimg.com/vi/SIRJmnCBl94/hqdefault.jpg"
+    },
+    {
+      "team": "AFC Bournemouth",
+      "title": "Extended Highlights: Brooks scores first Premier League goal of season to see out 2026 with a win",
+      "link": "https://www.youtube.com/watch?v=-81Re8oE35Y",
+      "pubDate": "2027-01-01T00:00:33Z",
+      "thumb": "https://i.ytimg.com/vi/-81Re8oE35Y/hqdefault.jpg"
+    },
+    {
+      "team": "Liverpool",
+      "title": "Extended Highlights: Aston Villa 2-5 Liverpool | Premier League",
+      "link": "https://www.youtube.com/watch?v=KDUNBpRXB9E",
+      "pubDate": "2027-01-01T00:00:30Z",
+      "thumb": "https://i.ytimg.com/vi/KDUNBpRXB9E/hqdefault.jpg"
+    },
+    {
+      "team": "Newcastle United",
+      "title": "Newcastle United 2 Nottingham Forest 2 | EXTENDED Premier League Highlights",
+      "link": "https://www.youtube.com/watch?v=du2WwARmlig",
+      "pubDate": "2027-01-01T00:00:29Z",
+      "thumb": "https://i.ytimg.com/vi/du2WwARmlig/hqdefault.jpg"
+    },
+    {
+      "team": "Arsenal",
+      "title": "HINCAPIE AND TZOLIS CAP OFF COMEBACK WIN 💥 | EXTENDED HIGHLIGHTS | Fulham vs Arsenal (1-2) | EPL",
+      "link": "https://www.youtube.com/watch?v=o4o9Z4fL7Sk",
+      "pubDate": "2027-01-01T00:00:05Z",
+      "thumb": "https://i.ytimg.com/vi/o4o9Z4fL7Sk/hqdefault.jpg"
+    },
     {
       "team": "Liverpool",
       "title": "The journey to 111 goals scored in 2026!",
@@ -198,20 +247,6 @@
       "thumb": "https://i.ytimg.com/vi/iDK2cJgvEEM/hqdefault.jpg"
     },
     {
-      "team": "Liverpool",
-      "title": "Highlights: Aston Villa 2-5 Liverpool",
-      "link": "https://www.youtube.com/watch?v=-b6klaBCdcc",
-      "pubDate": "2026-12-31T00:14:33Z",
-      "thumb": "https://i.ytimg.com/vi/-b6klaBCdcc/hqdefault.jpg"
-    },
-    {
-      "team": "Arsenal",
-      "title": "ENDING 2026 TOP OF THE LEAGUE! 🤩 | HIGHLIGHTS | Fulham vs Arsenal (1-2) | Hincapie, Tzolis | EPL",
-      "link": "https://www.youtube.com/watch?v=sR7-NUghLyA",
-      "pubDate": "2026-12-31T00:00:33Z",
-      "thumb": "https://i.ytimg.com/vi/sR7-NUghLyA/hqdefault.jpg"
-    },
-    {
       "team": "Newcastle United",
       "title": "Newcastle United 2 Nottingham Forest 2 | Premier League Highlights",
       "link": "https://www.youtube.com/watch?v=tkR9wD2nlTo",
@@ -219,25 +254,11 @@
       "thumb": "https://i.ytimg.com/vi/tkR9wD2nlTo/hqdefault.jpg"
     },
     {
-      "team": "Nottingham Forest",
-      "title": "BIG SECOND-HALF COMEBACK! 💪 | Newcastle United 2-2 Nottingham Forest | Premier League | Highlights 📺",
-      "link": "https://www.youtube.com/watch?v=qoYNI3Z7rcs",
-      "pubDate": "2026-12-31T00:00:32Z",
-      "thumb": "https://i.ytimg.com/vi/qoYNI3Z7rcs/hqdefault.jpg"
-    },
-    {
       "team": "Brighton & Hove Albion",
       "title": "EXTENDED HIGHLIGHTS | Tottenham v Brighton | Premier League",
       "link": "https://www.youtube.com/watch?v=0z6-hQpTQYs",
       "pubDate": "2026-12-31T00:00:27Z",
       "thumb": "https://i.ytimg.com/vi/0z6-hQpTQYs/hqdefault.jpg"
-    },
-    {
-      "team": "Chelsea",
-      "title": "Ipswich Town 0-4 Chelsea | HIGHLIGHTS | Premier League 26/27",
-      "link": "https://www.youtube.com/watch?v=8vxCm-74A6o",
-      "pubDate": "2026-12-31T00:00:18Z",
-      "thumb": "https://i.ytimg.com/vi/8vxCm-74A6o/hqdefault.jpg"
     },
     {
       "team": "Brentford",
@@ -422,13 +443,6 @@
       "thumb": "https://i.ytimg.com/vi/-NJ3zUpbuXk/hqdefault.jpg"
     },
     {
-      "team": "Coventry City",
-      "title": "Coventry City 1-3 Chelsea | Extended Premier League Highlights",
-      "link": "https://www.youtube.com/watch?v=GSUMoK_CqDw",
-      "pubDate": "2026-12-29T00:01:02Z",
-      "thumb": "https://i.ytimg.com/vi/GSUMoK_CqDw/hqdefault.jpg"
-    },
-    {
       "team": "Everton",
       "title": "F1",
       "link": "https://www.youtube.com/watch?v=u96CftqIcgo",
@@ -511,13 +525,6 @@
       "link": "https://www.youtube.com/watch?v=KrdNpFZdXi8",
       "pubDate": "2026-12-24T11:00:32Z",
       "thumb": "https://i.ytimg.com/vi/KrdNpFZdXi8/hqdefault.jpg"
-    },
-    {
-      "team": "AFC Bournemouth",
-      "title": "Marco Rose speaks ahead of Boxing Day trip to Tottenham Hotspur | Premier League Press Conference",
-      "link": "https://www.youtube.com/watch?v=SiAM7s1yI-M",
-      "pubDate": "2026-12-23T14:56:30Z",
-      "thumb": "https://i.ytimg.com/vi/SiAM7s1yI-M/hqdefault.jpg"
     },
     {
       "team": "Everton",
